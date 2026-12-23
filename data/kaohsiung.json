@@ -1,0 +1,4043 @@
+[
+  {
+    "name": "一心一路、凱旋三路(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3246,
+    "lat": 22.6052,
+    "url": "https://cctv3.kctmc.nat.gov.tw/92b222cc/"
+  },
+  {
+    "name": "一心一路、凱旋四路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3246,
+    "lat": 22.6051,
+    "url": "https://cctv3.kctmc.nat.gov.tw/f33c1871/"
+  },
+  {
+    "name": "一心一路、和平二路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3206,
+    "lat": 22.6069,
+    "url": "https://cctv3.kctmc.nat.gov.tw/d13c514b/"
+  },
+  {
+    "name": "七賢一路、和平一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3167,
+    "lat": 22.6337,
+    "url": "https://cctv4.kctmc.nat.gov.tw/44384437/"
+  },
+  {
+    "name": "七賢三路、蓬萊路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2791,
+    "lat": 22.6209,
+    "url": "https://cctv2.kctmc.nat.gov.tw/2be121db/"
+  },
+  {
+    "name": "三多一路、河北路(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3314,
+    "lat": 22.6228,
+    "url": "https://cctv3.kctmc.nat.gov.tw/9def234c/"
+  },
+  {
+    "name": "三多一路、河南路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3311,
+    "lat": 22.6227,
+    "url": "https://cctv3.kctmc.nat.gov.tw/73b5a8a2/"
+  },
+  {
+    "name": "三多一路、輔仁路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3334,
+    "lat": 22.6235,
+    "url": "https://cctv3.kctmc.nat.gov.tw/50bc6c50/"
+  },
+  {
+    "name": "三多一路、高速公路(東側)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3368,
+    "lat": 22.624,
+    "url": "https://cctv3.kctmc.nat.gov.tw/166157d9/"
+  },
+  {
+    "name": "三多二路、福德三路(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3278,
+    "lat": 22.6216,
+    "url": "https://cctv3.kctmc.nat.gov.tw/44950c71/"
+  },
+  {
+    "name": "三多五路、成功二路(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2984,
+    "lat": 22.612,
+    "url": "https://cctv3.kctmc.nat.gov.tw/c50d5e7c/"
+  },
+  {
+    "name": "三多路、衛武營站3號出口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3412,
+    "lat": 22.6245,
+    "url": "https://cctv1.kctmc.nat.gov.tw/1761ad24/"
+  },
+  {
+    "name": "世運大道、世運主場館入口前",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2975,
+    "lat": 22.7008,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000404"
+  },
+  {
+    "name": "世運大道、勝利營區前",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2997,
+    "lat": 22.7009,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000247"
+  },
+  {
+    "name": "世運大道、勝利營區門口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2997,
+    "lat": 22.7008,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000439"
+  },
+  {
+    "name": "世運大道、國訓中心前",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2937,
+    "lat": 22.7006,
+    "url": "https://cctv4.kctmc.nat.gov.tw/92f2f4e3/"
+  },
+  {
+    "name": "中安路、明鳳七街(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3346,
+    "lat": 22.5831,
+    "url": "https://cctv4.kctmc.nat.gov.tw/ea8cc67a/"
+  },
+  {
+    "name": "中山一路、七賢一路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3024,
+    "lat": 22.6344,
+    "url": "https://cctv2.kctmc.nat.gov.tw/fa18524c/"
+  },
+  {
+    "name": "中山一路、中正三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3022,
+    "lat": 22.6314,
+    "url": "https://cctv9.kctmc.nat.gov.tw/98cd6bd1/"
+  },
+  {
+    "name": "中山一路、五福二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.301,
+    "lat": 22.6231,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000105"
+  },
+  {
+    "name": "中山一路、八德二路(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3024,
+    "lat": 22.636,
+    "url": "https://cctv6.kctmc.nat.gov.tw/75ebb7f4/"
+  },
+  {
+    "name": "中山三路、光華三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3116,
+    "lat": 22.6019,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000256"
+  },
+  {
+    "name": "中山三路、凱旋四路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3164,
+    "lat": 22.5963,
+    "url": "https://cctv3.kctmc.nat.gov.tw/3cb70392/"
+  },
+  {
+    "name": "中山三路、凱旋四路(輕軌旁)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3157,
+    "lat": 22.5958,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000096"
+  },
+  {
+    "name": "中山三路、時代大道",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3138,
+    "lat": 22.5987,
+    "url": "https://cctv4.kctmc.nat.gov.tw/fcd4f79a/"
+  },
+  {
+    "name": "中山三路、民權二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3089,
+    "lat": 22.605,
+    "url": "https://cctv3.kctmc.nat.gov.tw/afcdd0a1/"
+  },
+  {
+    "name": "中山二路、三多三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3046,
+    "lat": 22.6139,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000091"
+  },
+  {
+    "name": "中山二路、四維四路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3036,
+    "lat": 22.6168,
+    "url": "https://cctv9.kctmc.nat.gov.tw/164fafed/"
+  },
+  {
+    "name": "中山二路、復興三路(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3069,
+    "lat": 22.6073,
+    "url": "https://cctv3.kctmc.nat.gov.tw/5ac17eb6/"
+  },
+  {
+    "name": "中山二路、新光路(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3053,
+    "lat": 22.6125,
+    "url": "https://cctv3.kctmc.nat.gov.tw/60f1a317/"
+  },
+  {
+    "name": "中山二路、新田路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3016,
+    "lat": 22.6216,
+    "url": "https://cctv4.kctmc.nat.gov.tw/b37e5d66/"
+  },
+  {
+    "name": "中山北路、中山南路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2991,
+    "lat": 22.7924,
+    "url": "https://cctv2.kctmc.nat.gov.tw/4a967b28/"
+  },
+  {
+    "name": "中山南路、岡山南路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2988,
+    "lat": 22.78,
+    "url": "https://cctv7.kctmc.nat.gov.tw/play/jpg.php?devid={5c1e6270-6a79-acd4-e91b-03c2534d7920}&L=dfe8885c1acbe4c5e5fb91e6d9bd3724"
+  },
+  {
+    "name": "中山四路、中平路(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3287,
+    "lat": 22.5804,
+    "url": "https://cctv6.kctmc.nat.gov.tw/9a4a8e39/"
+  },
+  {
+    "name": "中山四路、五甲三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3223,
+    "lat": 22.5886,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000092"
+  },
+  {
+    "name": "中山四路、平和東路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3383,
+    "lat": 22.57,
+    "url": "https://cctv2.kctmc.nat.gov.tw/c2b6db7f/"
+  },
+  {
+    "name": "中山四路、沿海一路(宏平路)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3495,
+    "lat": 22.5694,
+    "url": "https://cctv3.kctmc.nat.gov.tw/f0bc5029/"
+  },
+  {
+    "name": "中山四路、金福路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3321,
+    "lat": 22.5767,
+    "url": "https://cctv4.kctmc.nat.gov.tw/dc1f79cf/"
+  },
+  {
+    "name": "中山四路、鎮海路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3189,
+    "lat": 22.5928,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000041"
+  },
+  {
+    "name": "中山西路、光復路二段",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3395,
+    "lat": 22.6295,
+    "url": "https://cctv1.kctmc.nat.gov.tw/b5506346/"
+  },
+  {
+    "name": "中山西路、青年路二段",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3492,
+    "lat": 22.6278,
+    "url": "https://cctv6.kctmc.nat.gov.tw/a11dfaba/"
+  },
+  {
+    "name": "中山路、光遠路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3566,
+    "lat": 22.626,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000157"
+  },
+  {
+    "name": "中山路、和平一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3605,
+    "lat": 22.7303,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-700012"
+  },
+  {
+    "name": "中山路一段、中山路一段164巷",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.5374,
+    "lat": 22.9018,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000413"
+  },
+  {
+    "name": "中正一路、三多一路(建軍路)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3424,
+    "lat": 22.6247,
+    "url": "https://cctv4.kctmc.nat.gov.tw/5470f3c8/"
+  },
+  {
+    "name": "中正一路、凱旋二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3217,
+    "lat": 22.63,
+    "url": "https://cctv4.kctmc.nat.gov.tw/38cd3775/"
+  },
+  {
+    "name": "中正一路、國軍802醫院前",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3408,
+    "lat": 22.6252,
+    "url": "https://cctv1.kctmc.nat.gov.tw/a63a6101/"
+  },
+  {
+    "name": "中正一路、河北路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3235,
+    "lat": 22.6297,
+    "url": "https://cctv3.kctmc.nat.gov.tw/58445e74/"
+  },
+  {
+    "name": "中正一路、福德路(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3276,
+    "lat": 22.6297,
+    "url": "https://cctv6.kctmc.nat.gov.tw/54ecdec4/"
+  },
+  {
+    "name": "中正一路、輔仁路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3324,
+    "lat": 22.628,
+    "url": "https://cctv1.kctmc.nat.gov.tw/b97d4b00/"
+  },
+  {
+    "name": "中正一路、體育場路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3339,
+    "lat": 22.6274,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000141"
+  },
+  {
+    "name": "中正二路、和平一路(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3179,
+    "lat": 22.6303,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000226"
+  },
+  {
+    "name": "中正二路、民族二路(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3135,
+    "lat": 22.6307,
+    "url": "https://cctv6.kctmc.nat.gov.tw/bf834bdc/"
+  },
+  {
+    "name": "中正四路、中華三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2959,
+    "lat": 22.6294,
+    "url": "https://cctv4.kctmc.nat.gov.tw/b0164bc5/"
+  },
+  {
+    "name": "中正四路、河西路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2878,
+    "lat": 22.6267,
+    "url": "https://cctv2.kctmc.nat.gov.tw/a1c8677c/"
+  },
+  {
+    "name": "中正路二段、美中路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.5426,
+    "lat": 22.8943,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000417"
+  },
+  {
+    "name": "中正路交流道北上入口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3366,
+    "lat": 22.6267,
+    "url": "https://cctv2.kctmc.nat.gov.tw/367d924c/"
+  },
+  {
+    "name": "中正路交流道南下入口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3358,
+    "lat": 22.6269,
+    "url": "https://cctv6.kctmc.nat.gov.tw/77c23c50/"
+  },
+  {
+    "name": "中華一路、大順一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2922,
+    "lat": 22.6531,
+    "url": "https://cctv2.kctmc.nat.gov.tw/648b7b0d/"
+  },
+  {
+    "name": "中華三路、七賢二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2946,
+    "lat": 22.6328,
+    "url": "https://cctv2.kctmc.nat.gov.tw/0dfc3403/"
+  },
+  {
+    "name": "中華三路、建國三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.293,
+    "lat": 22.6369,
+    "url": "https://cctv7.kctmc.nat.gov.tw/play/jpg.php?devid={7fee3fe7-ed8b-5d34-a9ba-511e4e69cbc8}&L=dfe8885c1acbe4c5e5fb91e6d9bd3724"
+  },
+  {
+    "name": "中華三路、民生二路(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2971,
+    "lat": 22.626,
+    "url": "https://cctv2.kctmc.nat.gov.tw/fbcb389f/"
+  },
+  {
+    "name": "中華三路、民生二路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2974,
+    "lat": 22.6258,
+    "url": "https://cctv6.kctmc.nat.gov.tw/cf116a1c/"
+  },
+  {
+    "name": "中華二路、九如三路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2913,
+    "lat": 22.6419,
+    "url": "https://cctv2.kctmc.nat.gov.tw/e6637f2e/"
+  },
+  {
+    "name": "中華二路、九如二路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2918,
+    "lat": 22.6419,
+    "url": "https://cctv6.kctmc.nat.gov.tw/96f73cec/"
+  },
+  {
+    "name": "中華二路、同盟二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.292,
+    "lat": 22.6492,
+    "url": "https://cctv2.kctmc.nat.gov.tw/76df029e/"
+  },
+  {
+    "name": "中華五路、凱旋四路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3098,
+    "lat": 22.5937,
+    "url": "https://cctv3.kctmc.nat.gov.tw/3d7b717d/"
+  },
+  {
+    "name": "中華五路、復興三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3048,
+    "lat": 22.6065,
+    "url": "https://cctv2.kctmc.nat.gov.tw/2c7578ed/"
+  },
+  {
+    "name": "中華五路、正勤路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.306,
+    "lat": 22.603,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000258"
+  },
+  {
+    "name": "中華五路、興發路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3092,
+    "lat": 22.595,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000257"
+  },
+  {
+    "name": "中華四路、三多四路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3021,
+    "lat": 22.6133,
+    "url": "https://cctv2.kctmc.nat.gov.tw/db9c47e1/"
+  },
+  {
+    "name": "中華四路、五福三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2987,
+    "lat": 22.6223,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000255"
+  },
+  {
+    "name": "中華四路、四維四路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.301,
+    "lat": 22.6162,
+    "url": "https://cctv3.kctmc.nat.gov.tw/98cf91d6/"
+  },
+  {
+    "name": "中華四路、新田路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2992,
+    "lat": 22.6207,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000006"
+  },
+  {
+    "name": "中華四路、明誠三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2923,
+    "lat": 22.6612,
+    "url": "https://cctv1.kctmc.nat.gov.tw/55f8fc17/"
+  },
+  {
+    "name": "中華路、中學路(旗山醫院)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4841,
+    "lat": 22.8809,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000412"
+  },
+  {
+    "name": "中華路、延平一路(7-11前)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4833,
+    "lat": 22.8915,
+    "url": "https://cctv6.kctmc.nat.gov.tw/29a2af9a/"
+  },
+  {
+    "name": "中華路、延平二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4849,
+    "lat": 22.8821,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-700003"
+  },
+  {
+    "name": "中華路、旗屏路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4831,
+    "lat": 22.8792,
+    "url": "https://cctv7.kctmc.nat.gov.tw/play/jpg.php?devid={ff39948d-cf27-9c94-0108-49d10d808fd9}&L=dfe8885c1acbe4c5e5fb91e6d9bd3724"
+  },
+  {
+    "name": "中華路、美術館路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2919,
+    "lat": 22.6546,
+    "url": "https://cctv1.kctmc.nat.gov.tw/304db5c4/"
+  },
+  {
+    "name": "中華路、華中街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4854,
+    "lat": 22.888,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000414"
+  },
+  {
+    "name": "九如一路、澄清路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3443,
+    "lat": 22.6362,
+    "url": "https://cctv4.kctmc.nat.gov.tw/7bbb0e09/"
+  },
+  {
+    "name": "九如一路、臥龍路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3299,
+    "lat": 22.6387,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999153"
+  },
+  {
+    "name": "九如一路、高速公路(東側)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3376,
+    "lat": 22.6375,
+    "url": "https://cctv4.kctmc.nat.gov.tw/ac996f46/"
+  },
+  {
+    "name": "九如一路、高速公路(西側)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3367,
+    "lat": 22.6375,
+    "url": "https://cctv3.kctmc.nat.gov.tw/4f0415e9/"
+  },
+  {
+    "name": "九如二路、大連街(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3049,
+    "lat": 22.6411,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000447"
+  },
+  {
+    "name": "九如二路、天津街(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3006,
+    "lat": 22.6414,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000448"
+  },
+  {
+    "name": "九如二路、松江路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3037,
+    "lat": 22.6412,
+    "url": "https://cctv1.kctmc.nat.gov.tw/6e559e58/"
+  },
+  {
+    "name": "九如二路、自由一路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3083,
+    "lat": 22.6409,
+    "url": "https://cctv1.kctmc.nat.gov.tw/b045c1d4/"
+  },
+  {
+    "name": "九如二路、自立一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2962,
+    "lat": 22.6418,
+    "url": "https://cctv3.kctmc.nat.gov.tw/51d496c0/"
+  },
+  {
+    "name": "九如二路、重慶街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3018,
+    "lat": 22.6413,
+    "url": "https://cctv6.kctmc.nat.gov.tw/ae6689ba/"
+  },
+  {
+    "name": "二聖路、凱旋三路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3267,
+    "lat": 22.6117,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000289"
+  },
+  {
+    "name": "五甲三路、福祥街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3249,
+    "lat": 22.5906,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000370"
+  },
+  {
+    "name": "五甲三路、自強二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3283,
+    "lat": 22.5933,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000372"
+  },
+  {
+    "name": "五福四路、七賢三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2814,
+    "lat": 22.6248,
+    "url": "https://cctv4.kctmc.nat.gov.tw/ab1f7cfb/"
+  },
+  {
+    "name": "五福四路、大勇路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2838,
+    "lat": 22.6235,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000423"
+  },
+  {
+    "name": "五福四路、大智路(大禮)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2872,
+    "lat": 22.6219,
+    "url": "https://cctv4.kctmc.nat.gov.tw/d59616dd/"
+  },
+  {
+    "name": "五福四路、河西路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2895,
+    "lat": 22.6208,
+    "url": "https://cctv4.kctmc.nat.gov.tw/d3d8fb44/"
+  },
+  {
+    "name": "五福四路、鼓山一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2781,
+    "lat": 22.6264,
+    "url": "https://cctv4.kctmc.nat.gov.tw/59887ec6/"
+  },
+  {
+    "name": "仁武區-鳳仁路與澄觀路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3529,
+    "lat": 22.686,
+    "url": "https://cctv4.kctmc.nat.gov.tw/b9891e63/"
+  },
+  {
+    "name": "仁雄路、鼎力路(路橋北側)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3323,
+    "lat": 22.6729,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000209"
+  },
+  {
+    "name": "介壽路與(仁壽路、仁壽南路)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2849,
+    "lat": 22.7844,
+    "url": "https://cctv6.kctmc.nat.gov.tw/23f4e54d/"
+  },
+  {
+    "name": "光復路、五權路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3541,
+    "lat": 22.6291,
+    "url": "https://cctv6.kctmc.nat.gov.tw/465b35ba/"
+  },
+  {
+    "name": "光華一路、五福一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3142,
+    "lat": 22.6275,
+    "url": "https://cctv2.kctmc.nat.gov.tw/88b6eddf/"
+  },
+  {
+    "name": "光華二路、一心一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3167,
+    "lat": 22.6087,
+    "url": "https://cctv3.kctmc.nat.gov.tw/861c80fd/"
+  },
+  {
+    "name": "光華路、青年路一段",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3493,
+    "lat": 22.622,
+    "url": "https://cctv6.kctmc.nat.gov.tw/db91cb6d/"
+  },
+  {
+    "name": "光遠路、經武路、維新路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3619,
+    "lat": 22.6255,
+    "url": "https://cctv6.kctmc.nat.gov.tw/ef046a1d/"
+  },
+  {
+    "name": "八德南路、停車場出入口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3424,
+    "lat": 22.6729,
+    "url": "https://cctv9.kctmc.nat.gov.tw/1fd76e12/"
+  },
+  {
+    "name": "公園二路、七賢三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2803,
+    "lat": 22.6228,
+    "url": "https://cctv4.kctmc.nat.gov.tw/f6272c2c/"
+  },
+  {
+    "name": "公園二路、真愛路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2885,
+    "lat": 22.6188,
+    "url": "https://cctv10.kctmc.nat.gov.tw/cff7ae0c/"
+  },
+  {
+    "name": "凱旋二路、三多二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3253,
+    "lat": 22.6207,
+    "url": "https://cctv9.kctmc.nat.gov.tw/2c08d766/"
+  },
+  {
+    "name": "凱旋二路、同慶路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3223,
+    "lat": 22.628,
+    "url": "https://cctv4.kctmc.nat.gov.tw/92abb4f2/"
+  },
+  {
+    "name": "凱旋二路、四維一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3239,
+    "lat": 22.6239,
+    "url": "https://cctv4.kctmc.nat.gov.tw/d3b36c3a/"
+  },
+  {
+    "name": "凱旋四路、前鎮街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.308,
+    "lat": 22.5926,
+    "url": "https://cctv2.kctmc.nat.gov.tw/97358d57/"
+  },
+  {
+    "name": "凱旋四路、忠誠路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3225,
+    "lat": 22.6017,
+    "url": "https://cctv2.kctmc.nat.gov.tw/0feb1db0/"
+  },
+  {
+    "name": "凱旋四路、班超路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3243,
+    "lat": 22.6033,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000298"
+  },
+  {
+    "name": "凱旋四路、鎮興路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3113,
+    "lat": 22.5934,
+    "url": "https://cctv4.kctmc.nat.gov.tw/128c9268/"
+  },
+  {
+    "name": "利昌街、北林路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.37,
+    "lat": 22.5577,
+    "url": "https://cctv6.kctmc.nat.gov.tw/281254c7/"
+  },
+  {
+    "name": "加昌路、海專路(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3171,
+    "lat": 22.7228,
+    "url": "https://cctv6.kctmc.nat.gov.tw/fb835fcc/"
+  },
+  {
+    "name": "南屏路、新榮街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2996,
+    "lat": 22.6679,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000409"
+  },
+  {
+    "name": "南屏路、裕誠路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3001,
+    "lat": 22.6659,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000408"
+  },
+  {
+    "name": "南華一路、高速東側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3414,
+    "lat": 22.5982,
+    "url": "https://cctv1.kctmc.nat.gov.tw/f70bba18/"
+  },
+  {
+    "name": "南華一路、高速西側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.341,
+    "lat": 22.5991,
+    "url": "https://cctv1.kctmc.nat.gov.tw/d727a621/"
+  },
+  {
+    "name": "博愛一路、十全二路(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3029,
+    "lat": 22.6454,
+    "url": "https://cctv2.kctmc.nat.gov.tw/36889489/"
+  },
+  {
+    "name": "博愛一路、同盟二路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3033,
+    "lat": 22.6517,
+    "url": "https://cctv6.kctmc.nat.gov.tw/ea05668e/"
+  },
+  {
+    "name": "博愛一路、大順一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3032,
+    "lat": 22.6562,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999138"
+  },
+  {
+    "name": "博愛一路、熱河二街(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.303,
+    "lat": 22.6441,
+    "url": "https://cctv6.kctmc.nat.gov.tw/44942480/"
+  },
+  {
+    "name": "博愛一路、龍德路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3033,
+    "lat": 22.6543,
+    "url": "https://cctv1.kctmc.nat.gov.tw/4ff10f0e/"
+  },
+  {
+    "name": "博愛三路、大中二路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3098,
+    "lat": 22.6811,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000215"
+  },
+  {
+    "name": "博愛三路、新莊仔路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3037,
+    "lat": 22.6707,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000101"
+  },
+  {
+    "name": "博愛三路、曾子路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3077,
+    "lat": 22.6788,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000211"
+  },
+  {
+    "name": "博愛二路、明誠二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.303,
+    "lat": 22.6611,
+    "url": "https://cctv1.kctmc.nat.gov.tw/9e0ae049/"
+  },
+  {
+    "name": "博愛二路、立信街266巷西北角(漢神巨蛋對面)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3033,
+    "lat": 22.6683,
+    "url": "https://cctv2.kctmc.nat.gov.tw/a017d086/"
+  },
+  {
+    "name": "博愛二路、裕誠路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3033,
+    "lat": 22.6659,
+    "url": "https://cctv4.kctmc.nat.gov.tw/cace7432/"
+  },
+  {
+    "name": "博愛四路、大中二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3105,
+    "lat": 22.6813,
+    "url": "https://cctv2.kctmc.nat.gov.tw/a276c8c1/"
+  },
+  {
+    "name": "台28、縣181",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.5343,
+    "lat": 22.886,
+    "url": "https://cctv6.kctmc.nat.gov.tw/28b0364a/"
+  },
+  {
+    "name": "台29(統嶺路)、台22(里嶺大橋)東南角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4495,
+    "lat": 22.7712,
+    "url": "https://cctv2.kctmc.nat.gov.tw/d0dd6a4c/"
+  },
+  {
+    "name": "台29、斜張橋南側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4471,
+    "lat": 22.7649,
+    "url": "https://cctv1.kctmc.nat.gov.tw/2a6048ac/"
+  },
+  {
+    "name": "台88市188、高鳳路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3658,
+    "lat": 22.5899,
+    "url": "https://cctv6.kctmc.nat.gov.tw/bb435780/"
+  },
+  {
+    "name": "台88鳳山交流道、鳳頂路東側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3589,
+    "lat": 22.5901,
+    "url": "https://cctv4.kctmc.nat.gov.tw/66435e93/"
+  },
+  {
+    "name": "台88鳳山交流道、鳳頂路西側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3589,
+    "lat": 22.5904,
+    "url": "https://cctv4.kctmc.nat.gov.tw/c53f7089/"
+  },
+  {
+    "name": "同盟三路、願景橋",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.288,
+    "lat": 22.65,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000259"
+  },
+  {
+    "name": "哨船街、臨海二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2695,
+    "lat": 22.6245,
+    "url": "https://cctv10.kctmc.nat.gov.tw/63cb5e00/"
+  },
+  {
+    "name": "國10燕巢交流道北側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3906,
+    "lat": 22.7624,
+    "url": "https://cctv2.kctmc.nat.gov.tw/e941a11c/"
+  },
+  {
+    "name": "國泰路二段、議會路(南京路)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3454,
+    "lat": 22.6212,
+    "url": "https://cctv1.kctmc.nat.gov.tw/95ee1e78/"
+  },
+  {
+    "name": "圓山路、松藝路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3431,
+    "lat": 22.6574,
+    "url": "https://cctv9.kctmc.nat.gov.tw/e3fe425a/"
+  },
+  {
+    "name": "大中一路、榮總路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3218,
+    "lat": 22.6775,
+    "url": "https://cctv4.kctmc.nat.gov.tw/b2d221a4/"
+  },
+  {
+    "name": "大中一路、民族一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3191,
+    "lat": 22.6789,
+    "url": "https://cctv2.kctmc.nat.gov.tw/6d9cd242/"
+  },
+  {
+    "name": "大中一路、鼎中路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3232,
+    "lat": 22.6766,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000148"
+  },
+  {
+    "name": "大中一路、鼎中路北側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3233,
+    "lat": 22.677,
+    "url": "https://cctv2.kctmc.nat.gov.tw/02c80573/"
+  },
+  {
+    "name": "大中二路、博愛三路(東南1)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3101,
+    "lat": 22.6809,
+    "url": "https://cctv6.kctmc.nat.gov.tw/990e20f2/"
+  },
+  {
+    "name": "大中二路、博愛三路(西南2)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3099,
+    "lat": 22.6812,
+    "url": "https://cctv6.kctmc.nat.gov.tw/b7923825/"
+  },
+  {
+    "name": "大中二路、文自路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3115,
+    "lat": 22.6802,
+    "url": "https://cctv2.kctmc.nat.gov.tw/87a46a03/"
+  },
+  {
+    "name": "大中二路、民族一路(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3187,
+    "lat": 22.6793,
+    "url": "https://cctv1.kctmc.nat.gov.tw/7e930c00/"
+  },
+  {
+    "name": "大中二路、自由三路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3136,
+    "lat": 22.6791,
+    "url": "https://cctv10.kctmc.nat.gov.tw/b41c1fee/"
+  },
+  {
+    "name": "大中高架道、左營高鐵站停車場出口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.307,
+    "lat": 22.684,
+    "url": "https://cctv3.kctmc.nat.gov.tw/f5924aae/"
+  },
+  {
+    "name": "大中高架道往東",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.305,
+    "lat": 22.6858,
+    "url": "https://cctv2.kctmc.nat.gov.tw/e8ddc6a2/"
+  },
+  {
+    "name": "大寮區-鳳林一路與會結路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4124,
+    "lat": 22.5554,
+    "url": "https://cctv4.kctmc.nat.gov.tw/4e5e2416/"
+  },
+  {
+    "name": "大寮區-鳳林路四段與鳳林一路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4114,
+    "lat": 22.5473,
+    "url": "https://cctv4.kctmc.nat.gov.tw/12a5ebed/"
+  },
+  {
+    "name": "大昌一路、建工路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3294,
+    "lat": 22.6523,
+    "url": "https://cctv4.kctmc.nat.gov.tw/50204bfc/"
+  },
+  {
+    "name": "大昌一路、莊敬路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3236,
+    "lat": 22.6556,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999143"
+  },
+  {
+    "name": "大昌一路、鼎山街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3214,
+    "lat": 22.6573,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999131"
+  },
+  {
+    "name": "大昌二路、正忠路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3309,
+    "lat": 22.651,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999144"
+  },
+  {
+    "name": "大昌二路、覺民路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3322,
+    "lat": 22.6407,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999145"
+  },
+  {
+    "name": "大業北路、中山四路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.343,
+    "lat": 22.5697,
+    "url": "https://cctv1.kctmc.nat.gov.tw/d5ae6edf/"
+  },
+  {
+    "name": "大樹區-台29與統嶺路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4482,
+    "lat": 22.7546,
+    "url": "https://cctv7.kctmc.nat.gov.tw/play/jpg.php?devid={579447c1-3211-b704-3d7c-2fc45a0d904a}&L=dfe8885c1acbe4c5e5fb91e6d9bd3724"
+  },
+  {
+    "name": "大樹區-台29與興田路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4475,
+    "lat": 22.7448,
+    "url": "https://cctv4.kctmc.nat.gov.tw/15028711/"
+  },
+  {
+    "name": "大義街、大港橋",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2846,
+    "lat": 22.6183,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000112"
+  },
+  {
+    "name": "大豐二路、大順二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3255,
+    "lat": 22.6465,
+    "url": "https://cctv2.kctmc.nat.gov.tw/cb75035b/"
+  },
+  {
+    "name": "大順、南屏(向北)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3001,
+    "lat": 22.6553,
+    "url": "https://cctv4.kctmc.nat.gov.tw/f733f406/"
+  },
+  {
+    "name": "大順、南屏(向西)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3001,
+    "lat": 22.6554,
+    "url": "https://cctv4.kctmc.nat.gov.tw/221bc3ee/"
+  },
+  {
+    "name": "大順、龍勝路口(向東)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2957,
+    "lat": 22.6544,
+    "url": "https://cctv1.kctmc.nat.gov.tw/35c65666/"
+  },
+  {
+    "name": "大順、龍德新路口(向東)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3108,
+    "lat": 22.6563,
+    "url": "https://cctv2.kctmc.nat.gov.tw/d945b3df/"
+  },
+  {
+    "name": "大順一路、博愛二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3033,
+    "lat": 22.6562,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000077"
+  },
+  {
+    "name": "大順一路、富民路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3052,
+    "lat": 22.6567,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000435"
+  },
+  {
+    "name": "大順一路、河堤路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3127,
+    "lat": 22.656,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000434"
+  },
+  {
+    "name": "大順三路、中正一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3232,
+    "lat": 22.63,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000424"
+  },
+  {
+    "name": "大順三路、九如一路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3281,
+    "lat": 22.6391,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000431"
+  },
+  {
+    "name": "大順三路、九如一路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3279,
+    "lat": 22.6391,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000430"
+  },
+  {
+    "name": "大順三路、建國一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3257,
+    "lat": 22.6329,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000426"
+  },
+  {
+    "name": "大順三路、憲政路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3264,
+    "lat": 22.635,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000427"
+  },
+  {
+    "name": "大順三路、憲政路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3264,
+    "lat": 22.635,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999142"
+  },
+  {
+    "name": "大順三路、武廟路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3246,
+    "lat": 22.6316,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000425"
+  },
+  {
+    "name": "大順三路、鐵道一街(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3271,
+    "lat": 22.6367,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000428"
+  },
+  {
+    "name": "大順三路、鐵道一街(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3271,
+    "lat": 22.6372,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000429"
+  },
+  {
+    "name": "大順二路、大豐二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3256,
+    "lat": 22.6466,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000432"
+  },
+  {
+    "name": "大順二路、建工路(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3242,
+    "lat": 22.6498,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999150"
+  },
+  {
+    "name": "大順二路、建工路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3241,
+    "lat": 22.6497,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999149"
+  },
+  {
+    "name": "大順二路、民族一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3154,
+    "lat": 22.6555,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999136"
+  },
+  {
+    "name": "大順二路、消防分隊前",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3248,
+    "lat": 22.6492,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000433"
+  },
+  {
+    "name": "大順二路、覺民路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3272,
+    "lat": 22.6415,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999134"
+  },
+  {
+    "name": "富國路、大順一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3066,
+    "lat": 22.6569,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999137"
+  },
+  {
+    "name": "小港區-沿海三路與沿海四路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3612,
+    "lat": 22.5131,
+    "url": "https://cctv3.kctmc.nat.gov.tw/9f247eab/"
+  },
+  {
+    "name": "岡山區-介壽東路國一岡山交流道北入口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3216,
+    "lat": 22.7881,
+    "url": "https://cctv1.kctmc.nat.gov.tw/910745a9/"
+  },
+  {
+    "name": "岡山區-介壽東路國一岡山交流道南出口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3196,
+    "lat": 22.7876,
+    "url": "https://cctv1.kctmc.nat.gov.tw/7366944f/"
+  },
+  {
+    "name": "岡山區-介壽東路岡燕路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.315,
+    "lat": 22.7866,
+    "url": "https://cctv1.kctmc.nat.gov.tw/fd7d11ee/"
+  },
+  {
+    "name": "岡山區-本洲路289號前路燈桿",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2632,
+    "lat": 22.8074,
+    "url": "https://cctv1.kctmc.nat.gov.tw/3fbaad62/"
+  },
+  {
+    "name": "岡山區_介壽東路、聖森路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3132,
+    "lat": 22.7863,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000450"
+  },
+  {
+    "name": "岡山南路、介壽東路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2971,
+    "lat": 22.7846,
+    "url": "https://cctv2.kctmc.nat.gov.tw/c1052385/"
+  },
+  {
+    "name": "左楠路、世運大道",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3025,
+    "lat": 22.7009,
+    "url": "https://cctv10.kctmc.nat.gov.tw/ba615f81/"
+  },
+  {
+    "name": "左楠路、世運大道(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3024,
+    "lat": 22.7008,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000438"
+  },
+  {
+    "name": "左楠路、加昌路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3046,
+    "lat": 22.7178,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000084"
+  },
+  {
+    "name": "左楠路、宏毅一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3023,
+    "lat": 22.704,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000442"
+  },
+  {
+    "name": "左楠路、後昌路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3024,
+    "lat": 22.7079,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000056"
+  },
+  {
+    "name": "左楠路、翠華路、左營大路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3026,
+    "lat": 22.6994,
+    "url": "https://cctv9.kctmc.nat.gov.tw/6499d209/"
+  },
+  {
+    "name": "左營大路、勝利路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2881,
+    "lat": 22.6818,
+    "url": "https://cctv3.kctmc.nat.gov.tw/6269dd8b/"
+  },
+  {
+    "name": "左營大路、鼓山三路(北門)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2866,
+    "lat": 22.6722,
+    "url": "https://cctv4.kctmc.nat.gov.tw/7f88ff35/"
+  },
+  {
+    "name": "府前路、中山西路(建國一路)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3436,
+    "lat": 22.6281,
+    "url": "https://cctv6.kctmc.nat.gov.tw/dc3225a0/"
+  },
+  {
+    "name": "延平二路、樹人橫路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4965,
+    "lat": 22.8831,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-700007"
+  },
+  {
+    "name": "建國一路-高速公路(東側)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3373,
+    "lat": 22.6303,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000132"
+  },
+  {
+    "name": "建國一路-高速公路(西側)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3356,
+    "lat": 22.6308,
+    "url": "https://cctv4.kctmc.nat.gov.tw/bb8066bb/"
+  },
+  {
+    "name": "建國一路、凱旋一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3201,
+    "lat": 22.6338,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999141"
+  },
+  {
+    "name": "建國一路、和平一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3168,
+    "lat": 22.6349,
+    "url": "https://cctv2.kctmc.nat.gov.tw/23908645/"
+  },
+  {
+    "name": "建國一路、大順三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3257,
+    "lat": 22.6329,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000108"
+  },
+  {
+    "name": "建國一路、建軍路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3423,
+    "lat": 22.6284,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000368"
+  },
+  {
+    "name": "建國一路、正義路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3384,
+    "lat": 22.6299,
+    "url": "https://cctv1.kctmc.nat.gov.tw/f4587ee1/"
+  },
+  {
+    "name": "建國三路、河西路(北端街)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2841,
+    "lat": 22.634,
+    "url": "https://cctv3.kctmc.nat.gov.tw/626b0e00/"
+  },
+  {
+    "name": "建國三路、立德街(路燈桿)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2946,
+    "lat": 22.6374,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000449"
+  },
+  {
+    "name": "建國二路、南華路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3035,
+    "lat": 22.6377,
+    "url": "https://cctv6.kctmc.nat.gov.tw/d5ce1b72/"
+  },
+  {
+    "name": "建國二路、復興一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3087,
+    "lat": 22.6375,
+    "url": "https://cctv6.kctmc.nat.gov.tw/759e1ca2/"
+  },
+  {
+    "name": "建國二路、林森一路(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3052,
+    "lat": 22.6376,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000445"
+  },
+  {
+    "name": "建國二路、民族一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3137,
+    "lat": 22.6373,
+    "url": "https://cctv4.kctmc.nat.gov.tw/d8b240d7/"
+  },
+  {
+    "name": "建國路二段、鳳松路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.362,
+    "lat": 22.6355,
+    "url": "https://cctv4.kctmc.nat.gov.tw/c289c88a/"
+  },
+  {
+    "name": "建興路、大順二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3264,
+    "lat": 22.6437,
+    "url": "https://cctv2.kctmc.nat.gov.tw/ea870677/"
+  },
+  {
+    "name": "建興路、建興路123巷",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3279,
+    "lat": 22.6429,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999148"
+  },
+  {
+    "name": "後昌路、新昌街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2984,
+    "lat": 22.7083,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000407"
+  },
+  {
+    "name": "成功一路、中正四路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2922,
+    "lat": 22.6281,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000422"
+  },
+  {
+    "name": "成功一路、五福三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.295,
+    "lat": 22.6212,
+    "url": "https://cctv3.kctmc.nat.gov.tw/9e10f162/"
+  },
+  {
+    "name": "成功一路、青年二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2962,
+    "lat": 22.618,
+    "url": "https://cctv10.kctmc.nat.gov.tw/19c1980c/"
+  },
+  {
+    "name": "成功二路、凱旋四路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3057,
+    "lat": 22.5934,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000303"
+  },
+  {
+    "name": "成功二路、擴建路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3064,
+    "lat": 22.5919,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000023"
+  },
+  {
+    "name": "成功二路、新光路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2991,
+    "lat": 22.6106,
+    "url": "https://cctv3.kctmc.nat.gov.tw/eb212f16/"
+  },
+  {
+    "name": "成功二路、新光路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2992,
+    "lat": 22.6105,
+    "url": "https://cctv2.kctmc.nat.gov.tw/8c65100c/"
+  },
+  {
+    "name": "成功二路、時代大道",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3049,
+    "lat": 22.5957,
+    "url": "https://cctv3.kctmc.nat.gov.tw/205190e4/"
+  },
+  {
+    "name": "成功路、嘉新東路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2985,
+    "lat": 22.8074,
+    "url": "https://cctv2.kctmc.nat.gov.tw/9e8c971f/"
+  },
+  {
+    "name": "文前路、仁勇路(澄清巷)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3458,
+    "lat": 22.6706,
+    "url": "https://cctv9.kctmc.nat.gov.tw/7b815419/"
+  },
+  {
+    "name": "文自路、重立路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3109,
+    "lat": 22.679,
+    "url": "https://cctv4.kctmc.nat.gov.tw/b88c2541/"
+  },
+  {
+    "name": "新台17線、德民路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2794,
+    "lat": 22.7153,
+    "url": "https://cctv6.kctmc.nat.gov.tw/260ed460/"
+  },
+  {
+    "name": "新台17線、援港路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.273,
+    "lat": 22.7266,
+    "url": "https://cctv6.kctmc.nat.gov.tw/cdad9a44/"
+  },
+  {
+    "name": "新富路、南京路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3455,
+    "lat": 22.6131,
+    "url": "https://cctv6.kctmc.nat.gov.tw/fe2a3602/"
+  },
+  {
+    "name": "新富路、大明路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3413,
+    "lat": 22.6128,
+    "url": "https://cctv6.kctmc.nat.gov.tw/bca63d13/"
+  },
+  {
+    "name": "新富路、武營路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3372,
+    "lat": 22.6126,
+    "url": "https://cctv6.kctmc.nat.gov.tw/9f7f6e1b/"
+  },
+  {
+    "name": "新生路、后安路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3201,
+    "lat": 22.5718,
+    "url": "https://cctv3.kctmc.nat.gov.tw/cfd9f7d6/"
+  },
+  {
+    "name": "新生路、擴建路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3037,
+    "lat": 22.5909,
+    "url": "https://cctv3.kctmc.nat.gov.tw/ef740063/"
+  },
+  {
+    "name": "新生路、新衙路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3123,
+    "lat": 22.5807,
+    "url": "https://cctv4.kctmc.nat.gov.tw/0dfda559/"
+  },
+  {
+    "name": "新生路、金福路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3235,
+    "lat": 22.5678,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000074"
+  },
+  {
+    "name": "新莊一路、新榮街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3021,
+    "lat": 22.6708,
+    "url": "https://cctv1.kctmc.nat.gov.tw/8e17e4d3/"
+  },
+  {
+    "name": "新莊仔路、富民路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3062,
+    "lat": 22.6696,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000411"
+  },
+  {
+    "name": "新順路、龍德新路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3059,
+    "lat": 22.6544,
+    "url": "https://cctv1.kctmc.nat.gov.tw/c55d4471/"
+  },
+  {
+    "name": "旅運中心前",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2935,
+    "lat": 22.6117,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000420"
+  },
+  {
+    "name": "旗南一路、中華路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4741,
+    "lat": 22.8728,
+    "url": "https://cctv3.kctmc.nat.gov.tw/9f4da9b0/"
+  },
+  {
+    "name": "旗南三路、內湖巷",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.459,
+    "lat": 22.7994,
+    "url": "https://cctv4.kctmc.nat.gov.tw/0d6724a3/"
+  },
+  {
+    "name": "旗屏一路、延平二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4954,
+    "lat": 22.883,
+    "url": "https://cctv4.kctmc.nat.gov.tw/143312d8/"
+  },
+  {
+    "name": "旗屏路、廣和路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.5047,
+    "lat": 22.8581,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-700004"
+  },
+  {
+    "name": "旗山區_延平一路、德昌街(大同街)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4831,
+    "lat": 22.8836,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-700008"
+  },
+  {
+    "name": "旗楠路、楠梓交流道",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.335,
+    "lat": 22.7378,
+    "url": "https://cctv3.kctmc.nat.gov.tw/5a9e8fda/"
+  },
+  {
+    "name": "旗津一路、廣澤街、敦和街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2992,
+    "lat": 22.5706,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000144"
+  },
+  {
+    "name": "旗津三路、中洲三路(中洲三路297巷)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2754,
+    "lat": 22.6015,
+    "url": "https://cctv2.kctmc.nat.gov.tw/b44727ae/"
+  },
+  {
+    "name": "旗津三路、中洲二路207巷",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2848,
+    "lat": 22.5896,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000032"
+  },
+  {
+    "name": "旗津三路、北汕巷",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2772,
+    "lat": 22.5993,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000030"
+  },
+  {
+    "name": "旗津三路、安樂巷(中洲三路687巷)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.269,
+    "lat": 22.6091,
+    "url": "https://cctv2.kctmc.nat.gov.tw/1bf7c662/"
+  },
+  {
+    "name": "旗津二路、中洲二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2912,
+    "lat": 22.5822,
+    "url": "https://cctv6.kctmc.nat.gov.tw/7d095ea0/"
+  },
+  {
+    "name": "旗津二路、廣澤街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2956,
+    "lat": 22.5767,
+    "url": "https://cctv6.kctmc.nat.gov.tw/d461c94d/"
+  },
+  {
+    "name": "旗津分駐所頂樓",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2692,
+    "lat": 22.6141,
+    "url": "https://cctv10.kctmc.nat.gov.tw/e0bd2e29/"
+  },
+  {
+    "name": "旗津海岸路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2675,
+    "lat": 22.6148,
+    "url": "https://cctv10.kctmc.nat.gov.tw/1c8d3fc4/"
+  },
+  {
+    "name": "旗津渡輪站",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2691,
+    "lat": 22.6141,
+    "url": "https://cctv4.kctmc.nat.gov.tw/20e79ac7/"
+  },
+  {
+    "name": "旗津渡輪站2",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2696,
+    "lat": 22.614,
+    "url": "https://cctv3.kctmc.nat.gov.tw/f9581f01/"
+  },
+  {
+    "name": "明誠一路、金鼎路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3305,
+    "lat": 22.6601,
+    "url": "https://cctv9.kctmc.nat.gov.tw/d479b14d"
+  },
+  {
+    "name": "本館路、球場路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3361,
+    "lat": 22.6554,
+    "url": "https://cctv2.kctmc.nat.gov.tw/82f512e5/"
+  },
+  {
+    "name": "林園區-沿海路二段與王公路、東林西路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3824,
+    "lat": 22.5036,
+    "url": "https://cctv1.kctmc.nat.gov.tw/00870d2d/"
+  },
+  {
+    "name": "林園區-沿海路二段與王公路、東林西路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3818,
+    "lat": 22.5034,
+    "url": "https://cctv4.kctmc.nat.gov.tw/86554532/"
+  },
+  {
+    "name": "林園區-鳳林路二段與忠孝東路交岔",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3965,
+    "lat": 22.5071,
+    "url": "https://cctv1.kctmc.nat.gov.tw/3e58bd9b/"
+  },
+  {
+    "name": "林園區-鳳林路二段與王公路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.396,
+    "lat": 22.5132,
+    "url": "https://cctv1.kctmc.nat.gov.tw/788410bd/"
+  },
+  {
+    "name": "果嶺公園第一停車區",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3393,
+    "lat": 22.663,
+    "url": "https://cctv9.kctmc.nat.gov.tw/fa156ca4/"
+  },
+  {
+    "name": "果嶺公園第二停車區",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3381,
+    "lat": 22.6621,
+    "url": "https://cctv9.kctmc.nat.gov.tw/9349298c/"
+  },
+  {
+    "name": "柳橋西路與(中華路、仁壽路口)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2885,
+    "lat": 22.7907,
+    "url": "https://cctv2.kctmc.nat.gov.tw/554e455c/"
+  },
+  {
+    "name": "楠梓區-鳳仁路與水管路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3421,
+    "lat": 22.7062,
+    "url": "https://cctv2.kctmc.nat.gov.tw/2d82f051/"
+  },
+  {
+    "name": "楠陽路、鳳楠路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3303,
+    "lat": 22.7241,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000009"
+  },
+  {
+    "name": "樹人路、樹人橫路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4965,
+    "lat": 22.8849,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000415"
+  },
+  {
+    "name": "橋頭區-成功北路鐵道北路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3059,
+    "lat": 22.7669,
+    "url": "https://cctv1.kctmc.nat.gov.tw/74252f6d/"
+  },
+  {
+    "name": "橋頭區-成功南路橋新六路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3141,
+    "lat": 22.7501,
+    "url": "https://cctv1.kctmc.nat.gov.tw/778fdd34/"
+  },
+  {
+    "name": "橋頭區-成功路橋頭路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3096,
+    "lat": 22.7598,
+    "url": "https://cctv10.kctmc.nat.gov.tw/2fcb6e6e/"
+  },
+  {
+    "name": "正忠路、大豐二路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3302,
+    "lat": 22.6457,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999152"
+  },
+  {
+    "name": "正忠路、大豐二路(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3301,
+    "lat": 22.6458,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999151"
+  },
+  {
+    "name": "正忠路、建興路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3302,
+    "lat": 22.6421,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999147"
+  },
+  {
+    "name": "正忠路、覺民路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3302,
+    "lat": 22.6408,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-999146"
+  },
+  {
+    "name": "正氣路、鳳林三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3967,
+    "lat": 22.6031,
+    "url": "https://cctv1.kctmc.nat.gov.tw/a7d72365/"
+  },
+  {
+    "name": "武營路、三多一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3359,
+    "lat": 22.624,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000022"
+  },
+  {
+    "name": "民族一路、九如一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3143,
+    "lat": 22.6404,
+    "url": "https://cctv6.kctmc.nat.gov.tw/ab95a92c/"
+  },
+  {
+    "name": "民族一路、十全一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3144,
+    "lat": 22.6444,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000066"
+  },
+  {
+    "name": "民族一路、大順二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3155,
+    "lat": 22.6554,
+    "url": "https://cctv4.kctmc.nat.gov.tw/9e00aa3e/"
+  },
+  {
+    "name": "民族一路、天祥二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3171,
+    "lat": 22.6682,
+    "url": "https://cctv4.kctmc.nat.gov.tw/17b088d3/"
+  },
+  {
+    "name": "民族一路、建工路(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.315,
+    "lat": 22.6477,
+    "url": "https://cctv2.kctmc.nat.gov.tw/cc93eb05/"
+  },
+  {
+    "name": "民族一路、建工路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3145,
+    "lat": 22.6472,
+    "url": "https://cctv1.kctmc.nat.gov.tw/7d49694e/"
+  },
+  {
+    "name": "民族一路、明誠二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3156,
+    "lat": 22.6597,
+    "url": "https://cctv3.kctmc.nat.gov.tw/338193de/"
+  },
+  {
+    "name": "民族一路、華夏路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3209,
+    "lat": 22.6879,
+    "url": "https://cctv2.kctmc.nat.gov.tw/1cf29d9d/"
+  },
+  {
+    "name": "民族一路、龍德東路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3154,
+    "lat": 22.6544,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000443"
+  },
+  {
+    "name": "民族二路、七賢一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3137,
+    "lat": 22.6339,
+    "url": "https://cctv6.kctmc.nat.gov.tw/8bd155ee/"
+  },
+  {
+    "name": "民族二路、八德一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3137,
+    "lat": 22.6353,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000018"
+  },
+  {
+    "name": "民族二路、河南一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3137,
+    "lat": 22.6365,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000017"
+  },
+  {
+    "name": "民權一路、三多三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3143,
+    "lat": 22.6173,
+    "url": "https://cctv4.kctmc.nat.gov.tw/2fcf5010/"
+  },
+  {
+    "name": "民權一路、五福一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3109,
+    "lat": 22.6265,
+    "url": "https://cctv3.kctmc.nat.gov.tw/7980745e/"
+  },
+  {
+    "name": "民權一路、民生一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3105,
+    "lat": 22.6276,
+    "url": "https://cctv3.kctmc.nat.gov.tw/0840dedd/"
+  },
+  {
+    "name": "民權二路、一心二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3133,
+    "lat": 22.6101,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000065"
+  },
+  {
+    "name": "水管三路、義大二路(林山巷)東南角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3795,
+    "lat": 22.7005,
+    "url": "https://cctv2.kctmc.nat.gov.tw/1d198f24/"
+  },
+  {
+    "name": "永安區-保安路維新路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2431,
+    "lat": 22.8082,
+    "url": "https://cctv1.kctmc.nat.gov.tw/cc935de5/"
+  },
+  {
+    "name": "河堤路、大順一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.312,
+    "lat": 22.6561,
+    "url": "https://cctv2.kctmc.nat.gov.tw/e62b2b58/"
+  },
+  {
+    "name": "河東路、中正四路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2889,
+    "lat": 22.627,
+    "url": "https://cctv3.kctmc.nat.gov.tw/ea1b170c/"
+  },
+  {
+    "name": "河東路、五福三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.291,
+    "lat": 22.6207,
+    "url": "https://cctv4.kctmc.nat.gov.tw/335e2702/"
+  },
+  {
+    "name": "沿海一路、漢民路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3524,
+    "lat": 22.5665,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000068"
+  },
+  {
+    "name": "沿海三路、中林路口(南向分隔島)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3722,
+    "lat": 22.541,
+    "url": "https://cctv6.kctmc.nat.gov.tw/57f78c62/"
+  },
+  {
+    "name": "沿海三路、南星路(北向分隔島)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3625,
+    "lat": 22.5109,
+    "url": "https://cctv6.kctmc.nat.gov.tw/274368f2/"
+  },
+  {
+    "name": "沿海三路、南星路(鳳鳴路口)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3629,
+    "lat": 22.5104,
+    "url": "https://cctv6.kctmc.nat.gov.tw/0098beae/"
+  },
+  {
+    "name": "沿海三路、東林路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.372,
+    "lat": 22.5411,
+    "url": "https://cctv3.kctmc.nat.gov.tw/22202777/"
+  },
+  {
+    "name": "沿海二路、中鋼路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3572,
+    "lat": 22.5607,
+    "url": "https://cctv3.kctmc.nat.gov.tw/62e71b00/"
+  },
+  {
+    "name": "沿海四路、中林路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3503,
+    "lat": 22.5249,
+    "url": "https://cctv6.kctmc.nat.gov.tw/47e2aeaf/"
+  },
+  {
+    "name": "泰安路、中正路一段",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.5413,
+    "lat": 22.9023,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000416"
+  },
+  {
+    "name": "海功路、軍校路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2925,
+    "lat": 22.6937,
+    "url": "https://cctv4.kctmc.nat.gov.tw/b4b60338/"
+  },
+  {
+    "name": "海功路、進學路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2953,
+    "lat": 22.6936,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000374"
+  },
+  {
+    "name": "海邊路、四維四路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2923,
+    "lat": 22.6147,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000419"
+  },
+  {
+    "name": "海邊路、新田路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2933,
+    "lat": 22.6189,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000307"
+  },
+  {
+    "name": "海邊路、永泰南路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2968,
+    "lat": 22.6114,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000240"
+  },
+  {
+    "name": "海邊路、苓南前路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.293,
+    "lat": 22.6119,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000042"
+  },
+  {
+    "name": "海邊路、青年二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2937,
+    "lat": 22.6172,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000100"
+  },
+  {
+    "name": "湖內區-中山路一段東方路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2499,
+    "lat": 22.8808,
+    "url": "https://cctv6.kctmc.nat.gov.tw/3a3bad81/"
+  },
+  {
+    "name": "湖內區-中山路二段中華街口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2271,
+    "lat": 22.9093,
+    "url": "https://cctv4.kctmc.nat.gov.tw/ab058f13/"
+  },
+  {
+    "name": "湖內區-東方路一段正大路口(興達港門口)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2139,
+    "lat": 22.8762,
+    "url": "https://cctv1.kctmc.nat.gov.tw/3e287cbd/"
+  },
+  {
+    "name": "漁港北一路、新生路（北側）",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3171,
+    "lat": 22.5753,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000380"
+  },
+  {
+    "name": "漁港北一路、新生路（南側）",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3166,
+    "lat": 22.5752,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000381"
+  },
+  {
+    "name": "漁港北三路、新生路（北側）",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3157,
+    "lat": 22.5769,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000378"
+  },
+  {
+    "name": "漁港北三路、新生路（南側）",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3156,
+    "lat": 22.5764,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000379"
+  },
+  {
+    "name": "漁港南一路、新生路（南側）",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3205,
+    "lat": 22.5708,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000389"
+  },
+  {
+    "name": "漁港東一路、新生路（北側）",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.318,
+    "lat": 22.5742,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000382"
+  },
+  {
+    "name": "漁港東三路、新生路（北側）",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3202,
+    "lat": 22.5716,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000386"
+  },
+  {
+    "name": "漁港東三路、新生路（南側）",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3198,
+    "lat": 22.5717,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000387"
+  },
+  {
+    "name": "漁港東二路、新生路（北側）",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3188,
+    "lat": 22.5733,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000384"
+  },
+  {
+    "name": "漁港東二路、新生路（南側）",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3187,
+    "lat": 22.573,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000385"
+  },
+  {
+    "name": "澄清路、九如一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3445,
+    "lat": 22.6363,
+    "url": "https://cctv9.kctmc.nat.gov.tw/3ce56dae/"
+  },
+  {
+    "name": "澄清路、本館路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3466,
+    "lat": 22.6479,
+    "url": "https://cctv2.kctmc.nat.gov.tw/bd3bd23d/"
+  },
+  {
+    "name": "澄觀路、水管路三段東側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3601,
+    "lat": 22.7032,
+    "url": "https://cctv2.kctmc.nat.gov.tw/25313680/"
+  },
+  {
+    "name": "澄觀路、水管路三段西側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3596,
+    "lat": 22.7037,
+    "url": "https://cctv2.kctmc.nat.gov.tw/f8c69310/"
+  },
+  {
+    "name": "瑞隆東路出口閘道南向路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.341,
+    "lat": 22.6062,
+    "url": "https://cctv9.kctmc.nat.gov.tw/e6091254/"
+  },
+  {
+    "name": "瑞隆路、保泰路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3391,
+    "lat": 22.6061,
+    "url": "https://cctv4.kctmc.nat.gov.tw/2dd59883/"
+  },
+  {
+    "name": "站前路、站前北路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3073,
+    "lat": 22.6885,
+    "url": "https://cctv10.kctmc.nat.gov.tw/5c8d97f4/"
+  },
+  {
+    "name": "站東路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3036,
+    "lat": 22.6394,
+    "url": "https://cctv6.kctmc.nat.gov.tw/7f82a59c/"
+  },
+  {
+    "name": "站東路、長明街(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3034,
+    "lat": 22.6386,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000446"
+  },
+  {
+    "name": "站東路南側路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.303,
+    "lat": 22.6377,
+    "url": "https://cctv1.kctmc.nat.gov.tw/02f22e11/"
+  },
+  {
+    "name": "站西路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3016,
+    "lat": 22.6395,
+    "url": "https://cctv4.kctmc.nat.gov.tw/c9653df7/"
+  },
+  {
+    "name": "站西路、建國三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3019,
+    "lat": 22.6379,
+    "url": "https://cctv6.kctmc.nat.gov.tw/abc0307b/"
+  },
+  {
+    "name": "經武路、博愛路-東北",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3629,
+    "lat": 22.6305,
+    "url": "https://cctv1.kctmc.nat.gov.tw/b89802ff/"
+  },
+  {
+    "name": "經武路、博愛路-東南",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3629,
+    "lat": 22.6304,
+    "url": "https://cctv1.kctmc.nat.gov.tw/ca21fcfb/"
+  },
+  {
+    "name": "經武路、博愛路-西北",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3628,
+    "lat": 22.6305,
+    "url": "https://cctv1.kctmc.nat.gov.tw/702bbcfe/"
+  },
+  {
+    "name": "經武路、博愛路-西南",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3628,
+    "lat": 22.6304,
+    "url": "https://cctv1.kctmc.nat.gov.tw/897e93d2/"
+  },
+  {
+    "name": "美術東二路、明誠四路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2884,
+    "lat": 22.6613,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000046"
+  },
+  {
+    "name": "美術東二路、美術館路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2881,
+    "lat": 22.6549,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000238"
+  },
+  {
+    "name": "美術東四路、美術館路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.29,
+    "lat": 22.6548,
+    "url": "https://cctv1.kctmc.nat.gov.tw/ce8becf3/"
+  },
+  {
+    "name": "翠明路、明潭路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3018,
+    "lat": 22.6889,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000436"
+  },
+  {
+    "name": "翠華路、大中二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3029,
+    "lat": 22.6857,
+    "url": "https://cctv3.kctmc.nat.gov.tw/cbc10d4b/"
+  },
+  {
+    "name": "翠華路、崇德路(新庄仔路)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2977,
+    "lat": 22.6787,
+    "url": "https://cctv3.kctmc.nat.gov.tw/1931351a/"
+  },
+  {
+    "name": "翠華路、新莊一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2945,
+    "lat": 22.6753,
+    "url": "https://cctv4.kctmc.nat.gov.tw/38fa31cf/"
+  },
+  {
+    "name": "翠華路、明潭路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3028,
+    "lat": 22.6889,
+    "url": "https://cctv3.kctmc.nat.gov.tw/34c498f2/"
+  },
+  {
+    "name": "翠華路、果峰街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2894,
+    "lat": 22.6701,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000395"
+  },
+  {
+    "name": "翠華路、海功東路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3027,
+    "lat": 22.6936,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000406"
+  },
+  {
+    "name": "翠華路、華榮路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2911,
+    "lat": 22.6721,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000121"
+  },
+  {
+    "name": "育樂路、凱旋三路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3249,
+    "lat": 22.6066,
+    "url": "https://cctv3.kctmc.nat.gov.tw/55ae3de9/"
+  },
+  {
+    "name": "臨海二路、麗雄街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2733,
+    "lat": 22.6222,
+    "url": "https://cctv1.kctmc.nat.gov.tw/2e4ef8f1/"
+  },
+  {
+    "name": "臨海二路、鼓山一路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2749,
+    "lat": 22.6212,
+    "url": "https://cctv3.kctmc.nat.gov.tw/a885caaf/"
+  },
+  {
+    "name": "臨海新路、蓬萊路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2787,
+    "lat": 22.6196,
+    "url": "https://cctv6.kctmc.nat.gov.tw/e3f93f6f/"
+  },
+  {
+    "name": "臨海新路消防隊前",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2775,
+    "lat": 22.6202,
+    "url": "https://cctv3.kctmc.nat.gov.tw/bead0cfa/"
+  },
+  {
+    "name": "自由一路、十全一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3088,
+    "lat": 22.645,
+    "url": "https://cctv1.kctmc.nat.gov.tw/4632fb0e/"
+  },
+  {
+    "name": "自由一路、同盟一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3091,
+    "lat": 22.65,
+    "url": "https://cctv6.kctmc.nat.gov.tw/f6ad1a36/"
+  },
+  {
+    "name": "自由一路、龍德新路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3086,
+    "lat": 22.6553,
+    "url": "https://cctv2.kctmc.nat.gov.tw/f8a9e69f/"
+  },
+  {
+    "name": "自由三路、新庄仔路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3097,
+    "lat": 22.6687,
+    "url": "https://cctv3.kctmc.nat.gov.tw/539a4fc0/"
+  },
+  {
+    "name": "自由二路、大順一路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3089,
+    "lat": 22.6566,
+    "url": "https://cctv6.kctmc.nat.gov.tw/1d9aa609/"
+  },
+  {
+    "name": "自由二路、明誠二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.309,
+    "lat": 22.6611,
+    "url": "https://cctv1.kctmc.nat.gov.tw/92071f53/"
+  },
+  {
+    "name": "自由四路、大中二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3137,
+    "lat": 22.6793,
+    "url": "https://cctv4.kctmc.nat.gov.tw/6b30a4c5/"
+  },
+  {
+    "name": "自由路、青年路一段",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3493,
+    "lat": 22.6256,
+    "url": "https://cctv6.kctmc.nat.gov.tw/a4d8411f/"
+  },
+  {
+    "name": "自立一路、建國三路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2965,
+    "lat": 22.6379,
+    "url": "https://cctv6.kctmc.nat.gov.tw/1dd04532/"
+  },
+  {
+    "name": "興楠路、高速東側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3347,
+    "lat": 22.7305,
+    "url": "https://cctv3.kctmc.nat.gov.tw/481cbf4f/"
+  },
+  {
+    "name": "興楠路、高速西側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3337,
+    "lat": 22.7304,
+    "url": "https://cctv3.kctmc.nat.gov.tw/db5ffc61/"
+  },
+  {
+    "name": "舊凱旋四路、班超路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3238,
+    "lat": 22.6036,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000301"
+  },
+  {
+    "name": "苓雅區-成功二路與林森四路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3,
+    "lat": 22.6083,
+    "url": "https://cctv3.kctmc.nat.gov.tw/cbc0c2dc/"
+  },
+  {
+    "name": "英祥街、凱旋三路(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3266,
+    "lat": 22.6172,
+    "url": "https://cctv4.kctmc.nat.gov.tw/658840f4/"
+  },
+  {
+    "name": "草衙二路、佛德街（東側）",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3239,
+    "lat": 22.5769,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000390"
+  },
+  {
+    "name": "草衙二路、佛德街（西側）",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3239,
+    "lat": 22.5767,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000391"
+  },
+  {
+    "name": "莊敬路、大順二路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3208,
+    "lat": 22.6522,
+    "url": "https://cctv2.kctmc.nat.gov.tw/a0736541/"
+  },
+  {
+    "name": "萬大大橋往東上橋匝道口(南側)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4331,
+    "lat": 22.5921,
+    "url": "https://cctv1.kctmc.nat.gov.tw/e5b8e6af/"
+  },
+  {
+    "name": "萬大大橋往西下橋匝道口(北側)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4331,
+    "lat": 22.5928,
+    "url": "https://cctv4.kctmc.nat.gov.tw/9ac5537e/"
+  },
+  {
+    "name": "蓮海路-中山大學大門停車場出口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2661,
+    "lat": 22.6184,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000123"
+  },
+  {
+    "name": "議會路、自由路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3478,
+    "lat": 22.6253,
+    "url": "https://cctv6.kctmc.nat.gov.tw/aa9f613b/"
+  },
+  {
+    "name": "賢明路、凱旋三路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3254,
+    "lat": 22.609,
+    "url": "https://cctv4.kctmc.nat.gov.tw/b8aef900/"
+  },
+  {
+    "name": "路竹區-中山路中華路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2607,
+    "lat": 22.8577,
+    "url": "https://cctv1.kctmc.nat.gov.tw/2a8cf57e/"
+  },
+  {
+    "name": "軍校路、世運大道(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2925,
+    "lat": 22.7006,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000260"
+  },
+  {
+    "name": "軍校路、加昌路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2914,
+    "lat": 22.7132,
+    "url": "https://cctv4.kctmc.nat.gov.tw/47009f84/"
+  },
+  {
+    "name": "軍校路、緯六路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2925,
+    "lat": 22.6973,
+    "url": "https://cctv10.kctmc.nat.gov.tw/e0b6a68c/"
+  },
+  {
+    "name": "軍校路、軍校路608巷",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2926,
+    "lat": 22.7052,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000405"
+  },
+  {
+    "name": "軍校路、醫院出入口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2925,
+    "lat": 22.7022,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000441"
+  },
+  {
+    "name": "輜汽路、南京路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3455,
+    "lat": 22.6174,
+    "url": "https://cctv6.kctmc.nat.gov.tw/d48eabc7/"
+  },
+  {
+    "name": "輜汽路、武營路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3367,
+    "lat": 22.6165,
+    "url": "https://cctv6.kctmc.nat.gov.tw/a9cb354f/"
+  },
+  {
+    "name": "金福路、平和路(草衙三路)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3285,
+    "lat": 22.5711,
+    "url": "https://cctv4.kctmc.nat.gov.tw/2c95f08f/"
+  },
+  {
+    "name": "雙園大橋西向下橋(北側)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4127,
+    "lat": 22.4978,
+    "url": "https://cctv7.kctmc.nat.gov.tw/play/jpg.php?devid={85972372-4a2c-7794-b53d-7b546626c0f8}&L=dfe8885c1acbe4c5e5fb91e6d9bd3724"
+  },
+  {
+    "name": "青年路二段、光復路一段",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3492,
+    "lat": 22.6292,
+    "url": "https://cctv1.kctmc.nat.gov.tw/4a6130b2/"
+  },
+  {
+    "name": "馬卡道路、明誠四路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2853,
+    "lat": 22.6626,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000373"
+  },
+  {
+    "name": "馬卡道路、美術館路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2819,
+    "lat": 22.6548,
+    "url": "https://cctv1.kctmc.nat.gov.tw/add18c02/"
+  },
+  {
+    "name": "馬卡道路、華安街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2817,
+    "lat": 22.6475,
+    "url": "https://cctv4.kctmc.nat.gov.tw/fdf2d28e/"
+  },
+  {
+    "name": "馬卡道路、青海路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2819,
+    "lat": 22.6516,
+    "url": "https://cctv3.kctmc.nat.gov.tw/e1eba471/"
+  },
+  {
+    "name": "高屏大橋往東上橋匝道口(南側)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4288,
+    "lat": 22.6448,
+    "url": "https://cctv1.kctmc.nat.gov.tw/6680bd18/"
+  },
+  {
+    "name": "高屏大橋往西下橋匝道口(北側)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4282,
+    "lat": 22.6452,
+    "url": "https://cctv6.kctmc.nat.gov.tw/d3601a1b/"
+  },
+  {
+    "name": "高楠公路、加昌路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3221,
+    "lat": 22.7257,
+    "url": "https://cctv3.kctmc.nat.gov.tw/d7c338f4/"
+  },
+  {
+    "name": "高楠公路、楠陽路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3249,
+    "lat": 22.7217,
+    "url": "https://cctv3.kctmc.nat.gov.tw/f640fde7/"
+  },
+  {
+    "name": "高楠公路、水管路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3245,
+    "lat": 22.7067,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000052"
+  },
+  {
+    "name": "高速公路(南下交流道)、鳳楠路(西南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.332,
+    "lat": 22.721,
+    "url": "https://cctv4.kctmc.nat.gov.tw/c3911f71/"
+  },
+  {
+    "name": "高速公路(興西路)、鳳仁路(東北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3332,
+    "lat": 22.7206,
+    "url": "https://cctv3.kctmc.nat.gov.tw/3917f2da/"
+  },
+  {
+    "name": "高鐵路、重信路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3081,
+    "lat": 22.6865,
+    "url": "https://cctv6.kctmc.nat.gov.tw/f6007b0d/"
+  },
+  {
+    "name": "高鳳路、高松路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3711,
+    "lat": 22.5728,
+    "url": "https://cctv1.kctmc.nat.gov.tw/d0bbf71f/"
+  },
+  {
+    "name": "鳥松區-中正路與大埤路、神農路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3641,
+    "lat": 22.6593,
+    "url": "https://cctv6.kctmc.nat.gov.tw/2c740823/"
+  },
+  {
+    "name": "鳥松區-大埤南路與澄清路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.349,
+    "lat": 22.652,
+    "url": "https://cctv3.kctmc.nat.gov.tw/48d2cad0/"
+  },
+  {
+    "name": "鳥松區-澄清路與圓山路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3483,
+    "lat": 22.6503,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000278"
+  },
+  {
+    "name": "鳳山區-中山東路、光遠東路西南角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3679,
+    "lat": 22.6228,
+    "url": "https://cctv1.kctmc.nat.gov.tw/4b6632c7/"
+  },
+  {
+    "name": "鳳山區-五甲一路、南京路東南角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3458,
+    "lat": 22.6047,
+    "url": "https://cctv7.kctmc.nat.gov.tw/play/jpg.php?devid={1bd7d468-24dd-6094-2d34-598be51a7948}&L=dfe8885c1acbe4c5e5fb91e6d9bd3724"
+  },
+  {
+    "name": "鳳山區-五甲一路、瑞隆東路西北角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3465,
+    "lat": 22.6069,
+    "url": "https://cctv1.kctmc.nat.gov.tw/a32d1d17/"
+  },
+  {
+    "name": "鳳山區-光明路三段、江山路南側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4024,
+    "lat": 22.6359,
+    "url": "https://cctv1.kctmc.nat.gov.tw/d4a2d7a4/"
+  },
+  {
+    "name": "鳳山區-光明路二段、琉球路南側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4134,
+    "lat": 22.6115,
+    "url": "https://cctv1.kctmc.nat.gov.tw/c1d42d84/"
+  },
+  {
+    "name": "鳳山區-國泰路二段、五甲二路西北角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3534,
+    "lat": 22.6165,
+    "url": "https://cctv1.kctmc.nat.gov.tw/ac2ce75d/"
+  },
+  {
+    "name": "鳳山區-國泰路二段、南京路西南角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3454,
+    "lat": 22.6216,
+    "url": "https://cctv2.kctmc.nat.gov.tw/558e85c5/"
+  },
+  {
+    "name": "鳳山區-國泰路二段、青年路一段東北角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3492,
+    "lat": 22.6188,
+    "url": "https://cctv4.kctmc.nat.gov.tw/716795c3/"
+  },
+  {
+    "name": "鳳山區-縣188、光明路東側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4202,
+    "lat": 22.5892,
+    "url": "https://cctv1.kctmc.nat.gov.tw/cedcf37d/"
+  },
+  {
+    "name": "鳳山區-縣188、光明路西側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4198,
+    "lat": 22.5889,
+    "url": "https://c02.twipcam.com/cam/proxy.php?id=khh-000177"
+  },
+  {
+    "name": "鳳山區-縣188、華中路東南角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.429,
+    "lat": 22.5916,
+    "url": "https://cctv3.kctmc.nat.gov.tw/50dc8e4b/"
+  },
+  {
+    "name": "鳳山區-縣188、華中路西北角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4284,
+    "lat": 22.5923,
+    "url": "https://cctv3.kctmc.nat.gov.tw/1acae905/"
+  },
+  {
+    "name": "鳳山區-縣188、鳳林路北側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4049,
+    "lat": 22.587,
+    "url": "https://cctv1.kctmc.nat.gov.tw/7b435e24/"
+  },
+  {
+    "name": "鳳山區-高速公路東側、鳳南路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3398,
+    "lat": 22.5958,
+    "url": "https://cctv4.kctmc.nat.gov.tw/17746ed9/"
+  },
+  {
+    "name": "鳳山區-高速公路西側、三商街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3388,
+    "lat": 22.5958,
+    "url": "https://cctv4.kctmc.nat.gov.tw/75f7e057/"
+  },
+  {
+    "name": "鳳山區-鳳屏一路、九和路西側",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4171,
+    "lat": 22.6419,
+    "url": "https://cctv6.kctmc.nat.gov.tw/e83a15ce/"
+  },
+  {
+    "name": "鳳山區-鳳屏一路、九和路西北角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4182,
+    "lat": 22.6421,
+    "url": "https://cctv1.kctmc.nat.gov.tw/60c7b824/"
+  },
+  {
+    "name": "鳳山區-鳳屏一路、光明路三段東北角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4018,
+    "lat": 22.6396,
+    "url": "https://cctv1.kctmc.nat.gov.tw/2bdc8df5/"
+  },
+  {
+    "name": "鳳山區-鳳屏一路、光明路三段西南角",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.4011,
+    "lat": 22.6392,
+    "url": "https://cctv6.kctmc.nat.gov.tw/115982e6/"
+  },
+  {
+    "name": "鳳東路(台22)、義大路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3678,
+    "lat": 22.7607,
+    "url": "https://cctv4.kctmc.nat.gov.tw/f7ad8f9a/"
+  },
+  {
+    "name": "鳳松路、經武路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3639,
+    "lat": 22.6418,
+    "url": "https://cctv6.kctmc.nat.gov.tw/4e8bbb22/"
+  },
+  {
+    "name": "鹽埕區-大勇路與公園二路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2827,
+    "lat": 22.6216,
+    "url": "https://cctv3.kctmc.nat.gov.tw/1c1fa564/"
+  },
+  {
+    "name": "鹽埕區-大義街與公園二路交岔路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2856,
+    "lat": 22.6202,
+    "url": "https://cctv6.kctmc.nat.gov.tw/11a631f9/"
+  },
+  {
+    "name": "鼓山一路、大公路",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2803,
+    "lat": 22.6293,
+    "url": "https://cctv2.kctmc.nat.gov.tw/f2514485/"
+  },
+  {
+    "name": "鼓山一路、臨海二路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.275,
+    "lat": 22.6212,
+    "url": "https://cctv10.kctmc.nat.gov.tw/7929797a/"
+  },
+  {
+    "name": "鼓山二路、北斗街",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2825,
+    "lat": 22.6327,
+    "url": "https://cctv2.kctmc.nat.gov.tw/46c411a7/"
+  },
+  {
+    "name": "鼓山二路、興隆路(東南角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2812,
+    "lat": 22.6361,
+    "url": "https://cctv1.kctmc.nat.gov.tw/cb0e5a7e/"
+  },
+  {
+    "name": "鼓山二路、興隆路(西北角)",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2811,
+    "lat": 22.6362,
+    "url": "https://cctv1.kctmc.nat.gov.tw/7b136933/"
+  },
+  {
+    "name": "鼓山渡輪站",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.2702,
+    "lat": 22.6198,
+    "url": "https://cctv3.kctmc.nat.gov.tw/ddb9fc98/"
+  },
+  {
+    "name": "龍德路、106巷路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3004,
+    "lat": 22.6542,
+    "url": "https://cctv4.kctmc.nat.gov.tw/094b989a/"
+  },
+  {
+    "name": "龍德路、83巷路口",
+    "district": "高雄市區",
+    "source": "kaohsiung",
+    "area": "高雄",
+    "lon": 120.3011,
+    "lat": 22.6541,
+    "url": "https://cctv4.kctmc.nat.gov.tw/7e61d64b/"
+  }
+]
