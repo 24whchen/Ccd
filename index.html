@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>整合道路監視器</title>
+<meta name="description" content="臺南／高雄市區、國道與省道即時道路監視器，自訂監視牆">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>整合道路監視器</h1>
+  <p id="statusLine">載入監視器清單中…</p>
+</header>
+
+<nav id="tabs">
+  <button data-tab="wall" class="active">監視牆</button>
+  <button data-tab="find">找監視器</button>
+  <button data-tab="parking">休息站車位</button>
+</nav>
+
+<main>
+  <!-- 監視牆 -->
+  <section id="tab-wall" class="tab active">
+    <div class="row wrap" id="boardChips"></div>
+    <div class="row wrap">
+      <button id="btnNewBoard">＋新增分組</button>
+      <button id="btnEditGroups">編輯分組</button>
+      <button id="btnPauseAll">暫停全部</button>
+      <label class="colsLabel">每列
+        <select id="colsSelect">
+          <option value="1">1 支</option>
+          <option value="2">2 支</option>
+          <option value="3">3 支</option>
+        </select>
+      </label>
+      <button id="btnEditWall">編輯畫面</button>
+    </div>
+    <div id="wallGrid"></div>
+    <p id="wallEmpty" class="hint" hidden>這個分組還沒有畫面。去「找監視器」用地圖或清單找，預覽後按「＋加入」。</p>
+    <div class="row wrap backup">
+      <button id="btnExport">匯出看板備份</button>
+      <label class="fileBtn">匯入看板備份<input type="file" id="importFile" accept="application/json" hidden></label>
+    </div>
+    <p class="hint">看板存在這支手機的瀏覽器裡，換手機或清除瀏覽器資料前，先匯出備份。</p>
+  </section>
+
+  <!-- 找監視器 -->
+  <section id="tab-find" class="tab">
+    <div class="row wrap" id="sourceChips"></div>
+    <div class="row">
+      <input id="keyword" type="search" placeholder="輸入路名、路口或里程，例如：中華東路、台1線 313K" autocomplete="off">
+    </div>
+    <div class="row wrap">
+      <select id="districtSelect"><option value="">全部行政區／路線</option></select>
+      <button id="btnLocate">找我附近的</button>
+      <button id="btnResetMap">回到臺南—高雄全區</button>
+      <button id="btnToggleMode">清單找</button>
+      <button id="btnRefreshList">更新清單</button>
+    </div>
+    <p class="hint" id="findHint"></p>
+    <div id="map"></div>
+    <div id="preview" hidden></div>
+    <div id="resultList" hidden></div>
+  </section>
+
+  <!-- 休息站車位 -->
+  <section id="tab-parking" class="tab">
+    <p class="hint" id="parkingHint">臺南國道服務區／休息站（高雄段無服務區）。</p>
+    <div id="parkingList"></div>
+  </section>
+</main>
+
+<!-- 編輯分組面板 -->
+<div id="groupPanel" class="sheet" hidden>
+  <div class="sheetCard">
+    <div class="row between"><h2>編輯分組</h2><button id="btnCloseGroups">關閉</button></div>
+    <div id="groupList"></div>
+    <h3 id="groupItemsTitle"></h3>
+    <div id="groupItems"></div>
+  </div>
+</div>
+
+<!-- 放大畫面 -->
+<div id="lightbox" hidden>
+  <div class="row between lightboxBar">
+    <span id="lightboxName"></span>
+    <button id="btnCloseLightbox">關閉</button>
+  </div>
+  <div id="lightboxStream"></div>
+  <div class="row between lightboxBar">
+    <button id="btnPrev">上一支</button>
+    <button id="btnNext">下一支</button>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
