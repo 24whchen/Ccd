@@ -1,0 +1,2405 @@
+[
+  {
+    "name": "台17甲線 19K+900",
+    "district": "台17甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1903,
+    "lat": 22.914,
+    "url": "https://cctv-ss04.thb.gov.tw:443/T17A-19K+900"
+  },
+  {
+    "name": "台17甲線 24K+350",
+    "district": "台17甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2237,
+    "lat": 22.8955,
+    "url": "https://cctv-ss04.thb.gov.tw:443/T17A-24K+350"
+  },
+  {
+    "name": "台17線 129K+200",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1743,
+    "lat": 23.3745,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-129K+200"
+  },
+  {
+    "name": "台17線 139K+500",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1463,
+    "lat": 23.296,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-139K+500"
+  },
+  {
+    "name": "台17線 139K+630",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1462,
+    "lat": 23.2947,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-139K+630"
+  },
+  {
+    "name": "台17線 140K+330",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.142,
+    "lat": 23.2898,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-140K+330"
+  },
+  {
+    "name": "台17線 141K+250",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1364,
+    "lat": 23.284,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-141K+250"
+  },
+  {
+    "name": "台17線 142K+400",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1288,
+    "lat": 23.2772,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-142K+400"
+  },
+  {
+    "name": "台17線 159K+830",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1319,
+    "lat": 23.118,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-159K+830(N)"
+  },
+  {
+    "name": "台17線 162K+900",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1317,
+    "lat": 23.0949,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-162K+900"
+  },
+  {
+    "name": "台17線 163K+000",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1317,
+    "lat": 23.0943,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-163K+000"
+  },
+  {
+    "name": "台17線 164K+435",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1356,
+    "lat": 23.0817,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-164K+435"
+  },
+  {
+    "name": "台17線 166K+300",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.134,
+    "lat": 23.0607,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-166K+300"
+  },
+  {
+    "name": "台17線 182K+720",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1758,
+    "lat": 22.9394,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-182K+720(S)"
+  },
+  {
+    "name": "台17線 182K+950",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1762,
+    "lat": 22.9375,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-182K+950"
+  },
+  {
+    "name": "台17線 183K+500",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1767,
+    "lat": 22.9321,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T17-183K+500"
+  },
+  {
+    "name": "台17線 194K+750",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2251,
+    "lat": 22.8748,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T17-194K+750"
+  },
+  {
+    "name": "台17線 209K+900",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.2618,
+    "lat": 22.7466,
+    "url": "https://cctv-ss04.thb.gov.tw:443/T17-209K+900"
+  },
+  {
+    "name": "台17線 243K+200",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3633,
+    "lat": 22.5098,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T17-243K+200"
+  },
+  {
+    "name": "台17線 249K+000",
+    "district": "台17線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4152,
+    "lat": 22.4979,
+    "url": "https://cctv-ss04.thb.gov.tw:443/T17-249K+000"
+  },
+  {
+    "name": "台19甲線 14K+050",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2657,
+    "lat": 23.1979,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19A-14K+050"
+  },
+  {
+    "name": "台19甲線 17K+255",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2542,
+    "lat": 23.1767,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19A-17K+255"
+  },
+  {
+    "name": "台19甲線 19K+445",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2704,
+    "lat": 23.1645,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19A-19K+445"
+  },
+  {
+    "name": "台19甲線 32K+800",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2998,
+    "lat": 23.0536,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19A-32K+800S"
+  },
+  {
+    "name": "台19甲線 33K+940",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3002,
+    "lat": 23.0531,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19A-33K+940"
+  },
+  {
+    "name": "台19甲線 35K+900",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3171,
+    "lat": 23.0502,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19A-35K+900"
+  },
+  {
+    "name": "台19甲線 45K+150",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3162,
+    "lat": 22.977,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19A-45K+150"
+  },
+  {
+    "name": "台19甲線 45K+500",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3197,
+    "lat": 22.9746,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19A-45K+500"
+  },
+  {
+    "name": "台19甲線 54K+992",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3525,
+    "lat": 22.904,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19A-54K+992"
+  },
+  {
+    "name": "台19甲線 57K+212",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3385,
+    "lat": 22.8905,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19A-57K+212"
+  },
+  {
+    "name": "台19甲線 57K+715",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3358,
+    "lat": 22.8875,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19A-57K+715"
+  },
+  {
+    "name": "台19甲線 60K+000",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3257,
+    "lat": 22.8721,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T19A-60K+000"
+  },
+  {
+    "name": "台19甲線 62K+500",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3247,
+    "lat": 22.8501,
+    "url": "https://cctv-ss04.thb.gov.tw:443/T19A-62K+500"
+  },
+  {
+    "name": "台19甲線 70K+050",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.2906,
+    "lat": 22.7942,
+    "url": "https://cctv-ss04.thb.gov.tw:443/T19A-70K+050"
+  },
+  {
+    "name": "台19甲線 9K+450",
+    "district": "台19甲線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2733,
+    "lat": 23.2368,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19A-9K+450"
+  },
+  {
+    "name": "台19線 111K+100",
+    "district": "台19線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.205,
+    "lat": 23.2583,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19-111K+100"
+  },
+  {
+    "name": "台19線 122K+080",
+    "district": "台19線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1793,
+    "lat": 23.1719,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19-122K+080"
+  },
+  {
+    "name": "台19線 129K+500",
+    "district": "台19線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2035,
+    "lat": 23.112,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19-129K+500"
+  },
+  {
+    "name": "台19線 132K+300",
+    "district": "台19線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2103,
+    "lat": 23.0873,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19-132K+300"
+  },
+  {
+    "name": "台19線 137K+900",
+    "district": "台19線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2156,
+    "lat": 23.041,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19-137K+900"
+  },
+  {
+    "name": "台19線 99K+550",
+    "district": "台19線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2507,
+    "lat": 23.3316,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T19-99K+550"
+  },
+  {
+    "name": "台1戊線 8K+700",
+    "district": "台1戊線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3891,
+    "lat": 22.6339,
+    "url": "https://cctv-ss04.thb.gov.tw:443/T1E-8K+700"
+  },
+  {
+    "name": "台1線 274K+335",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3993,
+    "lat": 23.4348,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-274K+335"
+  },
+  {
+    "name": "台1線 276K+050",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3898,
+    "lat": 23.42,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-276K+050"
+  },
+  {
+    "name": "台1線 276K+299",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3896,
+    "lat": 23.4196,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-276K+299"
+  },
+  {
+    "name": "台1線 276K+588",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3876,
+    "lat": 23.4161,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-276K+588"
+  },
+  {
+    "name": "台1線 277K+700",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3827,
+    "lat": 23.4055,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-277K+700-1"
+  },
+  {
+    "name": "台1線 280K+145",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3692,
+    "lat": 23.3801,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-280K+145"
+  },
+  {
+    "name": "台1線 290K+170",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3263,
+    "lat": 23.3099,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-290K+170"
+  },
+  {
+    "name": "台1線 308K+800",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3407,
+    "lat": 23.1649,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-308K+800"
+  },
+  {
+    "name": "台1線 309K+120",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3411,
+    "lat": 23.1618,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-309K+120"
+  },
+  {
+    "name": "台1線 313K+400",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3188,
+    "lat": 23.1275,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-313K+400"
+  },
+  {
+    "name": "台1線 313K+950",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3187,
+    "lat": 23.1253,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-313K+950"
+  },
+  {
+    "name": "台1線 321K+710",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2887,
+    "lat": 23.0661,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-321K+710(S)"
+  },
+  {
+    "name": "台1線 322K+240",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2806,
+    "lat": 23.0612,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-322K+240"
+  },
+  {
+    "name": "台1線 326K+170",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2546,
+    "lat": 23.0421,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-326K+170"
+  },
+  {
+    "name": "台1線 326K+810",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2481,
+    "lat": 23.0419,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-326K+810"
+  },
+  {
+    "name": "台1線 328K+090",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2363,
+    "lat": 23.0405,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-328K+090"
+  },
+  {
+    "name": "台1線 330K+550",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2194,
+    "lat": 23.0248,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-330K+550"
+  },
+  {
+    "name": "台1線 330K+940",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2199,
+    "lat": 23.0226,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-330K+940"
+  },
+  {
+    "name": "台1線 332K+600",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2314,
+    "lat": 23.0127,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-332K+600"
+  },
+  {
+    "name": "台1線 333K+900",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.235,
+    "lat": 23.002,
+    "url": "https://cctv-ss07.thb.gov.tw:443/T1-333K+900"
+  },
+  {
+    "name": "台1線 342K+590",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.221,
+    "lat": 22.9333,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-342K+590(S)"
+  },
+  {
+    "name": "台1線 342K+603",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2209,
+    "lat": 22.9332,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-342K+603"
+  },
+  {
+    "name": "台1線 343K+191",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2212,
+    "lat": 22.928,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-343K+191"
+  },
+  {
+    "name": "台1線 343K+900",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2244,
+    "lat": 22.9222,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T1-343K+900(N)"
+  },
+  {
+    "name": "台1線 350K+200",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2537,
+    "lat": 22.8742,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T1-350K+200"
+  },
+  {
+    "name": "台1線 351K+100",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.2562,
+    "lat": 22.8667,
+    "url": "https://cctv-ss04.thb.gov.tw:443/T1-351K+100"
+  },
+  {
+    "name": "台1線 360K+200",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.2939,
+    "lat": 22.8003,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T1-360K+200"
+  },
+  {
+    "name": "台1線 371K+750",
+    "district": "台1線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3231,
+    "lat": 22.7001,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T1-371K+750"
+  },
+  {
+    "name": "台20線 0K+036",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.8252,
+    "lat": 23.2659,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T20-105-0K+036"
+  },
+  {
+    "name": "台20線 103K+950",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.8199,
+    "lat": 23.2579,
+    "url": "https://cctv-ss04.thb.gov.tw:443/T20-103K+950"
+  },
+  {
+    "name": "台20線 104K+600",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.8251,
+    "lat": 23.2611,
+    "url": "https://cctv-ss04.thb.gov.tw:443/T20-104K+600"
+  },
+  {
+    "name": "台20線 13K+580",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3171,
+    "lat": 23.0463,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-13K+580"
+  },
+  {
+    "name": "台20線 14K+450",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3225,
+    "lat": 23.0524,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-14K+450"
+  },
+  {
+    "name": "台20線 16K+910",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.341,
+    "lat": 23.066,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-16K+910"
+  },
+  {
+    "name": "台20線 17K+850",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3494,
+    "lat": 23.0678,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-17K+850"
+  },
+  {
+    "name": "台20線 18K+550",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.356,
+    "lat": 23.0702,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-18K+550"
+  },
+  {
+    "name": "台20線 20K+230",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3689,
+    "lat": 23.0794,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-20K+230"
+  },
+  {
+    "name": "台20線 23K+550",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3901,
+    "lat": 23.0618,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-23K+550"
+  },
+  {
+    "name": "台20線 24K+330",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.917,
+    "lat": 23.2769,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T20-105-24K+330"
+  },
+  {
+    "name": "台20線 35K+990",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.461,
+    "lat": 23.12,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-35K+990"
+  },
+  {
+    "name": "台20線 36K+410",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4652,
+    "lat": 23.1207,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-36K+410"
+  },
+  {
+    "name": "台20線 3K+530",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2295,
+    "lat": 23.013,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-3K+530"
+  },
+  {
+    "name": "台20線 3K+980",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.233,
+    "lat": 23.0143,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-3K+980"
+  },
+  {
+    "name": "台20線 42K+904",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4984,
+    "lat": 23.0747,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-42K+904"
+  },
+  {
+    "name": "台20線 48K+550",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.5302,
+    "lat": 23.0771,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-48K+550"
+  },
+  {
+    "name": "台20線 51K+935",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.5517,
+    "lat": 23.0706,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-51K+935"
+  },
+  {
+    "name": "台20線 52K+090",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.5524,
+    "lat": 23.0694,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-52K+090"
+  },
+  {
+    "name": "台20線 6K+080",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2515,
+    "lat": 23.0231,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-6K+080"
+  },
+  {
+    "name": "台20線 72K+500",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.6727,
+    "lat": 23.0729,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-72K+500"
+  },
+  {
+    "name": "台20線 72K+780",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.6741,
+    "lat": 23.0748,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T20-72K+780"
+  },
+  {
+    "name": "台20線 78K+200",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.6983,
+    "lat": 23.1075,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T20-78K+200-1"
+  },
+  {
+    "name": "台20線 78K+200",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.6984,
+    "lat": 23.1076,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T20-78K+200-2"
+  },
+  {
+    "name": "台20線 82K+050",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.7117,
+    "lat": 23.1257,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T20-82K+050"
+  },
+  {
+    "name": "台20線 82K+850",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.7165,
+    "lat": 23.1293,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T20-82K+850"
+  },
+  {
+    "name": "台20線 84K+750",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.7306,
+    "lat": 23.1372,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T20-84K+750"
+  },
+  {
+    "name": "台20線 89K+400",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.7636,
+    "lat": 23.1587,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T20-89K+400"
+  },
+  {
+    "name": "台20線 90K+700",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.7743,
+    "lat": 23.1626,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T20-90K+700"
+  },
+  {
+    "name": "台20線 9K+600",
+    "district": "台20線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2834,
+    "lat": 23.0328,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T20-9K+600"
+  },
+  {
+    "name": "台22線 10K+000",
+    "district": "台22線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4019,
+    "lat": 22.7725,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T22-10K+000"
+  },
+  {
+    "name": "台22線 16K+000",
+    "district": "台22線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4493,
+    "lat": 22.7713,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T22-16K+000"
+  },
+  {
+    "name": "台22線 25K+700",
+    "district": "台22線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.5377,
+    "lat": 22.7808,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T22-25K+700"
+  },
+  {
+    "name": "台22線 27K+850",
+    "district": "台22線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.5579,
+    "lat": 22.7848,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T22-27K+850"
+  },
+  {
+    "name": "台22線 31K+100",
+    "district": "台22線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.5791,
+    "lat": 22.8054,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T22-31K+100"
+  },
+  {
+    "name": "台22線 5K+250",
+    "district": "台22線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3599,
+    "lat": 22.7582,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T22-5K+250"
+  },
+  {
+    "name": "台24線 15K+800",
+    "district": "台24線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.6083,
+    "lat": 22.7225,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T24-15K+800"
+  },
+  {
+    "name": "台24線 26K+550",
+    "district": "台24線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.6715,
+    "lat": 22.7339,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T24-26K+550"
+  },
+  {
+    "name": "台24線 31K+650",
+    "district": "台24線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.7027,
+    "lat": 22.749,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T24-31K+650"
+  },
+  {
+    "name": "台24線 32K+400",
+    "district": "台24線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.7083,
+    "lat": 22.7461,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T24-32K+400"
+  },
+  {
+    "name": "台25線 18K+175",
+    "district": "台25線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3978,
+    "lat": 22.5013,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T25-18K+175"
+  },
+  {
+    "name": "台25線 2K+550",
+    "district": "台25線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3728,
+    "lat": 22.6229,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T25-2K+550"
+  },
+  {
+    "name": "台25線 5K+500",
+    "district": "台25線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3949,
+    "lat": 22.6084,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T25-5K+500"
+  },
+  {
+    "name": "台25線 7K+400",
+    "district": "台25線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4026,
+    "lat": 22.5928,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T25-7K+400"
+  },
+  {
+    "name": "台25線 8K+000",
+    "district": "台25線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4046,
+    "lat": 22.5873,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T25-8K+000"
+  },
+  {
+    "name": "台27甲線 1K+300",
+    "district": "台27甲線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.6409,
+    "lat": 22.9963,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T27A-1K+300"
+  },
+  {
+    "name": "台27甲線 5K+620",
+    "district": "台27甲線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.6426,
+    "lat": 22.9636,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T27A-5K+620"
+  },
+  {
+    "name": "台27甲線 7K+000",
+    "district": "台27甲線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.6418,
+    "lat": 22.9513,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T27A-7K+000"
+  },
+  {
+    "name": "台27線 11K+070",
+    "district": "台27線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.643,
+    "lat": 22.9952,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T27-11K+070"
+  },
+  {
+    "name": "台27線 24K+500",
+    "district": "台27線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.6485,
+    "lat": 22.8801,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T27-24K+500"
+  },
+  {
+    "name": "台27線 36K+200",
+    "district": "台27線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.6111,
+    "lat": 22.7955,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T27-36K+200"
+  },
+  {
+    "name": "台27線 3K+850",
+    "district": "台27線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.6676,
+    "lat": 23.0427,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T27-3K+850"
+  },
+  {
+    "name": "台27線 40K+400",
+    "district": "台27線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.5904,
+    "lat": 22.7717,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T27-40K+400"
+  },
+  {
+    "name": "台27線 41K+950",
+    "district": "台27線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.5807,
+    "lat": 22.7605,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T27-41K+950"
+  },
+  {
+    "name": "台28線 12K+600",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3424,
+    "lat": 22.8817,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T28-12K+600"
+  },
+  {
+    "name": "台28線 15K+450",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3656,
+    "lat": 22.8768,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T28-15K+450"
+  },
+  {
+    "name": "台28線 16K+260",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3707,
+    "lat": 22.8778,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T28-16K+260"
+  },
+  {
+    "name": "台28線 21K+030",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.406,
+    "lat": 22.8937,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T28-21K+030"
+  },
+  {
+    "name": "台28線 23K+680",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.426,
+    "lat": 22.885,
+    "url": "https://cctv-ss07.thb.gov.tw:443/T28-23K+680-1"
+  },
+  {
+    "name": "台28線 23K+680",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.426,
+    "lat": 22.885,
+    "url": "https://cctv-ss07.thb.gov.tw:443/T28-23k+680-2"
+  },
+  {
+    "name": "台28線 25K+500",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4421,
+    "lat": 22.8857,
+    "url": "https://cctv-ss07.thb.gov.tw:443/T28-25K+500"
+  },
+  {
+    "name": "台28線 31K+200",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4908,
+    "lat": 22.8818,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T28-31K+200-1"
+  },
+  {
+    "name": "台28線 31K+200",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4909,
+    "lat": 22.8819,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T28-31K+200-2"
+  },
+  {
+    "name": "台28線 31K+680",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4955,
+    "lat": 22.8829,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T28-31K+680"
+  },
+  {
+    "name": "台28線 31K+800",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4964,
+    "lat": 22.8832,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T28-31K+800"
+  },
+  {
+    "name": "台28線 35K+800",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.5349,
+    "lat": 22.8858,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T28-35K+800"
+  },
+  {
+    "name": "台28線 43K+900",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.6011,
+    "lat": 22.8768,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T28-43K+900"
+  },
+  {
+    "name": "台28線 47K+300",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.6249,
+    "lat": 22.8923,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T28-47K+300"
+  },
+  {
+    "name": "台28線 4K+900",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2714,
+    "lat": 22.8801,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T28-4K+900"
+  },
+  {
+    "name": "台28線 8K+600",
+    "district": "台28線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3072,
+    "lat": 22.8778,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T28-8K+600"
+  },
+  {
+    "name": "台29線 11K+500",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.636,
+    "lat": 23.1564,
+    "url": "https://cctv-ss07.thb.gov.tw:443/T29-11K+500"
+  },
+  {
+    "name": "台29線 23K+900",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.6366,
+    "lat": 23.1529,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T29-23K+900"
+  },
+  {
+    "name": "台29線 2K+800",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.712,
+    "lat": 23.2652,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-2K+800"
+  },
+  {
+    "name": "台29線 38K+200",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.5715,
+    "lat": 23.0629,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-38K+200"
+  },
+  {
+    "name": "台29線 3K+500",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.7061,
+    "lat": 23.2624,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T29-3K+500"
+  },
+  {
+    "name": "台29線 41K+200",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.5521,
+    "lat": 23.0453,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-41K+200"
+  },
+  {
+    "name": "台29線 42K+800",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.5573,
+    "lat": 23.0356,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-42K+800"
+  },
+  {
+    "name": "台29線 45K+450",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.57,
+    "lat": 23.0195,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-45K+450"
+  },
+  {
+    "name": "台29線 51K+400",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.5542,
+    "lat": 22.9818,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-51K+400"
+  },
+  {
+    "name": "台29線 62K+150",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4927,
+    "lat": 22.9117,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-62K+150"
+  },
+  {
+    "name": "台29線 63K+450",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4841,
+    "lat": 22.9034,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T29-63K+450"
+  },
+  {
+    "name": "台29線 66K+750",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4816,
+    "lat": 22.8769,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-66K+750"
+  },
+  {
+    "name": "台29線 67K+700",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4819,
+    "lat": 22.8772,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-67K+700"
+  },
+  {
+    "name": "台29線 79K+950",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4478,
+    "lat": 22.7673,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-79K+950"
+  },
+  {
+    "name": "台29線 7K+700",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.6977,
+    "lat": 23.2373,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-7K+700"
+  },
+  {
+    "name": "台29線 81K+050",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4476,
+    "lat": 22.7563,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-81K+050"
+  },
+  {
+    "name": "台29線 94K+250",
+    "district": "台29線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4199,
+    "lat": 22.6453,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T29-94K+250"
+  },
+  {
+    "name": "台39線 10K+700",
+    "district": "台39線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2777,
+    "lat": 22.9415,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T39-10K+700(S)"
+  },
+  {
+    "name": "台39線 10K+750",
+    "district": "台39線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2782,
+    "lat": 22.9415,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T39-10K+750(N)"
+  },
+  {
+    "name": "台39線 16K+950",
+    "district": "台39線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3016,
+    "lat": 22.8943,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T39-16K+950"
+  },
+  {
+    "name": "台39線 2K+570",
+    "district": "台39線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2876,
+    "lat": 23.0117,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T39-2K+570(N)"
+  },
+  {
+    "name": "台39線 2K+600",
+    "district": "台39線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2871,
+    "lat": 23.0115,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T39-2K+600(S)"
+  },
+  {
+    "name": "台3線 325K+320",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.6152,
+    "lat": 23.3336,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T3-325K+320"
+  },
+  {
+    "name": "台3線 328K+570",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.6136,
+    "lat": 23.3131,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T3-328K+570"
+  },
+  {
+    "name": "台3線 331K+780",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.6311,
+    "lat": 23.3017,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T3-331K+780"
+  },
+  {
+    "name": "台3線 334K+800",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.6065,
+    "lat": 23.3084,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T3-334K+800"
+  },
+  {
+    "name": "台3線 335K+500",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.6013,
+    "lat": 23.3068,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T3-335K+500"
+  },
+  {
+    "name": "台3線 337K+543",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.5936,
+    "lat": 23.2906,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T3-337K+543"
+  },
+  {
+    "name": "台3線 342K+510",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.5859,
+    "lat": 23.2669,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T3-342K+510"
+  },
+  {
+    "name": "台3線 350K+710",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.5663,
+    "lat": 23.2334,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T3-350K+710"
+  },
+  {
+    "name": "台3線 365K+550",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4903,
+    "lat": 23.1854,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T3-365K+550"
+  },
+  {
+    "name": "台3線 378K+900",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4885,
+    "lat": 23.0817,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T3-378K+900"
+  },
+  {
+    "name": "台3線 379K+377",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4878,
+    "lat": 23.0779,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T3-379K+377"
+  },
+  {
+    "name": "台3線 389K+000",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4685,
+    "lat": 23.0053,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T3-389K+000"
+  },
+  {
+    "name": "台3線 392K+400",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4678,
+    "lat": 22.9956,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T3-392K+400"
+  },
+  {
+    "name": "台3線 396K+050",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.467,
+    "lat": 22.9474,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T3-396K+050"
+  },
+  {
+    "name": "台3線 399K+800",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4575,
+    "lat": 22.9173,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T3-399K+800"
+  },
+  {
+    "name": "台3線 404K+250",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4834,
+    "lat": 22.8947,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T3-404K+250"
+  },
+  {
+    "name": "台3線 404K+900",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.485,
+    "lat": 22.8895,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T3-404K+900"
+  },
+  {
+    "name": "台3線 405K+700",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4847,
+    "lat": 22.8821,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T3-405K+700"
+  },
+  {
+    "name": "台3線 405K+950",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4838,
+    "lat": 22.8804,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T3-405K+950"
+  },
+  {
+    "name": "台3線 416K+000",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.5014,
+    "lat": 22.8013,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T3-416K+000"
+  },
+  {
+    "name": "台3線 424K+900",
+    "district": "台3線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4886,
+    "lat": 22.7253,
+    "url": "https://cctv-ss05.thb.gov.tw:443/T3-424K+900"
+  },
+  {
+    "name": "台61線 267K+170",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1629,
+    "lat": 23.4158,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-267K+170"
+  },
+  {
+    "name": "台61線 269K+300",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.168,
+    "lat": 23.3974,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-269K+300"
+  },
+  {
+    "name": "台61線 270K+550",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.164,
+    "lat": 23.3868,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-270K+550N"
+  },
+  {
+    "name": "台61線 271K+000",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1611,
+    "lat": 23.3838,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-271K+000"
+  },
+  {
+    "name": "台61線 272K+420",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1552,
+    "lat": 23.373,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-272K+420"
+  },
+  {
+    "name": "台61線 272K+470",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1548,
+    "lat": 23.3726,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-272K+470"
+  },
+  {
+    "name": "台61線 272K+551",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1549,
+    "lat": 23.3718,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-272K+551"
+  },
+  {
+    "name": "台61線 274K+081",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1556,
+    "lat": 23.3581,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-274K+081"
+  },
+  {
+    "name": "台61線 280K+000",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1493,
+    "lat": 23.306,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-280K+000"
+  },
+  {
+    "name": "台61線 282K+644",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1329,
+    "lat": 23.288,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-282K+644"
+  },
+  {
+    "name": "台61線 283K+700",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.127,
+    "lat": 23.2803,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-283K+700"
+  },
+  {
+    "name": "台61線 284K+810",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1192,
+    "lat": 23.2728,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-284K+810"
+  },
+  {
+    "name": "台61線 289K+200",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1048,
+    "lat": 23.2368,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-289K+200"
+  },
+  {
+    "name": "台61線 292K+014",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.0986,
+    "lat": 23.212,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-292K+014"
+  },
+  {
+    "name": "台61線 297K+300",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.0895,
+    "lat": 23.1654,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-297K+300"
+  },
+  {
+    "name": "台61線 298K+580",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.0897,
+    "lat": 23.1539,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-298K+580"
+  },
+  {
+    "name": "台61線 298K+720",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.0895,
+    "lat": 23.1527,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-298K+720(S)"
+  },
+  {
+    "name": "台61線 299K+495",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.0896,
+    "lat": 23.1456,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-299K+495"
+  },
+  {
+    "name": "台61線 304K+180",
+    "district": "台61線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.0867,
+    "lat": 23.1034,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T61-304K+180"
+  },
+  {
+    "name": "台82線 25K+000",
+    "district": "台82線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.385,
+    "lat": 23.4185,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T82-25K+000"
+  },
+  {
+    "name": "台82線 25K+340",
+    "district": "台82線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3832,
+    "lat": 23.4191,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T82-25K+340"
+  },
+  {
+    "name": "台84線 10K+700",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2141,
+    "lat": 23.2356,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-10K+700"
+  },
+  {
+    "name": "台84線 11K+900",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.222,
+    "lat": 23.2276,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-11K+900"
+  },
+  {
+    "name": "台84線 13K+410",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2348,
+    "lat": 23.2209,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-133K+410"
+  },
+  {
+    "name": "台84線 14K+900",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2476,
+    "lat": 23.2145,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T85-14K+900"
+  },
+  {
+    "name": "台84線 16K+700",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2606,
+    "lat": 23.2035,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-16K+700"
+  },
+  {
+    "name": "台84線 17K+453",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2659,
+    "lat": 23.1989,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-17K+453"
+  },
+  {
+    "name": "台84線 17K+454",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2659,
+    "lat": 23.1986,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-17K+454"
+  },
+  {
+    "name": "台84線 18K+260",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2714,
+    "lat": 23.1937,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-18K+260"
+  },
+  {
+    "name": "台84線 1K+300",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1378,
+    "lat": 23.2745,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-1K-300"
+  },
+  {
+    "name": "台84線 20K+680",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2903,
+    "lat": 23.1839,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-20K+680"
+  },
+  {
+    "name": "台84線 21K+151",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2948,
+    "lat": 23.1834,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-21K+151"
+  },
+  {
+    "name": "台84線 22K+050",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3031,
+    "lat": 23.1803,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-22K+050"
+  },
+  {
+    "name": "台84線 25K+300",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3344,
+    "lat": 23.1628,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-25K+300"
+  },
+  {
+    "name": "台84線 27K+020",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3461,
+    "lat": 23.1653,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-27K+020"
+  },
+  {
+    "name": "台84線 32K+333",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3778,
+    "lat": 23.1394,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-32K+333"
+  },
+  {
+    "name": "台84線 35K+120",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4042,
+    "lat": 23.1411,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-35K+120"
+  },
+  {
+    "name": "台84線 37K+200",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4251,
+    "lat": 23.1429,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-37K+200-1"
+  },
+  {
+    "name": "台84線 37K+200",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4255,
+    "lat": 23.1426,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-37K+200-2"
+  },
+  {
+    "name": "台84線 37K+300",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4261,
+    "lat": 23.1427,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-37K+300-1"
+  },
+  {
+    "name": "台84線 37K+300",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4261,
+    "lat": 23.1426,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-37K+300-2"
+  },
+  {
+    "name": "台84線 37K+700",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4307,
+    "lat": 23.1412,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-37K+700"
+  },
+  {
+    "name": "台84線 38K+330",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.435,
+    "lat": 23.1379,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-38K+330"
+  },
+  {
+    "name": "台84線 38K+910",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.4391,
+    "lat": 23.1344,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-38K+910"
+  },
+  {
+    "name": "台84線 3K+200",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1562,
+    "lat": 23.2725,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-3K+200"
+  },
+  {
+    "name": "台84線 4K+905",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1726,
+    "lat": 23.2711,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-4K+905"
+  },
+  {
+    "name": "台84線 6K+600",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1848,
+    "lat": 23.2608,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-6K+600"
+  },
+  {
+    "name": "台84線 8K+150",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1963,
+    "lat": 23.2517,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-8K+150"
+  },
+  {
+    "name": "台84線 9K+400",
+    "district": "台84線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2054,
+    "lat": 23.2442,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T84-9K+400"
+  },
+  {
+    "name": "台86線 0K+035",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1767,
+    "lat": 22.936,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-0K+035"
+  },
+  {
+    "name": "台86線 10K+356",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2653,
+    "lat": 22.9326,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-10K+356"
+  },
+  {
+    "name": "台86線 10K+648",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2681,
+    "lat": 22.9319,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-10K+648"
+  },
+  {
+    "name": "台86線 10K+755",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2692,
+    "lat": 22.9322,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-10K+755"
+  },
+  {
+    "name": "台86線 11K+783",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.279,
+    "lat": 22.9321,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-11K+783"
+  },
+  {
+    "name": "台86線 14K+007",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2992,
+    "lat": 22.9394,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-14K+007"
+  },
+  {
+    "name": "台86線 14K+909",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3036,
+    "lat": 22.9461,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-14K+909"
+  },
+  {
+    "name": "台86線 16K+350",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3081,
+    "lat": 22.9589,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-16K+350"
+  },
+  {
+    "name": "台86線 17K+617",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3121,
+    "lat": 22.9697,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-17K+617"
+  },
+  {
+    "name": "台86線 18K+027",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3145,
+    "lat": 22.9725,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-18K+027"
+  },
+  {
+    "name": "台86線 18K+600",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.3191,
+    "lat": 22.975,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-18K+600"
+  },
+  {
+    "name": "台86線 2K+000",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1954,
+    "lat": 22.9331,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-2K+000"
+  },
+  {
+    "name": "台86線 2K+500",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1999,
+    "lat": 22.9317,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-2K+500-1"
+  },
+  {
+    "name": "台86線 2K+500",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.1999,
+    "lat": 22.9317,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-2K+500-2"
+  },
+  {
+    "name": "台86線 3K+600",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2089,
+    "lat": 22.927,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-3K+600"
+  },
+  {
+    "name": "台86線 4K+710",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2194,
+    "lat": 22.9287,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-4K+710"
+  },
+  {
+    "name": "台86線 5K+576",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2265,
+    "lat": 22.9328,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-5K+576"
+  },
+  {
+    "name": "台86線 5K+663",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2272,
+    "lat": 22.9332,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T86-5K+663"
+  },
+  {
+    "name": "台86線 6K+319",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2328,
+    "lat": 22.9364,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-6K+319"
+  },
+  {
+    "name": "台86線 6K+320",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2327,
+    "lat": 22.9365,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T86-6K+320"
+  },
+  {
+    "name": "台86線 7K+798",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2442,
+    "lat": 22.9439,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-7K+798"
+  },
+  {
+    "name": "台86線 8K+896",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2544,
+    "lat": 22.9406,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-8K+896"
+  },
+  {
+    "name": "台86線 9K+682",
+    "district": "台86線",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.2594,
+    "lat": 22.9353,
+    "url": "https://cctv-ss08.thb.gov.tw:443/T86-9K+682"
+  },
+  {
+    "name": "台88線 1K+000 東向 五甲系統交流道到鳳山交流道",
+    "district": "台88線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3467,
+    "lat": 22.5917,
+    "url": "https://cctv-ss07.thb.gov.tw/T88-0K+900"
+  },
+  {
+    "name": "台88線 2K+092 西向 鳳山交流道到五甲系統交流道",
+    "district": "台88線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3586,
+    "lat": 22.5903,
+    "url": "https://cctv-ss07.thb.gov.tw/T88-1K+965"
+  },
+  {
+    "name": "台88線 3K+345 東向",
+    "district": "台88線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3708,
+    "lat": 22.5893,
+    "url": "https://cctv-ss07.thb.gov.tw:443/T88-3K-345"
+  },
+  {
+    "name": "台88線 3K+345 西向",
+    "district": "台88線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3711,
+    "lat": 22.5894,
+    "url": "https://cctv-ss07.thb.gov.tw:443/T88-3K-345-2"
+  },
+  {
+    "name": "台88線 4K+985 西向 大寮交流道到鳳山交流道",
+    "district": "台88線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3864,
+    "lat": 22.5894,
+    "url": "https://cctv-ss07.thb.gov.tw/T88-4K+870"
+  },
+  {
+    "name": "台88線 5K+500 東向",
+    "district": "台88線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3917,
+    "lat": 22.589,
+    "url": "https://cctv-ss07.thb.gov.tw:443/T88-5K+500"
+  },
+  {
+    "name": "台88線 6K+000 西向",
+    "district": "台88線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3966,
+    "lat": 22.5881,
+    "url": "https://cctv-ss07.thb.gov.tw:443/T88-6K+000"
+  },
+  {
+    "name": "台88線 6K+200 東向",
+    "district": "台88線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.3983,
+    "lat": 22.5876,
+    "url": "https://cctv-ss07.thb.gov.tw:443/T88-6K+200"
+  },
+  {
+    "name": "台88線 7K+230 西向",
+    "district": "台88線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4089,
+    "lat": 22.5865,
+    "url": "https://cctv-ss07.thb.gov.tw:443/T88-7K+230"
+  },
+  {
+    "name": "台88線 8K+150 西向",
+    "district": "台88線",
+    "source": "provincial",
+    "area": "高雄",
+    "lon": 120.4184,
+    "lat": 22.5876,
+    "url": "https://cctv-ss07.thb.gov.tw:443/T88-8K+150"
+  },
+  {
+    "name": "省道 0K+500",
+    "district": "省道",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.0931,
+    "lat": 23.1524,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T176-0K+500"
+  },
+  {
+    "name": "省道 22K+320",
+    "district": "省道",
+    "source": "provincial",
+    "area": "臺南",
+    "lon": 120.0891,
+    "lat": 23.0902,
+    "url": "https://cctv-ss06.thb.gov.tw:443/T173-22K+320"
+  }
+]
