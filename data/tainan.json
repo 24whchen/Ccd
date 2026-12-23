@@ -1,0 +1,3701 @@
+[
+  {
+    "name": "大同路一段與法華街口西桿(向西)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.211108,
+    "lat": 22.984683,
+    "url": "https://trafficvideo3.tainan.gov.tw/cf1d895e"
+  },
+  {
+    "name": "大同路一段與法華街口西桿(向東)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.211108,
+    "lat": 22.984683,
+    "url": "https://trafficvideo3.tainan.gov.tw/3837f66a"
+  },
+  {
+    "name": "大同路一段與開山路與府連路口西南桿(向西南)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.211079,
+    "lat": 22.98454,
+    "url": "https://trafficvideo3.tainan.gov.tw/afe2f3dc"
+  },
+  {
+    "name": "大同路一段與開山路與府連路口東桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.211251,
+    "lat": 22.984846,
+    "url": "https://trafficvideo2.tainan.gov.tw/b596d902"
+  },
+  {
+    "name": "大同路一段與開山路與府連路口南桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.211162,
+    "lat": 22.984791,
+    "url": "https://trafficvideo2.tainan.gov.tw/54b2e135"
+  },
+  {
+    "name": "大同路二段與生產路口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.216699,
+    "lat": 22.964638,
+    "url": "https://trafficvideo5.tainan.gov.tw/56bd3699"
+  },
+  {
+    "name": "大同路二段與健康路一段口(東桿)-1",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.212264,
+    "lat": 22.981212,
+    "url": "https://trafficvideo.tainan.gov.tw/172022006100"
+  },
+  {
+    "name": "大同路二段與健康路一段口(東桿)-2",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.212459,
+    "lat": 22.980978,
+    "url": "https://trafficvideo.tainan.gov.tw/172022006200"
+  },
+  {
+    "name": "大同路二段與健康路一段口(南桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.212297,
+    "lat": 22.980709,
+    "url": "https://trafficvideo.tainan.gov.tw/df17076a"
+  },
+  {
+    "name": "大同路二段與國民路口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.215827,
+    "lat": 22.967763,
+    "url": "https://trafficvideo.tainan.gov.tw/705eee1e"
+  },
+  {
+    "name": "大學路西段與育樂街口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.215019,
+    "lat": 22.996704,
+    "url": "https://trafficvideo5.tainan.gov.tw/b338d871"
+  },
+  {
+    "name": "小東路與中華東路一段口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.234719,
+    "lat": 22.998878,
+    "url": "https://trafficvideo2.tainan.gov.tw/942eb11e"
+  },
+  {
+    "name": "小東路與中華東路一段口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.234265,
+    "lat": 22.998459,
+    "url": "https://trafficvideo2.tainan.gov.tw/43fb527c"
+  },
+  {
+    "name": "小東路與中華東路一段口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.235105,
+    "lat": 22.998422,
+    "url": "https://trafficvideo3.tainan.gov.tw/cd763386"
+  },
+  {
+    "name": "小東路與中華東路一段口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.234663,
+    "lat": 22.99805,
+    "url": "https://trafficvideo3.tainan.gov.tw/832244da"
+  },
+  {
+    "name": "小東路與成大光復校區前西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.216806,
+    "lat": 23.001124,
+    "url": "https://trafficvideo3.tainan.gov.tw/bea6d952"
+  },
+  {
+    "name": "小東路與忠孝路口西桿(向東)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.239734,
+    "lat": 22.998492,
+    "url": "https://trafficvideo4.tainan.gov.tw/bc3034af"
+  },
+  {
+    "name": "小東路與忠孝路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.239931,
+    "lat": 22.998232,
+    "url": "https://trafficvideo3.tainan.gov.tw/208a0d1a"
+  },
+  {
+    "name": "小東路與長榮路三段口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.221995,
+    "lat": 23.000716,
+    "url": "https://trafficvideo2.tainan.gov.tw/cf2ec896"
+  },
+  {
+    "name": "小東路與前鋒路口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.214794,
+    "lat": 23.001354,
+    "url": "https://trafficvideo2.tainan.gov.tw/3579f89e"
+  },
+  {
+    "name": "小東路與前鋒路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.214544,
+    "lat": 23.001131,
+    "url": "https://trafficvideo3.tainan.gov.tw/ad5934c2"
+  },
+  {
+    "name": "小東路與前鋒路口南桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.214602,
+    "lat": 23.001208,
+    "url": "https://trafficvideo5.tainan.gov.tw/98afb672"
+  },
+  {
+    "name": "小東路與勝利路口東桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.219,
+    "lat": 23.0009,
+    "url": "https://trafficvideo3.tainan.gov.tw/4ba95398"
+  },
+  {
+    "name": "小東路與勝利路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.218547,
+    "lat": 23.000746,
+    "url": "https://trafficvideo5.tainan.gov.tw/a3d16857"
+  },
+  {
+    "name": "中山路與民族路二段口(南桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.208131,
+    "lat": 22.99447,
+    "url": "https://trafficvideo.tainan.gov.tw/1159e087"
+  },
+  {
+    "name": "中正路與忠義路二段口南桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.202705,
+    "lat": 22.991678,
+    "url": "https://trafficvideo2.tainan.gov.tw/82520774"
+  },
+  {
+    "name": "中正路與海安路二段口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.196114,
+    "lat": 22.99312,
+    "url": "https://trafficvideo2.tainan.gov.tw/e3538e54"
+  },
+  {
+    "name": "中西區 府前路一段與永福路一段口北桿(向南)",
+    "district": "中西區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.20037,
+    "lat": 22.990154,
+    "url": "https://trafficvideo3.tainan.gov.tw/074f6684"
+  },
+  {
+    "name": "中華北路一段與觀海橋頭西北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.184674,
+    "lat": 23.011599,
+    "url": "https://trafficvideo3.tainan.gov.tw/ab8d6349"
+  },
+  {
+    "name": "中華北路一段與觀海橋頭南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.184989,
+    "lat": 23.011072,
+    "url": "https://trafficvideo2.tainan.gov.tw/823b517e"
+  },
+  {
+    "name": "中華北路二段與文賢路口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.193574,
+    "lat": 23.018158,
+    "url": "https://trafficvideo3.tainan.gov.tw/d99425e8"
+  },
+  {
+    "name": "中華西路一段與中華西路一段2巷口北桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.183817,
+    "lat": 22.963643,
+    "url": "https://trafficvideo4.tainan.gov.tw/cdab5ef2"
+  },
+  {
+    "name": "中華西路一段與中華西路一段70巷口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.183618,
+    "lat": 22.971724,
+    "url": "https://trafficvideo4.tainan.gov.tw/cb23ee9e"
+  },
+  {
+    "name": "中華西路一段與中華西路一段70巷口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.183754,
+    "lat": 22.971491,
+    "url": "https://trafficvideo4.tainan.gov.tw/fa63cb0a"
+  },
+  {
+    "name": "中華西路一段與新信路口東桿(向西)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.183956,
+    "lat": 22.973236,
+    "url": "https://trafficvideo4.tainan.gov.tw/583a0450"
+  },
+  {
+    "name": "中華西路一段與新信路口東桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.18406,
+    "lat": 22.973328,
+    "url": "https://trafficvideo4.tainan.gov.tw/5c4d3684"
+  },
+  {
+    "name": "中華西路一段與新興國中旁(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.184508,
+    "lat": 22.977389,
+    "url": "https://trafficvideo4.tainan.gov.tw/bbb0718a"
+  },
+  {
+    "name": "中華西路二段與民生路二段口北桿(向南)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.186659,
+    "lat": 22.998252,
+    "url": "https://trafficvideo4.tainan.gov.tw/8aed97ce"
+  },
+  {
+    "name": "中華西路二段與民權路四段口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.186751,
+    "lat": 22.999134,
+    "url": "https://trafficvideo.tainan.gov.tw/2e4f2c79"
+  },
+  {
+    "name": "中華西路二段與永華路一段口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.187221,
+    "lat": 22.988995,
+    "url": "https://trafficvideo.tainan.gov.tw/32a097df"
+  },
+  {
+    "name": "中華西路二段與永華路一段口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.1869,
+    "lat": 22.988654,
+    "url": "https://trafficvideo2.tainan.gov.tw/a750dee6"
+  },
+  {
+    "name": "中華西路二段與光賢街口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.186785,
+    "lat": 23.004355,
+    "url": "https://trafficvideo4.tainan.gov.tw/f7bf5e30"
+  },
+  {
+    "name": "中華西路二段與和緯路五段口北桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.18612,
+    "lat": 23.007178,
+    "url": "https://trafficvideo.tainan.gov.tw/d9a58129"
+  },
+  {
+    "name": "中華西路二段與和緯路五段口南桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.186363,
+    "lat": 23.006262,
+    "url": "https://trafficvideo.tainan.gov.tw/064550f2"
+  },
+  {
+    "name": "中華西路二段與府前路二段口東桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.187055,
+    "lat": 22.992626,
+    "url": "https://trafficvideo.tainan.gov.tw/6a0feb9b"
+  },
+  {
+    "name": "中華西路二段與府前路二段口東桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.187216,
+    "lat": 22.99261,
+    "url": "https://trafficvideo4.tainan.gov.tw/600910c0"
+  },
+  {
+    "name": "中華西路二段與南島路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.187,
+    "lat": 22.990843,
+    "url": "https://trafficvideo3.tainan.gov.tw/a30ef60b"
+  },
+  {
+    "name": "中華西路二段與建平十六街口東桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.186519,
+    "lat": 22.996534,
+    "url": "https://trafficvideo.tainan.gov.tw/fda98b59"
+  },
+  {
+    "name": "中華西路二段與建平十六街東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.186569,
+    "lat": 22.996541,
+    "url": "https://trafficvideo4.tainan.gov.tw/28dd38e0"
+  },
+  {
+    "name": "中華東路二段與東門路二段口西北桿(向西北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.229115,
+    "lat": 22.98134,
+    "url": "https://trafficvideo.tainan.gov.tw/22fb191f"
+  },
+  {
+    "name": "中華東路二段與東門路二段口東北桿(向東北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.229756,
+    "lat": 22.981469,
+    "url": "https://trafficvideo.tainan.gov.tw/beabed1d"
+  },
+  {
+    "name": "中華東路三段與大同路二段口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.214555,
+    "lat": 22.972358,
+    "url": "https://trafficvideo5.tainan.gov.tw/2e32132e"
+  },
+  {
+    "name": "中華東路三段與大同路二段口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.214891,
+    "lat": 22.972113,
+    "url": "https://trafficvideo.tainan.gov.tw/51f4c476"
+  },
+  {
+    "name": "中華東路三段與中華東路三段399巷口(東桿北側)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.220122,
+    "lat": 22.973607,
+    "url": "https://trafficvideo5.tainan.gov.tw/8ca6b3c1"
+  },
+  {
+    "name": "中華東路三段與中華東路三段399巷口(東桿南側)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.220159,
+    "lat": 22.973446,
+    "url": "https://trafficvideo5.tainan.gov.tw/8be567b8"
+  },
+  {
+    "name": "中華南路二段與永成路二段口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.195492,
+    "lat": 22.961869,
+    "url": "https://trafficvideo3.tainan.gov.tw/512e1c50"
+  },
+  {
+    "name": "仁德區 二仁路二段與文華路二段口北桿(向南)",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.220981,
+    "lat": 22.937586,
+    "url": "https://trafficvideo2.tainan.gov.tw/c4e4218e"
+  },
+  {
+    "name": "仁德區 二仁路二段與文賢路一段口東桿(向東)",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.220598,
+    "lat": 22.943999,
+    "url": "https://trafficvideo5.tainan.gov.tw/706d6e56"
+  },
+  {
+    "name": "仁德區 二仁路二段與文賢路一段口南桿(向北)",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.2204,
+    "lat": 22.943816,
+    "url": "https://trafficvideo5.tainan.gov.tw/7e2a596b"
+  },
+  {
+    "name": "仁德區 中山路與文華路三段口北桿(向南)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.244105,
+    "lat": 22.974222,
+    "url": "https://trafficvideo4.tainan.gov.tw/8153a080"
+  },
+  {
+    "name": "仁德區 中山路與文華路三段口西桿(向西)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.243734,
+    "lat": 22.973876,
+    "url": "https://trafficvideo4.tainan.gov.tw/f578dd22"
+  },
+  {
+    "name": "仁德區 中山路與文華路三段口西桿(向東)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.243686,
+    "lat": 22.973892,
+    "url": "https://trafficvideo4.tainan.gov.tw/f97bec86"
+  },
+  {
+    "name": "仁德區 中山路與文華路三段口南桿(向北)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.243854,
+    "lat": 22.973277,
+    "url": "https://trafficvideo4.tainan.gov.tw/bba7532f"
+  },
+  {
+    "name": "仁德區 中山路與文華路三段東側路段(向西)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.245695,
+    "lat": 22.973232,
+    "url": "https://trafficvideo3.tainan.gov.tw/23cee798"
+  },
+  {
+    "name": "仁德區 中山路與文華路三段東側路段(向東)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.245728,
+    "lat": 22.973363,
+    "url": "https://trafficvideo3.tainan.gov.tw/5dc22104"
+  },
+  {
+    "name": "仁德區 中山路與文德路口西桿(向東)",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.247664,
+    "lat": 22.972682,
+    "url": "https://trafficvideo2.tainan.gov.tw/50794012"
+  },
+  {
+    "name": "仁德區 中山路與高速一街口東桿(向西北)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.250191,
+    "lat": 22.971985,
+    "url": "https://trafficvideo4.tainan.gov.tw/c47e847c"
+  },
+  {
+    "name": "仁德區 中山路與高速一街口南桿(向南)",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.249919,
+    "lat": 22.971655,
+    "url": "https://trafficvideo2.tainan.gov.tw/6a8efbdb"
+  },
+  {
+    "name": "仁德區 中山路與國1南下上匝道口-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248956,
+    "lat": 22.972344,
+    "url": "https://trafficvideo4.tainan.gov.tw/c386868b"
+  },
+  {
+    "name": "仁德區 中山路與國1南下上匝道路口西桿(向西)",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248796,
+    "lat": 22.972361,
+    "url": "https://trafficvideo2.tainan.gov.tw/bf52d154"
+  },
+  {
+    "name": "仁德區 中山路與國1南下匝道出口-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248647,
+    "lat": 22.972659,
+    "url": "https://trafficvideo4.tainan.gov.tw/4f8972af"
+  },
+  {
+    "name": "仁德區 中山路與國1南上匝道西桿(向東)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248724,
+    "lat": 22.972396,
+    "url": "https://trafficvideo4.tainan.gov.tw/64086579"
+  },
+  {
+    "name": "仁德區 太子路與高速一街口東桿(向西)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248816,
+    "lat": 22.990798,
+    "url": "https://trafficvideo3.tainan.gov.tw/2c7e88ed"
+  },
+  {
+    "name": "仁德區 太子路與高速一街口東桿(向東)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248679,
+    "lat": 22.990769,
+    "url": "https://trafficvideo4.tainan.gov.tw/fd0b1f88"
+  },
+  {
+    "name": "仁德區 太子路與高速一街口南桿(向北)",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248536,
+    "lat": 22.990534,
+    "url": "https://trafficvideo3.tainan.gov.tw/b909f2c8"
+  },
+  {
+    "name": "仁德區 太子路與高速一街口南桿(向北)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248542,
+    "lat": 22.990416,
+    "url": "https://trafficvideo3.tainan.gov.tw/b91fc00b"
+  },
+  {
+    "name": "仁德區 太子路與德泰彈簧床公司前西桿(向東)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.252297,
+    "lat": 22.991438,
+    "url": "https://trafficvideo3.tainan.gov.tw/459ff867"
+  },
+  {
+    "name": "仁德區 文德路與文山路口南桿(向北)-廣角",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248222,
+    "lat": 22.975301,
+    "url": "https://trafficvideo4.tainan.gov.tw/46774c7c"
+  },
+  {
+    "name": "仁德區 奇美博物館(文賢路停車場)北桿(向北)",
+    "district": "仁德區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.228903,
+    "lat": 22.936505,
+    "url": "https://trafficvideo5.tainan.gov.tw/9351ada1"
+  },
+  {
+    "name": "公園路與公園北路南桿(往北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.210717,
+    "lat": 23.004396,
+    "url": "https://trafficvideo3.tainan.gov.tw/910030f1"
+  },
+  {
+    "name": "公園路與公園南路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.208648,
+    "lat": 23.000895,
+    "url": "https://trafficvideo4.tainan.gov.tw/9887589a"
+  },
+  {
+    "name": "公園路與公園路377巷口(南向)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.21,
+    "lat": 23.0063,
+    "url": "https://trafficvideo2.tainan.gov.tw/e4bf774c"
+  },
+  {
+    "name": "公園路與成功路口(西桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.206677,
+    "lat": 22.998126,
+    "url": "https://trafficvideo.tainan.gov.tw/b80aa7ab"
+  },
+  {
+    "name": "公園路與成功路口(東桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.207336,
+    "lat": 22.997997,
+    "url": "https://trafficvideo.tainan.gov.tw/23bc9f21"
+  },
+  {
+    "name": "火車站圓環中山路南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.21156,
+    "lat": 22.996702,
+    "url": "https://trafficvideo5.tainan.gov.tw/a59082a2"
+  },
+  {
+    "name": "火車站圓環北門路一段東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.212209,
+    "lat": 22.996785,
+    "url": "https://trafficvideo2.tainan.gov.tw/5322f55f"
+  },
+  {
+    "name": "火車站圓環北門路一段南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.212077,
+    "lat": 22.996582,
+    "url": "https://trafficvideo.tainan.gov.tw/32c0000a"
+  },
+  {
+    "name": "火車站圓環成功路西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.211019,
+    "lat": 22.997447,
+    "url": "https://trafficvideo2.tainan.gov.tw/9dd4e804"
+  },
+  {
+    "name": "火車站圓環成功路西桿(向東)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.211016,
+    "lat": 22.997288,
+    "url": "https://trafficvideo2.tainan.gov.tw/add8ecec"
+  },
+  {
+    "name": "北外環道路下長和路匝道門架上(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.242913,
+    "lat": 23.057579,
+    "url": "https://trafficvideo5.tainan.gov.tw/130d78ca"
+  },
+  {
+    "name": "北安路二段與賢安街口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.205204,
+    "lat": 23.025875,
+    "url": "https://trafficvideo3.tainan.gov.tw/fcd7a852"
+  },
+  {
+    "name": "北門路一段與民族路二段口西桿(向東)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.211564,
+    "lat": 22.994479,
+    "url": "https://trafficvideo.tainan.gov.tw/6a130eaf"
+  },
+  {
+    "name": "北門路一段與民族路二段口東桿(向西)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.212097,
+    "lat": 22.994497,
+    "url": "https://trafficvideo.tainan.gov.tw/9a0611a0"
+  },
+  {
+    "name": "北門路二段與小東路口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.213064,
+    "lat": 23.001738,
+    "url": "https://trafficvideo.tainan.gov.tw/58318e0c"
+  },
+  {
+    "name": "北門路二段與小東路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.213052,
+    "lat": 23.001502,
+    "url": "https://trafficvideo3.tainan.gov.tw/be30d631"
+  },
+  {
+    "name": "北門路二段與公園南路口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.212788,
+    "lat": 22.999928,
+    "url": "https://trafficvideo3.tainan.gov.tw/19c2596a"
+  },
+  {
+    "name": "北門路二段與公園南路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.212726,
+    "lat": 22.999778,
+    "url": "https://trafficvideo5.tainan.gov.tw/a6ee13fd"
+  },
+  {
+    "name": "北門路二段與北忠街口(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.212439,
+    "lat": 22.998509,
+    "url": "https://trafficvideo3.tainan.gov.tw/5a295548"
+  },
+  {
+    "name": "北門路二段與北門路二段141巷口南桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.214312,
+    "lat": 23.005882,
+    "url": "https://trafficvideo5.tainan.gov.tw/f0ea01ff"
+  },
+  {
+    "name": "北門路二段與和緯路一段口",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.215763,
+    "lat": 23.009277,
+    "url": "https://trafficvideo5.tainan.gov.tw/0c94dbec"
+  },
+  {
+    "name": "北門路二段與東豐路口東桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.213836,
+    "lat": 23.003914,
+    "url": "https://trafficvideo.tainan.gov.tw/086adf65"
+  },
+  {
+    "name": "台86線與濱南路口南桿(向北)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.176388,
+    "lat": 22.935329,
+    "url": "https://trafficvideo5.tainan.gov.tw/eb55e727"
+  },
+  {
+    "name": "台江大道一段與開安路口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.22536,
+    "lat": 23.051477,
+    "url": "https://trafficvideo2.tainan.gov.tw/a1de3a3f"
+  },
+  {
+    "name": "平生路與安億橋頭西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.163556,
+    "lat": 22.998771,
+    "url": "https://trafficvideo3.tainan.gov.tw/eb396b49"
+  },
+  {
+    "name": "民生路一段與忠義路二段口(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.203259,
+    "lat": 22.993262,
+    "url": "https://trafficvideo2.tainan.gov.tw/0fd0a1cc"
+  },
+  {
+    "name": "民生路二段與臨安路一段口西桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.189012,
+    "lat": 22.997505,
+    "url": "https://trafficvideo3.tainan.gov.tw/8ebfa053"
+  },
+  {
+    "name": "民族路一段與前鋒路口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.212938,
+    "lat": 22.994517,
+    "url": "https://trafficvideo3.tainan.gov.tw/5a3969c8"
+  },
+  {
+    "name": "民族路一段與前鋒路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.213201,
+    "lat": 22.994386,
+    "url": "https://trafficvideo2.tainan.gov.tw/a0c6236b"
+  },
+  {
+    "name": "民族路一段與前鋒路口南桿(向北)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.213192,
+    "lat": 22.994313,
+    "url": "https://trafficvideo5.tainan.gov.tw/f2097f05"
+  },
+  {
+    "name": "民族路二段與北門路一段口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.211794,
+    "lat": 22.994331,
+    "url": "https://trafficvideo.tainan.gov.tw/4bf7bdf5"
+  },
+  {
+    "name": "民權路四段與和緯路五段口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.16794,
+    "lat": 23.001699,
+    "url": "https://trafficvideo3.tainan.gov.tw/1400bfc2"
+  },
+  {
+    "name": "民權路四段與和緯路五段口東桿(向西)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.167967,
+    "lat": 23.001648,
+    "url": "https://trafficvideo4.tainan.gov.tw/53352a75"
+  },
+  {
+    "name": "永康區 大灣交流道南下匝道出口(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.247837,
+    "lat": 23.000586,
+    "url": "https://trafficvideo2.tainan.gov.tw/e5182337"
+  },
+  {
+    "name": "永康區 小東路與小東路647巷口(向東)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.238638,
+    "lat": 22.998478,
+    "url": "https://trafficvideo3.tainan.gov.tw/d608d0a3"
+  },
+  {
+    "name": "永康區 中山南路與永興路口東桿(向西)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.250575,
+    "lat": 23.02257,
+    "url": "https://trafficvideo4.tainan.gov.tw/46226def"
+  },
+  {
+    "name": "永康區 中山南路與東橋七路口南桿(向北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.239313,
+    "lat": 23.017772,
+    "url": "https://trafficvideo4.tainan.gov.tw/dbc8a076"
+  },
+  {
+    "name": "永康區 中山南路與高速二街口西桿(向東)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.249609,
+    "lat": 23.022023,
+    "url": "https://trafficvideo4.tainan.gov.tw/4dd8a3bf"
+  },
+  {
+    "name": "永康區 中正北路與中正七街口西桿(向西)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.240294,
+    "lat": 23.041501,
+    "url": "https://trafficvideo4.tainan.gov.tw/5ace1a5d"
+  },
+  {
+    "name": "永康區 中正北路與中正北路318巷口",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248166,
+    "lat": 23.041809,
+    "url": "https://trafficvideo2.tainan.gov.tw/e0029830"
+  },
+  {
+    "name": "永康區 中正北路與中正路口北桿(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237254,
+    "lat": 23.041364,
+    "url": "https://trafficvideo2.tainan.gov.tw/9b3299b2"
+  },
+  {
+    "name": "永康區 中正北路與中正路口北桿(向南)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237267,
+    "lat": 23.041359,
+    "url": "https://trafficvideo4.tainan.gov.tw/7c26a9dd"
+  },
+  {
+    "name": "永康區 中正北路與中正路口西桿(向西)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237282,
+    "lat": 23.041174,
+    "url": "https://trafficvideo4.tainan.gov.tw/6380f197"
+  },
+  {
+    "name": "永康區 中正北路與中正路口東桿(向西)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237648,
+    "lat": 23.041323,
+    "url": "https://trafficvideo4.tainan.gov.tw/50d8950d"
+  },
+  {
+    "name": "永康區 中正北路與中正路口東桿(向東北)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237602,
+    "lat": 23.041303,
+    "url": "https://trafficvideo4.tainan.gov.tw/4f0c8137"
+  },
+  {
+    "name": "永康區 中正北路與中正路口南桿(向北)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237531,
+    "lat": 23.041095,
+    "url": "https://trafficvideo4.tainan.gov.tw/e8e989b1"
+  },
+  {
+    "name": "永康區 中正北路與王行路口西桿(向東)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.271197,
+    "lat": 23.053495,
+    "url": "https://trafficvideo2.tainan.gov.tw/b880e5a5"
+  },
+  {
+    "name": "永康區 中正北路與永安路口北桿(向南)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246597,
+    "lat": 23.041992,
+    "url": "https://trafficvideo4.tainan.gov.tw/7ba19614"
+  },
+  {
+    "name": "永康區 中正北路與永安路口西桿(向東)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246237,
+    "lat": 23.041728,
+    "url": "https://trafficvideo2.tainan.gov.tw/B4728484"
+  },
+  {
+    "name": "永康區 中正北路與永安路口西桿(向東)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246268,
+    "lat": 23.041722,
+    "url": "https://trafficvideo4.tainan.gov.tw/0c35b57a"
+  },
+  {
+    "name": "永康區 中正北路與永安路口東桿(向西)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246849,
+    "lat": 23.041794,
+    "url": "https://trafficvideo4.tainan.gov.tw/5c443302"
+  },
+  {
+    "name": "永康區 中正北路與永安路口東桿(向東)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246849,
+    "lat": 23.041794,
+    "url": "https://trafficvideo4.tainan.gov.tw/a7473e68"
+  },
+  {
+    "name": "永康區 中正北路與永安路口南桿(向北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246511,
+    "lat": 23.041442,
+    "url": "https://trafficvideo2.tainan.gov.tw/b7b89f55"
+  },
+  {
+    "name": "永康區 中正北路與永安路口南桿(向北)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246496,
+    "lat": 23.041384,
+    "url": "https://trafficvideo4.tainan.gov.tw/0b197dad"
+  },
+  {
+    "name": "永康區 中正北路與永安路西側路段西桿(向西)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.24519,
+    "lat": 23.041671,
+    "url": "https://trafficvideo4.tainan.gov.tw/d6406d21"
+  },
+  {
+    "name": "永康區 中正北路與國1永康交流道西側匝道口西桿(向西)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.24993,
+    "lat": 23.041873,
+    "url": "https://trafficvideo4.tainan.gov.tw/dca96f58"
+  },
+  {
+    "name": "永康區 中正北路與國1永康交流道西側匝道路口西桿(向東)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.249959,
+    "lat": 23.04189,
+    "url": "https://trafficvideo2.tainan.gov.tw/9508fab4"
+  },
+  {
+    "name": "永康區 中正北路與蔦松一街口東南桿(向西北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.259373,
+    "lat": 23.043696,
+    "url": "https://trafficvideo3.tainan.gov.tw/16ea486b"
+  },
+  {
+    "name": "永康區 中正北路與蔦松二街口西桿(向西)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.254535,
+    "lat": 23.042035,
+    "url": "https://trafficvideo4.tainan.gov.tw/5362f5eb"
+  },
+  {
+    "name": "永康區 中正北路與蔦松二街口東桿(向西)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.255087,
+    "lat": 23.04202,
+    "url": "https://trafficvideo2.tainan.gov.tw/7483222e"
+  },
+  {
+    "name": "永康區 中正北路與蔦松二街口東桿(向西)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.255357,
+    "lat": 23.042014,
+    "url": "https://trafficvideo3.tainan.gov.tw/1511fe2d"
+  },
+  {
+    "name": "永康區 中正北路與蔦松二街口南桿(向西南)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.25348,
+    "lat": 23.040392,
+    "url": "https://trafficvideo4.tainan.gov.tw/7092c7da"
+  },
+  {
+    "name": "永康區 中正北路與蔦松二街口機車道門架(向東)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.255118,
+    "lat": 23.042142,
+    "url": "https://trafficvideo4.tainan.gov.tw/83ac6e70"
+  },
+  {
+    "name": "永康區 中正南路與小北路口東桿(向西)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.216509,
+    "lat": 23.022247,
+    "url": "https://trafficvideo3.tainan.gov.tw/3ef1aa9d"
+  },
+  {
+    "name": "永康區 中正南路與中正南路453巷口西桿(向西)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.227657,
+    "lat": 23.032466,
+    "url": "https://trafficvideo4.tainan.gov.tw/37648e06"
+  },
+  {
+    "name": "永康區 中正南路與中華路口(向東北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.220094,
+    "lat": 23.025322,
+    "url": "https://trafficvideo3.tainan.gov.tw/9df0e2bb"
+  },
+  {
+    "name": "永康區 中正南路與中華路口南桿(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.218601,
+    "lat": 23.023333,
+    "url": "https://trafficvideo2.tainan.gov.tw/a430e931"
+  },
+  {
+    "name": "永康區 中正南路與正南三路口西南桿(向東北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.230225,
+    "lat": 23.035146,
+    "url": "https://trafficvideo4.tainan.gov.tw/6db036fa"
+  },
+  {
+    "name": "永康區 中正南路與正南三路口東北桿(向西南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.230688,
+    "lat": 23.035593,
+    "url": "https://trafficvideo4.tainan.gov.tw/84fc758f"
+  },
+  {
+    "name": "永康區 中華路與中山南路口北桿(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.230542,
+    "lat": 23.0138,
+    "url": "https://trafficvideo3.tainan.gov.tw/d5789eba"
+  },
+  {
+    "name": "永康區 中華路與中山南路口東桿(向西)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.231276,
+    "lat": 23.013616,
+    "url": "https://trafficvideo3.tainan.gov.tw/9f3ad8e2"
+  },
+  {
+    "name": "永康區 中華路與中央路口西桿(向東)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.215767,
+    "lat": 23.023318,
+    "url": "https://trafficvideo2.tainan.gov.tw/e79d19d7"
+  },
+  {
+    "name": "永康區 中華路與中央路口南桿(向北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.215953,
+    "lat": 23.023162,
+    "url": "https://trafficvideo2.tainan.gov.tw/c8a6813c"
+  },
+  {
+    "name": "永康區 中華路與中華路155巷口北桿(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.235247,
+    "lat": 23.003822,
+    "url": "https://trafficvideo5.tainan.gov.tw/71404506"
+  },
+  {
+    "name": "永康區 中華路與中華路92巷口南桿(向北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.235077,
+    "lat": 23.002148,
+    "url": "https://trafficvideo5.tainan.gov.tw/e53948b9"
+  },
+  {
+    "name": "永康區 中華路與甲頂路口右南桿(向北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.222,
+    "lat": 23.0213,
+    "url": "https://trafficvideo5.tainan.gov.tw/a1fa26fc"
+  },
+  {
+    "name": "永康區 中華路與甲頂路口左南桿(向北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.222,
+    "lat": 23.0212,
+    "url": "https://trafficvideo5.tainan.gov.tw/0b5ba0fa"
+  },
+  {
+    "name": "永康區 中華路與南台街13巷口北桿(向北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.222098,
+    "lat": 23.021087,
+    "url": "https://trafficvideo3.tainan.gov.tw/3d93a9ea"
+  },
+  {
+    "name": "永康區 仁愛街與水資源回收中心前南桿(向北)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.240772,
+    "lat": 23.047762,
+    "url": "https://trafficvideo5.tainan.gov.tw/6f0fcedb"
+  },
+  {
+    "name": "永康區 北外環道路5k+750處(高架上)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246011,
+    "lat": 23.059736,
+    "url": "https://trafficvideo2.tainan.gov.tw/c5104e38"
+  },
+  {
+    "name": "永康區 北外環道路5k+750處(高架上延伸桿)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246162,
+    "lat": 23.059779,
+    "url": "https://trafficvideo5.tainan.gov.tw/8876d3f6"
+  },
+  {
+    "name": "永康區 北外環道路與大洲產業道路南桿(向北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.263,
+    "lat": 23.0603,
+    "url": "https://trafficvideo2.tainan.gov.tw/adf6b0c2"
+  },
+  {
+    "name": "永康區 四維街與埔園街口北桿(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.252,
+    "lat": 23.0333,
+    "url": "https://trafficvideo2.tainan.gov.tw/8003d302"
+  },
+  {
+    "name": "永康區 永大路三段與永大路三段469巷口北桿(向北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.259,
+    "lat": 23.0388,
+    "url": "https://trafficvideo2.tainan.gov.tw/9b8ce586"
+  },
+  {
+    "name": "永康區 永安路與仁愛街口北桿(向南)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241163,
+    "lat": 23.049234,
+    "url": "https://trafficvideo5.tainan.gov.tw/5b764d89"
+  },
+  {
+    "name": "永康區 永安路與仁愛街口西桿(向西)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241294,
+    "lat": 23.048608,
+    "url": "https://trafficvideo5.tainan.gov.tw/7f8f0007"
+  },
+  {
+    "name": "永康區 永安路與仁愛街口西桿(向東)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241088,
+    "lat": 23.048764,
+    "url": "https://trafficvideo5.tainan.gov.tw/130db0ad"
+  },
+  {
+    "name": "永康區 永安路與仁愛街口東桿(向西)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241498,
+    "lat": 23.049349,
+    "url": "https://trafficvideo5.tainan.gov.tw/96567aab"
+  },
+  {
+    "name": "永康區 永安路與仁愛街口東桿(向東)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241587,
+    "lat": 23.049266,
+    "url": "https://trafficvideo5.tainan.gov.tw/b8dfaba5"
+  },
+  {
+    "name": "永康區 永安路與仁愛街口南桿(向北)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241567,
+    "lat": 23.048777,
+    "url": "https://trafficvideo5.tainan.gov.tw/0bca6009"
+  },
+  {
+    "name": "永康區 永安路與平道十八街口(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241693,
+    "lat": 23.048654,
+    "url": "https://trafficvideo2.tainan.gov.tw/202d7f6c"
+  },
+  {
+    "name": "永康區 永安路與永運路口北桿(向北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246317,
+    "lat": 23.043627,
+    "url": "https://trafficvideo4.tainan.gov.tw/18ed4466"
+  },
+  {
+    "name": "永康區 永安路與永運路口北桿(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246432,
+    "lat": 23.043577,
+    "url": "https://trafficvideo2.tainan.gov.tw/625a42cb"
+  },
+  {
+    "name": "永康區 永安路與河堤道路口北桿(向北)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.240166,
+    "lat": 23.050614,
+    "url": "https://trafficvideo5.tainan.gov.tw/5424de2b"
+  },
+  {
+    "name": "永康區 永安路與河堤道路口北桿(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.240047,
+    "lat": 23.050673,
+    "url": "https://trafficvideo2.tainan.gov.tw/dbd9adbe"
+  },
+  {
+    "name": "永康區 永安路與河堤道路口北桿(向南)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.24003,
+    "lat": 23.050549,
+    "url": "https://trafficvideo5.tainan.gov.tw/f62dcc7e"
+  },
+  {
+    "name": "永康區 永安路與河堤道路口西桿(向西)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.239979,
+    "lat": 23.050327,
+    "url": "https://trafficvideo5.tainan.gov.tw/c36b7aad"
+  },
+  {
+    "name": "永康區 永安路與河堤道路口西桿(向東)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.239915,
+    "lat": 23.050445,
+    "url": "https://trafficvideo5.tainan.gov.tw/f32a9810"
+  },
+  {
+    "name": "永康區 永安路與河堤道路口東桿(向西)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.240388,
+    "lat": 23.050558,
+    "url": "https://trafficvideo5.tainan.gov.tw/c5b4d4a6"
+  },
+  {
+    "name": "永康區 永安路與河堤道路口東桿(向西)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.240324,
+    "lat": 23.050626,
+    "url": "https://trafficvideo5.tainan.gov.tw/0e61e451"
+  },
+  {
+    "name": "永康區 永安路與河堤道路口南桿(向北)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.240355,
+    "lat": 23.050354,
+    "url": "https://trafficvideo5.tainan.gov.tw/57a79e03"
+  },
+  {
+    "name": "永康區 永安路與河堤道路口南桿(向南)-廣角",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.240221,
+    "lat": 23.050291,
+    "url": "https://trafficvideo5.tainan.gov.tw/3cab2c7c"
+  },
+  {
+    "name": "永康區 忠孝路與忠孝一路口北桿(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.23996,
+    "lat": 23.000912,
+    "url": "https://trafficvideo5.tainan.gov.tw/afb741ab"
+  },
+  {
+    "name": "永康區 河堤道路與祥青農場前西桿(向東)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.231843,
+    "lat": 23.046037,
+    "url": "https://trafficvideo2.tainan.gov.tw/907b4f59"
+  },
+  {
+    "name": "永康區 國一迴轉道南側(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248,
+    "lat": 22.9968,
+    "url": "https://trafficvideo2.tainan.gov.tw/569dd93e"
+  },
+  {
+    "name": "永康區 康橋大道與東橋一路口南桿(向北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237194,
+    "lat": 23.027368,
+    "url": "https://trafficvideo3.tainan.gov.tw/eecc9a70"
+  },
+  {
+    "name": "永康區 康橋大道與東橋十街口西桿(向東)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237884,
+    "lat": 23.025392,
+    "url": "https://trafficvideo3.tainan.gov.tw/f3c2e7ac"
+  },
+  {
+    "name": "永康區 復興路與消防局前東桿(向西)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.244993,
+    "lat": 22.998641,
+    "url": "https://trafficvideo2.tainan.gov.tw/8d436ff5"
+  },
+  {
+    "name": "永康區 復興路與高速一街南桿(向北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248516,
+    "lat": 22.998442,
+    "url": "https://trafficvideo2.tainan.gov.tw/685f3c55"
+  },
+  {
+    "name": "永康區 復興路與高速二街口北桿(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.247892,
+    "lat": 22.998893,
+    "url": "https://trafficvideo3.tainan.gov.tw/74b4b124"
+  },
+  {
+    "name": "永康區 復興路與高速二街口西桿(向東北)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.247722,
+    "lat": 22.998639,
+    "url": "https://trafficvideo3.tainan.gov.tw/c7c4eb0f"
+  },
+  {
+    "name": "永康區 復興路與高速二街口西桿(向東南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.247723,
+    "lat": 22.99855,
+    "url": "https://trafficvideo3.tainan.gov.tw/ce4b4e50"
+  },
+  {
+    "name": "永康區 復興路與復國路口西桿(向東)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246715,
+    "lat": 22.998606,
+    "url": "https://trafficvideo2.tainan.gov.tw/e452449h"
+  },
+  {
+    "name": "永康區 復興路與復興路26巷口東桿(向西)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.249801,
+    "lat": 22.998593,
+    "url": "https://trafficvideo2.tainan.gov.tw/7411ad4f"
+  },
+  {
+    "name": "永康區 鹽水溪道路與大洲一號橋北桿(向南)",
+    "district": "永康區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.245691,
+    "lat": 23.061505,
+    "url": "https://trafficvideo2.tainan.gov.tw/f56b7cc6"
+  },
+  {
+    "name": "永華路二段與建平路口西桿(向東)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.182252,
+    "lat": 22.989682,
+    "url": "https://trafficvideo4.tainan.gov.tw/5b5c1a34"
+  },
+  {
+    "name": "安北路與王城路口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.158182,
+    "lat": 23.002118,
+    "url": "https://trafficvideo3.tainan.gov.tw/3ac6c750"
+  },
+  {
+    "name": "安北路與民權路四段口(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.163574,
+    "lat": 23.002577,
+    "url": "https://trafficvideo2.tainan.gov.tw/b0dde822"
+  },
+  {
+    "name": "安平路與健康三街口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.169995,
+    "lat": 22.998554,
+    "url": "https://trafficvideo3.tainan.gov.tw/74263822"
+  },
+  {
+    "name": "安吉路一段與本原街二段口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.190339,
+    "lat": 23.055299,
+    "url": "https://trafficvideo4.tainan.gov.tw/fa500d9b"
+  },
+  {
+    "name": "安和路一段與安通路四段口南桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.213682,
+    "lat": 23.029584,
+    "url": "https://trafficvideo2.tainan.gov.tw/13c518b2"
+  },
+  {
+    "name": "安和路一段與府安路三段口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.215234,
+    "lat": 23.025642,
+    "url": "https://trafficvideo4.tainan.gov.tw/4393d097"
+  },
+  {
+    "name": "安和路四段與長和路二段口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.218692,
+    "lat": 23.063553,
+    "url": "https://trafficvideo2.tainan.gov.tw/a8be21c5"
+  },
+  {
+    "name": "安和路四段與長和路二段口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.218924,
+    "lat": 23.063369,
+    "url": "https://trafficvideo.tainan.gov.tw/8ca93daa"
+  },
+  {
+    "name": "安定區 178線與安定交流道北上匝道西桿(向東)",
+    "district": "安定區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.244,
+    "lat": 23.1179,
+    "url": "https://trafficvideo3.tainan.gov.tw/39717a9e"
+  },
+  {
+    "name": "安定區 178線與安定交流道南上匝道西桿(向東)",
+    "district": "安定區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.243,
+    "lat": 23.1173,
+    "url": "https://trafficvideo3.tainan.gov.tw/c1c1fca5"
+  },
+  {
+    "name": "安定區 178線與安定交流道聯絡道南桿(向南)",
+    "district": "安定區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.247249,
+    "lat": 23.122475,
+    "url": "https://trafficvideo2.tainan.gov.tw/74576559"
+  },
+  {
+    "name": "安定區 178線與安定東路口北桿(向南)",
+    "district": "安定區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246943,
+    "lat": 23.121075,
+    "url": "https://trafficvideo3.tainan.gov.tw/41e7cb39"
+  },
+  {
+    "name": "安定區 178線與安定東路口東桿(向西)",
+    "district": "安定區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.247415,
+    "lat": 23.120582,
+    "url": "https://trafficvideo3.tainan.gov.tw/d478e563"
+  },
+  {
+    "name": "安定區 178線與安定東路口南桿(向東北)",
+    "district": "安定區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.246825,
+    "lat": 23.120128,
+    "url": "https://trafficvideo3.tainan.gov.tw/87015a30"
+  },
+  {
+    "name": "安定區 178線與直加弄大道東桿(向西)-廣角",
+    "district": "安定區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.250502,
+    "lat": 23.124417,
+    "url": "https://trafficvideo4.tainan.gov.tw/6537ec78"
+  },
+  {
+    "name": "安定區 直加弄大道與安定東路口北桿(向南)",
+    "district": "安定區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.251081,
+    "lat": 23.122083,
+    "url": "https://trafficvideo3.tainan.gov.tw/755bc0da"
+  },
+  {
+    "name": "安定區 直加弄大道與安定東路口西桿(向東)",
+    "district": "安定區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.250767,
+    "lat": 23.121312,
+    "url": "https://trafficvideo3.tainan.gov.tw/183dee08"
+  },
+  {
+    "name": "安定區 直加弄大道與安定東路口西桿(向東)-廣角",
+    "district": "安定區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.25111,
+    "lat": 23.121381,
+    "url": "https://trafficvideo4.tainan.gov.tw/362c4bd3"
+  },
+  {
+    "name": "安定區 直加弄大道與安定東路口南桿(向北)",
+    "district": "安定區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.251607,
+    "lat": 23.120972,
+    "url": "https://trafficvideo3.tainan.gov.tw/96c0413b"
+  },
+  {
+    "name": "安定區 國道8號與南133西北桿(向東)",
+    "district": "安定區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.231,
+    "lat": 23.0828,
+    "url": "https://trafficvideo2.tainan.gov.tw/5fee1b44"
+  },
+  {
+    "name": "安明路一段與生態街口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.181158,
+    "lat": 23.015396,
+    "url": "https://trafficvideo3.tainan.gov.tw/9984b2fa"
+  },
+  {
+    "name": "安明路二段與本淵寮橋(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.162137,
+    "lat": 23.035699,
+    "url": "https://trafficvideo3.tainan.gov.tw/7e9e55ff"
+  },
+  {
+    "name": "安明路三段與本田路二段口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.158612,
+    "lat": 23.039901,
+    "url": "https://trafficvideo3.tainan.gov.tw/753badc3"
+  },
+  {
+    "name": "安億路與光州路口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.15929,
+    "lat": 22.993936,
+    "url": "https://trafficvideo3.tainan.gov.tw/55e53372"
+  },
+  {
+    "name": "安億橋停車場",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.163628,
+    "lat": 22.997044,
+    "url": "https://trafficvideo2.tainan.gov.tw/192168234004"
+  },
+  {
+    "name": "成功路與忠義路三段口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.205009,
+    "lat": 22.99869,
+    "url": "https://trafficvideo4.tainan.gov.tw/9e238f19"
+  },
+  {
+    "name": "西門路一段與永華路一段口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.197534,
+    "lat": 22.987593,
+    "url": "https://trafficvideo4.tainan.gov.tw/2382536d"
+  },
+  {
+    "name": "西門路一段與府前路一段口(西桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.197513,
+    "lat": 22.990553,
+    "url": "https://trafficvideo.tainan.gov.tw/172022001100"
+  },
+  {
+    "name": "西門路一段與府前路一段口(東桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.197946,
+    "lat": 22.99038,
+    "url": "https://trafficvideo.tainan.gov.tw/172022002100"
+  },
+  {
+    "name": "西門路一段與府前路一段口(南桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.197731,
+    "lat": 22.990179,
+    "url": "https://trafficvideo.tainan.gov.tw/172021006100"
+  },
+  {
+    "name": "西門路一段與健康路一段口(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.198724,
+    "lat": 22.981438,
+    "url": "https://trafficvideo3.tainan.gov.tw/1e32f954"
+  },
+  {
+    "name": "西門路一段與健康路二段口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.197642,
+    "lat": 22.980879,
+    "url": "https://trafficvideo2.tainan.gov.tw/82565bca"
+  },
+  {
+    "name": "西門路二段與民生路二段口(北桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.199265,
+    "lat": 22.994742,
+    "url": "https://trafficvideo.tainan.gov.tw/872b483c"
+  },
+  {
+    "name": "西門路二段與民生路二段口(南桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.199123,
+    "lat": 22.994232,
+    "url": "https://trafficvideo.tainan.gov.tw/6613275b"
+  },
+  {
+    "name": "西門路二段與民族路二段口(西桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.199869,
+    "lat": 22.997568,
+    "url": "https://trafficvideo.tainan.gov.tw/2defd286"
+  },
+  {
+    "name": "西門路二段與民族路二段口(東桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.200347,
+    "lat": 22.997496,
+    "url": "https://trafficvideo.tainan.gov.tw/81a6ca86"
+  },
+  {
+    "name": "西門路二段與成功路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.201107,
+    "lat": 22.999388,
+    "url": "https://trafficvideo4.tainan.gov.tw/0ed121c7"
+  },
+  {
+    "name": "西門路三段與公園北路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.205566,
+    "lat": 23.005385,
+    "url": "https://trafficvideo4.tainan.gov.tw/672d238d"
+  },
+  {
+    "name": "西門路四段與立賢路一段北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.207639,
+    "lat": 23.009241,
+    "url": "https://trafficvideo4.tainan.gov.tw/e757d75e"
+  },
+  {
+    "name": "西門路四段與立賢路一段東桿(向西)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.207738,
+    "lat": 23.008948,
+    "url": "https://trafficvideo4.tainan.gov.tw/a978b729"
+  },
+  {
+    "name": "西門路四段與西門路四段533巷口(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.213142,
+    "lat": 23.019121,
+    "url": "https://trafficvideo3.tainan.gov.tw/7dd8716b"
+  },
+  {
+    "name": "育德路與立賢路一段口西桿(向東)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.205629,
+    "lat": 23.009561,
+    "url": "https://trafficvideo5.tainan.gov.tw/9645d3d8"
+  },
+  {
+    "name": "育德路與立賢路一段口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.20567,
+    "lat": 23.009464,
+    "url": "https://trafficvideo5.tainan.gov.tw/7ddb5c77"
+  },
+  {
+    "name": "和緯路五段與華平路口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.175609,
+    "lat": 23.005425,
+    "url": "https://trafficvideo3.tainan.gov.tw/b80e6f5c"
+  },
+  {
+    "name": "府前路一段與台灣銀行前西桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.207219,
+    "lat": 22.988999,
+    "url": "https://trafficvideo.tainan.gov.tw/7e8d489e"
+  },
+  {
+    "name": "府前路一段與忠義路二段口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.202346,
+    "lat": 22.989515,
+    "url": "https://trafficvideo.tainan.gov.tw/e2e14cfa"
+  },
+  {
+    "name": "府前路一段與開山路口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.207564,
+    "lat": 22.989093,
+    "url": "https://trafficvideo3.tainan.gov.tw/2c1d09d0"
+  },
+  {
+    "name": "府前路二段與建平路口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.183329,
+    "lat": 22.993401,
+    "url": "https://trafficvideo2.tainan.gov.tw/16f3a7e0"
+  },
+  {
+    "name": "東門圓環與大同路一段北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.211388,
+    "lat": 22.988563,
+    "url": "https://trafficvideo.tainan.gov.tw/9dc2f929"
+  },
+  {
+    "name": "東門圓環與北門路一段電動車前分隔島(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.21136,
+    "lat": 22.98925,
+    "url": "https://trafficvideo.tainan.gov.tw/d997d872"
+  },
+  {
+    "name": "東門路一段與慶東街口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.216043,
+    "lat": 22.987508,
+    "url": "https://trafficvideo.tainan.gov.tw/68524566"
+  },
+  {
+    "name": "東門路二段與富德街口(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.223032,
+    "lat": 22.985296,
+    "url": "https://trafficvideo.tainan.gov.tw/17dcd3fb"
+  },
+  {
+    "name": "東門路二段與裕農路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.224308,
+    "lat": 22.984866,
+    "url": "https://trafficvideo.tainan.gov.tw/786ae899"
+  },
+  {
+    "name": "東門路三段與自由路二段口北桿(向南)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237474,
+    "lat": 22.976157,
+    "url": "https://trafficvideo4.tainan.gov.tw/963bacbc"
+  },
+  {
+    "name": "東門路三段與自由路二段口西桿(向西)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237163,
+    "lat": 22.975945,
+    "url": "https://trafficvideo4.tainan.gov.tw/dada1e71"
+  },
+  {
+    "name": "東門路三段與自由路二段口東桿(向西)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237708,
+    "lat": 22.975771,
+    "url": "https://trafficvideo4.tainan.gov.tw/56fc6adb"
+  },
+  {
+    "name": "東門路三段與自由路二段口南桿(向北)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237356,
+    "lat": 22.975559,
+    "url": "https://trafficvideo4.tainan.gov.tw/3f17d100"
+  },
+  {
+    "name": "東門路三段與崇學路口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.226376,
+    "lat": 22.983355,
+    "url": "https://trafficvideo2.tainan.gov.tw/21f184a1"
+  },
+  {
+    "name": "東區 東門路三段與富農街一段口南桿(向北)",
+    "district": "東區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.23447,
+    "lat": 22.977269,
+    "url": "https://trafficvideo2.tainan.gov.tw/67ea931f"
+  },
+  {
+    "name": "東寧路與裕農路口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.232728,
+    "lat": 22.988565,
+    "url": "https://trafficvideo4.tainan.gov.tw/0588da9f"
+  },
+  {
+    "name": "東豐路與勝利路口東桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.219026,
+    "lat": 23.003242,
+    "url": "https://trafficvideo3.tainan.gov.tw/bfe28ed5"
+  },
+  {
+    "name": "林森路一段與崇明路口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.216007,
+    "lat": 22.982186,
+    "url": "https://trafficvideo.tainan.gov.tw/eadc632c"
+  },
+  {
+    "name": "林森路二段與大學路口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.224181,
+    "lat": 22.996027,
+    "url": "https://trafficvideo2.tainan.gov.tw/d8a553fa"
+  },
+  {
+    "name": "林森路二段與東門路二段口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.222613,
+    "lat": 22.985428,
+    "url": "https://trafficvideo.tainan.gov.tw/0de1aa08"
+  },
+  {
+    "name": "金華新路與星鑽路口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.188675,
+    "lat": 22.995365,
+    "url": "https://trafficvideo3.tainan.gov.tw/1dfb6497"
+  },
+  {
+    "name": "金華路三段與中正路口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.193383,
+    "lat": 22.993977,
+    "url": "https://trafficvideo3.tainan.gov.tw/ffe6ffc2"
+  },
+  {
+    "name": "金華路三段與府前路二段口(北桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.192809,
+    "lat": 22.991636,
+    "url": "https://trafficvideo.tainan.gov.tw/172021001100"
+  },
+  {
+    "name": "金華路三段與府前路二段口(南桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.19274,
+    "lat": 22.991336,
+    "url": "https://trafficvideo.tainan.gov.tw/172021002100"
+  },
+  {
+    "name": "長和路一段與北外環道路口北桿(向北)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.238247,
+    "lat": 23.052764,
+    "url": "https://trafficvideo5.tainan.gov.tw/d35e11ca"
+  },
+  {
+    "name": "長和路一段與北外環道路口北桿(向南)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.238383,
+    "lat": 23.052864,
+    "url": "https://trafficvideo5.tainan.gov.tw/e06acf2d"
+  },
+  {
+    "name": "長和路一段與北外環道路口西桿北側(往東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.238237,
+    "lat": 23.052415,
+    "url": "https://trafficvideo.tainan.gov.tw/6fb38740"
+  },
+  {
+    "name": "長和路一段與北外環道路口西桿南側(向東)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.238375,
+    "lat": 23.052195,
+    "url": "https://trafficvideo5.tainan.gov.tw/09f069b9"
+  },
+  {
+    "name": "長和路一段與北外環道路口西桿南側(往西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.238359,
+    "lat": 23.052197,
+    "url": "https://trafficvideo2.tainan.gov.tw/ea2b5a5c"
+  },
+  {
+    "name": "長和路一段與北外環道路口東桿北側(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.238644,
+    "lat": 23.052728,
+    "url": "https://trafficvideo2.tainan.gov.tw/269a2df7"
+  },
+  {
+    "name": "長和路一段與北外環道路口東桿北側(向西)-廣角1",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.23871,
+    "lat": 23.052917,
+    "url": "https://trafficvideo5.tainan.gov.tw/2c909815"
+  },
+  {
+    "name": "長和路一段與北外環道路口東桿南側(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.238811,
+    "lat": 23.052581,
+    "url": "https://trafficvideo2.tainan.gov.tw/87b08c3c"
+  },
+  {
+    "name": "長和路一段與北外環道路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.238856,
+    "lat": 23.052158,
+    "url": "https://trafficvideo2.tainan.gov.tw/a7e3df8f"
+  },
+  {
+    "name": "長和路一段與北外環道路口南桿(向北)-廣角1",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.238876,
+    "lat": 23.052218,
+    "url": "https://trafficvideo5.tainan.gov.tw/bac78fae"
+  },
+  {
+    "name": "長和路一段與北外環道路口南桿(向南)-廣角2",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.238743,
+    "lat": 23.052129,
+    "url": "https://trafficvideo5.tainan.gov.tw/b8e05e90"
+  },
+  {
+    "name": "長和路一段與長和路一段192巷口南桿(向北)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.236231,
+    "lat": 23.05479,
+    "url": "https://trafficvideo5.tainan.gov.tw/e66de746"
+  },
+  {
+    "name": "長和路一段與長和路一段217巷25弄口立桿(向西)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.234602,
+    "lat": 23.050067,
+    "url": "https://trafficvideo5.tainan.gov.tw/a6cef864"
+  },
+  {
+    "name": "長和路一段與長和路二段12巷口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.224772,
+    "lat": 23.064186,
+    "url": "https://trafficvideo4.tainan.gov.tw/b1cb8c47"
+  },
+  {
+    "name": "長和路一段與長和路二段12巷口南桿(向北)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.224595,
+    "lat": 23.064208,
+    "url": "https://trafficvideo3.tainan.gov.tw/34f80124"
+  },
+  {
+    "name": "長和路一段與歷史博物館前",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.23404,
+    "lat": 23.05679,
+    "url": "https://trafficvideo2.tainan.gov.tw/77625bb0"
+  },
+  {
+    "name": "長和路一段與館前二路口北桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.231015,
+    "lat": 23.059844,
+    "url": "https://trafficvideo5.tainan.gov.tw/e0217b9a"
+  },
+  {
+    "name": "長和路一段與環館路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.23003,
+    "lat": 23.060822,
+    "url": "https://trafficvideo3.tainan.gov.tw/95053c53"
+  },
+  {
+    "name": "長和路一段與環館路口南桿(向北)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.229851,
+    "lat": 23.060918,
+    "url": "https://trafficvideo4.tainan.gov.tw/305930a3"
+  },
+  {
+    "name": "長榮路一段與府連東路口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.218055,
+    "lat": 22.984163,
+    "url": "https://trafficvideo3.tainan.gov.tw/7c266c46"
+  },
+  {
+    "name": "長榮路三段與大學路口東桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.222214,
+    "lat": 22.995972,
+    "url": "https://trafficvideo.tainan.gov.tw/e1100346"
+  },
+  {
+    "name": "長榮路四段與開元路口東桿告示牌(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.220976,
+    "lat": 23.007749,
+    "url": "https://trafficvideo2.tainan.gov.tw/af8c7151"
+  },
+  {
+    "name": "青年路與前鋒路口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.212745,
+    "lat": 22.991467,
+    "url": "https://trafficvideo.tainan.gov.tw/5f8fbfe9"
+  },
+  {
+    "name": "前鋒路與大學路西段北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.213624,
+    "lat": 22.996972,
+    "url": "https://trafficvideo5.tainan.gov.tw/4d4997f3"
+  },
+  {
+    "name": "前鋒路與大學路西段西桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.213553,
+    "lat": 22.996885,
+    "url": "https://trafficvideo5.tainan.gov.tw/1aace37b"
+  },
+  {
+    "name": "前鋒路與大學路西段東桿(向西)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.213752,
+    "lat": 22.996849,
+    "url": "https://trafficvideo5.tainan.gov.tw/41294b51"
+  },
+  {
+    "name": "前鋒路與大學路西段東桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.213723,
+    "lat": 22.996864,
+    "url": "https://trafficvideo5.tainan.gov.tw/e0a46498"
+  },
+  {
+    "name": "南門路與府前路一段口(北桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.204613,
+    "lat": 22.989228,
+    "url": "https://trafficvideo.tainan.gov.tw/172021003100"
+  },
+  {
+    "name": "南門路與府前路一段口(西桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.204413,
+    "lat": 22.989083,
+    "url": "https://trafficvideo.tainan.gov.tw/172021004100"
+  },
+  {
+    "name": "建平十六街與府前四街口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.185267,
+    "lat": 22.996516,
+    "url": "https://trafficvideo2.tainan.gov.tw/81ba8de7"
+  },
+  {
+    "name": "後甲圓環南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.23356,
+    "lat": 22.988022,
+    "url": "https://trafficvideo2.tainan.gov.tw/c9db808b"
+  },
+  {
+    "name": "柳營區 義士路五段與柳營路三段口東桿(向西)",
+    "district": "柳營區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.312838,
+    "lat": 23.292767,
+    "url": "https://trafficvideo3.tainan.gov.tw/1cb263d2"
+  },
+  {
+    "name": "健康路一段與忠烈祠(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.210986,
+    "lat": 22.981237,
+    "url": "https://trafficvideo3.tainan.gov.tw/1e6cb46f"
+  },
+  {
+    "name": "健康路一段與南門路口東桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.203979,
+    "lat": 22.981347,
+    "url": "https://trafficvideo2.tainan.gov.tw/539b8083"
+  },
+  {
+    "name": "健康路一段與南門路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.20368,
+    "lat": 22.981106,
+    "url": "https://trafficvideo.tainan.gov.tw/ef80a475"
+  },
+  {
+    "name": "健康路二段與中華西路二段口北桿(向南)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.186088,
+    "lat": 22.982473,
+    "url": "https://trafficvideo4.tainan.gov.tw/ec4c2948"
+  },
+  {
+    "name": "健康路三段與文平路口(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.177829,
+    "lat": 22.98301,
+    "url": "https://trafficvideo3.tainan.gov.tw/537b249c"
+  },
+  {
+    "name": "健康路三段與光州路口西桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.16156,
+    "lat": 22.984999,
+    "url": "https://trafficvideo.tainan.gov.tw/87627986"
+  },
+  {
+    "name": "健康路三段與建平路口西桿(向東)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.181073,
+    "lat": 22.982693,
+    "url": "https://trafficvideo4.tainan.gov.tw/e3160e9e"
+  },
+  {
+    "name": "麻豆圓環(西南桿)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.240706,
+    "lat": 23.184976,
+    "url": "https://trafficvideo.tainan.gov.tw/172023005100"
+  },
+  {
+    "name": "麻豆圓環(東桿)-2",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241256,
+    "lat": 23.185054,
+    "url": "https://trafficvideo.tainan.gov.tw/172023006200"
+  },
+  {
+    "name": "麻豆圓環(南桿)阿蘭碗粿旁警局",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241087,
+    "lat": 23.184576,
+    "url": "https://trafficvideo.tainan.gov.tw/172023003100"
+  },
+  {
+    "name": "勝利路與大學路口北桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.218196,
+    "lat": 22.996407,
+    "url": "https://trafficvideo5.tainan.gov.tw/54829ae1"
+  },
+  {
+    "name": "湯德章紀念公園與開山路口南桿(西北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.205451,
+    "lat": 22.992161,
+    "url": "https://trafficvideo5.tainan.gov.tw/ad4b84d1"
+  },
+  {
+    "name": "善化區 大成路與青年路口(向西)",
+    "district": "善化區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.295307,
+    "lat": 23.129307,
+    "url": "https://trafficvideo3.tainan.gov.tw/121bb20e"
+  },
+  {
+    "name": "善化區 興農路與烏橋中路口北桿(向南)",
+    "district": "善化區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.267532,
+    "lat": 23.130254,
+    "url": "https://trafficvideo3.tainan.gov.tw/09077b75"
+  },
+  {
+    "name": "善化區 興農路與烏橋中路口西桿(向東)",
+    "district": "善化區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.267363,
+    "lat": 23.129882,
+    "url": "https://trafficvideo3.tainan.gov.tw/c397f1d2"
+  },
+  {
+    "name": "善化區 興農路與烏橋中路口東桿(向西)",
+    "district": "善化區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.267934,
+    "lat": 23.130049,
+    "url": "https://trafficvideo3.tainan.gov.tw/efd3e80b"
+  },
+  {
+    "name": "善化區 興農路與烏橋中路口南桿(向北)",
+    "district": "善化區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.267731,
+    "lat": 23.129673,
+    "url": "https://trafficvideo3.tainan.gov.tw/45984aca"
+  },
+  {
+    "name": "華平路與民權路四段口(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.175808,
+    "lat": 23.000275,
+    "url": "https://trafficvideo2.tainan.gov.tw/bc5ca4b4"
+  },
+  {
+    "name": "華平路與安平路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.175969,
+    "lat": 22.998051,
+    "url": "https://trafficvideo3.tainan.gov.tw/fe41d992"
+  },
+  {
+    "name": "開元路與崑山中學前(西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.225933,
+    "lat": 23.011079,
+    "url": "https://trafficvideo5.tainan.gov.tw/670d3236"
+  },
+  {
+    "name": "新市區 北外環道路",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.270429,
+    "lat": 23.061198,
+    "url": "https://trafficvideo4.tainan.gov.tw/aaa390b4"
+  },
+  {
+    "name": "新市區 西拉雅大道與復興路口北桿(向北)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.294674,
+    "lat": 23.106563,
+    "url": "https://trafficvideo5.tainan.gov.tw/79c4c1c7"
+  },
+  {
+    "name": "新市區 西拉雅大道與復興路口西桿(向西)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.294379,
+    "lat": 23.106102,
+    "url": "https://trafficvideo5.tainan.gov.tw/ca70a7ca"
+  },
+  {
+    "name": "新市區 西拉雅大道與復興路口東桿(向東)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.295021,
+    "lat": 23.10633,
+    "url": "https://trafficvideo5.tainan.gov.tw/01ada95c"
+  },
+  {
+    "name": "新市區 西拉雅大道與復興路口東桿機車道(向東)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.294982,
+    "lat": 23.106466,
+    "url": "https://trafficvideo5.tainan.gov.tw/d23d6cc5"
+  },
+  {
+    "name": "新市區 西拉雅大道與復興路口南桿(向南)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.294696,
+    "lat": 23.105998,
+    "url": "https://trafficvideo5.tainan.gov.tw/3d3f3e59"
+  },
+  {
+    "name": "新市區 河堤道路與新港社橋下北側西桿(向北)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.274722,
+    "lat": 23.07768,
+    "url": "https://trafficvideo4.tainan.gov.tw/7aa88214"
+  },
+  {
+    "name": "新市區 南134與啟德機械旁東桿(向西)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.259069,
+    "lat": 23.089181,
+    "url": "https://trafficvideo4.tainan.gov.tw/c4b34816"
+  },
+  {
+    "name": "新市區 南134與豐華15-7號前西桿(向西)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.257068,
+    "lat": 23.089052,
+    "url": "https://trafficvideo5.tainan.gov.tw/2c81718d"
+  },
+  {
+    "name": "新市區 南科聯絡道",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.272143,
+    "lat": 23.059817,
+    "url": "https://trafficvideo4.tainan.gov.tw/d78d15a5"
+  },
+  {
+    "name": "新市區 南科聯絡道與北外環道路北桿(向南)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.272893,
+    "lat": 23.061369,
+    "url": "https://trafficvideo2.tainan.gov.tw/783cbdbb"
+  },
+  {
+    "name": "新市區 南科聯絡道與北外環道路西桿(向東)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.272482,
+    "lat": 23.061171,
+    "url": "https://trafficvideo2.tainan.gov.tw/1bf64214"
+  },
+  {
+    "name": "新市區 南科聯絡道與虹橋匝道前",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.278246,
+    "lat": 23.065704,
+    "url": "https://trafficvideo4.tainan.gov.tw/3d908f96"
+  },
+  {
+    "name": "新市區 南科聯絡道與國8下匝道口南桿(向北)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.276447,
+    "lat": 23.063842,
+    "url": "https://trafficvideo4.tainan.gov.tw/bf7ead17"
+  },
+  {
+    "name": "新市區 看西農場道路與南135北桿(向南)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.254445,
+    "lat": 23.071859,
+    "url": "https://trafficvideo2.tainan.gov.tw/a2aba6dc"
+  },
+  {
+    "name": "新市區 復興路與西拉雅大道西桿(向東)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.294058,
+    "lat": 23.105964,
+    "url": "https://trafficvideo.tainan.gov.tw/60982153"
+  },
+  {
+    "name": "新市區 復興路與西拉雅大道南桿(向北)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.294706,
+    "lat": 23.105685,
+    "url": "https://trafficvideo2.tainan.gov.tw/24ea8240"
+  },
+  {
+    "name": "新市區 新港社大道虹橋旁(往北平面)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.279823,
+    "lat": 23.068991,
+    "url": "https://trafficvideo4.tainan.gov.tw/63702110"
+  },
+  {
+    "name": "新市區 新港社大道虹橋旁(往北高架)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.279555,
+    "lat": 23.068848,
+    "url": "https://trafficvideo4.tainan.gov.tw/9d467d3d"
+  },
+  {
+    "name": "新市區 新港社大道與民權路口東桿(向東)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.276763,
+    "lat": 23.075251,
+    "url": "https://trafficvideo5.tainan.gov.tw/2baec86f"
+  },
+  {
+    "name": "新市區 新港社大道與民權路口南桿(向南)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.276634,
+    "lat": 23.074943,
+    "url": "https://trafficvideo5.tainan.gov.tw/547c7144"
+  },
+  {
+    "name": "新市區 新港社大道與社內產業道路(附掛CMS)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.277949,
+    "lat": 23.07274,
+    "url": "https://trafficvideo4.tainan.gov.tw/6b14ba41"
+  },
+  {
+    "name": "新市區 新港社大道與社內產業道路口(向西北)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.278795,
+    "lat": 23.071757,
+    "url": "https://trafficvideo3.tainan.gov.tw/0bd3aed5"
+  },
+  {
+    "name": "新市區 新港社大道與社內產業道路口(向東北)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.278795,
+    "lat": 23.071757,
+    "url": "https://trafficvideo3.tainan.gov.tw/1093777d"
+  },
+  {
+    "name": "新市區 新港社大道與社內產業道路口北桿(向南)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.2785,
+    "lat": 23.072251,
+    "url": "https://trafficvideo4.tainan.gov.tw/67c0ef63"
+  },
+  {
+    "name": "新市區 新港社大道與南135西北桿(向北)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.276096,
+    "lat": 23.075268,
+    "url": "https://trafficvideo5.tainan.gov.tw/74593395"
+  },
+  {
+    "name": "新市區 新港社大道與南135西南桿(向西)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.276048,
+    "lat": 23.075097,
+    "url": "https://trafficvideo5.tainan.gov.tw/26fe9cd4"
+  },
+  {
+    "name": "新市區 新港社大道與南科聯絡道西桿(向東)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.279598,
+    "lat": 23.067342,
+    "url": "https://trafficvideo3.tainan.gov.tw/2ffb425c"
+  },
+  {
+    "name": "新市區 新港社大道與南科聯絡道東桿(向西)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.280274,
+    "lat": 23.067669,
+    "url": "https://trafficvideo2.tainan.gov.tw/8d6cb18a"
+  },
+  {
+    "name": "新市區 新港社大道與南科聯絡道南桿(向北)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.280367,
+    "lat": 23.06696,
+    "url": "https://trafficvideo2.tainan.gov.tw/129e01dc"
+  },
+  {
+    "name": "新市區 新港社大道與南科聯絡道南桿(向南)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.280321,
+    "lat": 23.067121,
+    "url": "https://trafficvideo5.tainan.gov.tw/61a059e8"
+  },
+  {
+    "name": "新市區 新港社大道與富強路口北桿(向北)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.281048,
+    "lat": 23.064884,
+    "url": "https://trafficvideo5.tainan.gov.tw/76c2822c"
+  },
+  {
+    "name": "新市區 新港社大道與富強路口西桿(向西)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.280711,
+    "lat": 23.064335,
+    "url": "https://trafficvideo5.tainan.gov.tw/58164dd8"
+  },
+  {
+    "name": "新市區 新港社大道與富強路口南桿(向北)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.281235,
+    "lat": 23.064008,
+    "url": "https://trafficvideo.tainan.gov.tw/c60bcb90"
+  },
+  {
+    "name": "新市區 新港社大道與福神堆高機公司前(機車道)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.278465,
+    "lat": 23.072583,
+    "url": "https://trafficvideo4.tainan.gov.tw/3732b3e5"
+  },
+  {
+    "name": "新市區 新港社大道與樂佳科技公司前",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.279279,
+    "lat": 23.069992,
+    "url": "https://trafficvideo3.tainan.gov.tw/b34f29ec"
+  },
+  {
+    "name": "新市區 新港社大道與總兵爺(汽車道)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.280613,
+    "lat": 23.066265,
+    "url": "https://trafficvideo4.tainan.gov.tw/22cb803a"
+  },
+  {
+    "name": "新市區 新港社大道與總兵爺(機車道)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.280722,
+    "lat": 23.066393,
+    "url": "https://trafficvideo4.tainan.gov.tw/bd3f6309"
+  },
+  {
+    "name": "新市區 樹谷大道與大洲二號橋南側東桿(向北)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.255959,
+    "lat": 23.070347,
+    "url": "https://trafficvideo5.tainan.gov.tw/c58558fa"
+  },
+  {
+    "name": "新市區 樹谷大道與南134西北桿(向北)-廣角右",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.261491,
+    "lat": 23.089585,
+    "url": "https://trafficvideo5.tainan.gov.tw/8fa0cc62"
+  },
+  {
+    "name": "新市區 樹谷大道與南134西北桿(向北)-廣角左",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.261402,
+    "lat": 23.089579,
+    "url": "https://trafficvideo5.tainan.gov.tw/2d5dcc4e"
+  },
+  {
+    "name": "新市區 樹谷大道與南134西桿(向東)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.26123,
+    "lat": 23.08938,
+    "url": "https://trafficvideo5.tainan.gov.tw/c27cc298"
+  },
+  {
+    "name": "新市區 樹谷大道與南134東桿(向東)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.261985,
+    "lat": 23.089439,
+    "url": "https://trafficvideo5.tainan.gov.tw/88264c73"
+  },
+  {
+    "name": "新市區 樹谷大道與南134南桿(向南)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.261531,
+    "lat": 23.089038,
+    "url": "https://trafficvideo5.tainan.gov.tw/0ecbbcb8"
+  },
+  {
+    "name": "新市區 樹谷大道與南134南桿(向南)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.261559,
+    "lat": 23.089174,
+    "url": "https://trafficvideo5.tainan.gov.tw/47d23891"
+  },
+  {
+    "name": "新市區 樹谷大道與南135(北)北桿(向南)",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.255182,
+    "lat": 23.071866,
+    "url": "https://trafficvideo5.tainan.gov.tw/570f6547"
+  },
+  {
+    "name": "新市區 樹谷聯絡道與北外環道路口北桿(向北)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.25844,
+    "lat": 23.059969,
+    "url": "https://trafficvideo3.tainan.gov.tw/f85f195f"
+  },
+  {
+    "name": "新市區 樹谷聯絡道與北外環道路口西桿(向匝道)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.25819,
+    "lat": 23.059616,
+    "url": "https://trafficvideo4.tainan.gov.tw/2e8ed749"
+  },
+  {
+    "name": "新市區 樹谷聯絡道與北外環道路口東桿(向東)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.258883,
+    "lat": 23.059949,
+    "url": "https://trafficvideo3.tainan.gov.tw/5e1354a3"
+  },
+  {
+    "name": "新市區 樹谷聯絡道與北外環道路口南桿(向北)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.258537,
+    "lat": 23.059622,
+    "url": "https://trafficvideo4.tainan.gov.tw/47996be7"
+  },
+  {
+    "name": "新市區 樹谷聯絡道與北外環道路口南桿(向西)-廣角",
+    "district": "新市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.258581,
+    "lat": 23.059641,
+    "url": "https://trafficvideo4.tainan.gov.tw/e91b44a4"
+  },
+  {
+    "name": "新營區 復興路與長榮路二段口西桿(向西)",
+    "district": "新營區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.293405,
+    "lat": 23.306644,
+    "url": "https://trafficvideo2.tainan.gov.tw/9f277849"
+  },
+  {
+    "name": "新營區 復興路與長榮路二段口南桿(向北)",
+    "district": "新營區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.293545,
+    "lat": 23.306403,
+    "url": "https://trafficvideo2.tainan.gov.tw/a3f5f3d2"
+  },
+  {
+    "name": "新營區 復興路與復興路620巷口(向西)",
+    "district": "新營區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.296468,
+    "lat": 23.305792,
+    "url": "https://trafficvideo3.tainan.gov.tw/578e832e"
+  },
+  {
+    "name": "裕永路與裕永一街口東桿(向南)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241351,
+    "lat": 22.990009,
+    "url": "https://trafficvideo5.tainan.gov.tw/8c9c66a5"
+  },
+  {
+    "name": "裕永路與裕農變電所前北桿(向南)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.240984,
+    "lat": 22.991037,
+    "url": "https://trafficvideo5.tainan.gov.tw/75feb2e4"
+  },
+  {
+    "name": "裕忠路與裕英路口南桿(向北)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241751,
+    "lat": 22.986587,
+    "url": "https://trafficvideo5.tainan.gov.tw/ab4ec4e7"
+  },
+  {
+    "name": "裕義路與裕英街口北桿(向北)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.247852,
+    "lat": 22.986896,
+    "url": "https://trafficvideo4.tainan.gov.tw/bfb52853"
+  },
+  {
+    "name": "裕農路與建東街口北桿(向西)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.237183,
+    "lat": 22.988768,
+    "url": "https://trafficvideo5.tainan.gov.tw/920d1c49"
+  },
+  {
+    "name": "裕農路與慈幼工商前南桿(向東)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.239815,
+    "lat": 22.989109,
+    "url": "https://trafficvideo5.tainan.gov.tw/c965b6b9"
+  },
+  {
+    "name": "裕農路與裕孝路口東桿(向西)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.243002,
+    "lat": 22.989728,
+    "url": "https://trafficvideo4.tainan.gov.tw/7a44e145"
+  },
+  {
+    "name": "裕農路與裕忠路口東桿(向東)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241393,
+    "lat": 22.989462,
+    "url": "https://trafficvideo5.tainan.gov.tw/e1afd509"
+  },
+  {
+    "name": "裕農路與裕忠路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.241333,
+    "lat": 22.989249,
+    "url": "https://trafficvideo5.tainan.gov.tw/89cf697e"
+  },
+  {
+    "name": "裕農路與裕信路口東桿(向東)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.245169,
+    "lat": 22.990168,
+    "url": "https://trafficvideo4.tainan.gov.tw/K7mQ2xP9aB"
+  },
+  {
+    "name": "裕農路與裕義路口西桿(向東)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.247553,
+    "lat": 22.990596,
+    "url": "https://trafficvideo3.tainan.gov.tw/aed99d50"
+  },
+  {
+    "name": "裕農路與裕義路口西桿(向東)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.247484,
+    "lat": 22.990597,
+    "url": "https://trafficvideo5.tainan.gov.tw/cc08b5ca"
+  },
+  {
+    "name": "裕農路與裕義路口東桿(向西)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.248143,
+    "lat": 22.990686,
+    "url": "https://trafficvideo4.tainan.gov.tw/6bf7afdc"
+  },
+  {
+    "name": "裕農路與裕義路口南桿(向西)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.247964,
+    "lat": 22.990599,
+    "url": "https://trafficvideo.tainan.gov.tw/fa4fdc4a"
+  },
+  {
+    "name": "裕農路與裕義路口南桿(向南)-廣角",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.247948,
+    "lat": 22.990591,
+    "url": "https://trafficvideo5.tainan.gov.tw/3e6212ca"
+  },
+  {
+    "name": "遊憩碼頭停車場",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.160454,
+    "lat": 22.997597,
+    "url": "https://trafficvideo2.tainan.gov.tw/192168234003"
+  },
+  {
+    "name": "慶平路與華平路口北桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.175894,
+    "lat": 22.996973,
+    "url": "https://trafficvideo4.tainan.gov.tw/92d375d3"
+  },
+  {
+    "name": "濱南路與喜樂路口北桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.175978,
+    "lat": 22.938036,
+    "url": "https://trafficvideo3.tainan.gov.tw/9d1d8756"
+  },
+  {
+    "name": "環館路與環館五路口南桿(向北)",
+    "district": "市區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.231867,
+    "lat": 23.062505,
+    "url": "https://trafficvideo4.tainan.gov.tw/553181e5"
+  },
+  {
+    "name": "歸仁區 大武路二段與高鐵一路口東桿(向西)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.28176,
+    "lat": 22.918242,
+    "url": "https://trafficvideo3.tainan.gov.tw/7be4f24d"
+  },
+  {
+    "name": "歸仁區 中正南路二段與大武路二段口南桿(向北)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.274172,
+    "lat": 22.920729,
+    "url": "https://trafficvideo.tainan.gov.tw/819b1ef2"
+  },
+  {
+    "name": "歸仁區 中正南路二段與歸仁八路口東桿(向北)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.277062,
+    "lat": 22.926841,
+    "url": "https://trafficvideo.tainan.gov.tw/cf98a255"
+  },
+  {
+    "name": "歸仁區 中正南路二段與歸仁八路口南桿(向北)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.276771,
+    "lat": 22.926683,
+    "url": "https://trafficvideo.tainan.gov.tw/687a906d"
+  },
+  {
+    "name": "歸仁區 台86側車道與高發二路口東桿(向西)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.286,
+    "lat": 22.9344,
+    "url": "https://trafficvideo2.tainan.gov.tw/6d3a22cf"
+  },
+  {
+    "name": "歸仁區 武當路與站區南路口北桿(向南)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.285108,
+    "lat": 22.923076,
+    "url": "https://trafficvideo3.tainan.gov.tw/a8b6a3ab"
+  },
+  {
+    "name": "歸仁區 武當路與歸仁十二路口東桿(向西)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.285824,
+    "lat": 22.922322,
+    "url": "https://trafficvideo2.tainan.gov.tw/ebf851be"
+  },
+  {
+    "name": "歸仁區 高鐵一路與歸仁十二路口南桿(向北)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.282969,
+    "lat": 22.921518,
+    "url": "https://trafficvideo3.tainan.gov.tw/4266157c"
+  },
+  {
+    "name": "歸仁區 高鐵大道與高鐵一路口南桿(向南)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.282917,
+    "lat": 22.923087,
+    "url": "https://trafficvideo3.tainan.gov.tw/80e4cb77"
+  },
+  {
+    "name": "歸仁區 歸仁七路與高發一路口東桿(向西)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.287391,
+    "lat": 22.92758,
+    "url": "https://trafficvideo.tainan.gov.tw/1914bcd5"
+  },
+  {
+    "name": "歸仁區 歸仁十三路與高發一路口西桿(向東)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.289,
+    "lat": 22.9236,
+    "url": "https://trafficvideo.tainan.gov.tw/3e6342c7"
+  },
+  {
+    "name": "歸仁區 歸仁十三路與高發二路口南桿(向北)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.290984,
+    "lat": 22.924192,
+    "url": "https://trafficvideo3.tainan.gov.tw/1927fe8b"
+  },
+  {
+    "name": "歸仁區 歸仁大道與站區北路口北桿(向南)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.285622,
+    "lat": 22.925614,
+    "url": "https://trafficvideo.tainan.gov.tw/48e70b5d"
+  },
+  {
+    "name": "歸仁區 歸仁大道與歸仁七路口北桿(向南)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.286,
+    "lat": 22.927,
+    "url": "https://trafficvideo2.tainan.gov.tw/3b0cdb38"
+  },
+  {
+    "name": "歸仁區 歸仁大道與歸仁十三路口東南桿(向北)",
+    "district": "歸仁區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.288,
+    "lat": 22.923,
+    "url": "https://trafficvideo2.tainan.gov.tw/26f189b2"
+  },
+  {
+    "name": "關廟區 關新路一段與台86線北桿(向西側車道)",
+    "district": "關廟區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.31828,
+    "lat": 22.975373,
+    "url": "https://trafficvideo2.tainan.gov.tw/0bc135e5"
+  },
+  {
+    "name": "關廟區 關新路一段與台86線北桿(向東側車道)",
+    "district": "關廟區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.318439,
+    "lat": 22.975488,
+    "url": "https://trafficvideo2.tainan.gov.tw/e1ae985f"
+  },
+  {
+    "name": "關廟區 關新路一段與台86線北桿(向南)",
+    "district": "關廟區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.318375,
+    "lat": 22.975431,
+    "url": "https://trafficvideo2.tainan.gov.tw/4538ba28"
+  },
+  {
+    "name": "關廟區 關新路一段與台86線東桿(向西)",
+    "district": "關廟區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.319521,
+    "lat": 22.975513,
+    "url": "https://trafficvideo3.tainan.gov.tw/91146687"
+  },
+  {
+    "name": "關廟區 關新路一段與台86線南桿(向北)",
+    "district": "關廟區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.319264,
+    "lat": 22.97491,
+    "url": "https://trafficvideo2.tainan.gov.tw/d3e43aff"
+  },
+  {
+    "name": "關廟區 關新路一段與台86線南桿(向西側車道)",
+    "district": "關廟區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.319206,
+    "lat": 22.974798,
+    "url": "https://trafficvideo2.tainan.gov.tw/9d6b7ba9"
+  },
+  {
+    "name": "關廟區 關新路一段與台86線南桿(向南側車道)",
+    "district": "關廟區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.31937,
+    "lat": 22.974878,
+    "url": "https://trafficvideo2.tainan.gov.tw/3db77e6f"
+  },
+  {
+    "name": "關廟區 關新路一段與悠然山莊前北桿(向南)",
+    "district": "關廟區",
+    "source": "tainan",
+    "area": "臺南",
+    "lon": 120.316134,
+    "lat": 22.977007,
+    "url": "https://trafficvideo3.tainan.gov.tw/d51eb5bf"
+  }
+]
