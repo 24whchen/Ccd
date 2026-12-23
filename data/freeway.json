@@ -1,0 +1,3566 @@
+[
+  {
+    "name": "國道三號 311K+700 北向 東山服務區到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4427,
+    "lat": 23.3474,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1027"
+  },
+  {
+    "name": "國道三號 311K+700 南向 白河交流道到東山服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4351,
+    "lat": 23.3468,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1068"
+  },
+  {
+    "name": "國道一號 324K+455 南向 永康交流道到大灣交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2479,
+    "lat": 22.9987,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=30"
+  },
+  {
+    "name": "國道一號 327K+440 北向 仁德系統交流道到台南交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2505,
+    "lat": 22.9718,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=367"
+  },
+  {
+    "name": "國道一號 327K+360 南向 大灣交流道到仁德交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2488,
+    "lat": 22.9726,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=368"
+  },
+  {
+    "name": "國道三號 297K+500 北向 水上系統交流道到中埔交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4896,
+    "lat": 23.4495,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1023"
+  },
+  {
+    "name": "國道十號 0K+200 西向 鼎金系統交流道到左營端",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.319,
+    "lat": 22.6793,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3036"
+  },
+  {
+    "name": "台88線 7K+307 西向 大發交流道到大寮交流道",
+    "district": "台88線",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4089,
+    "lat": 22.5865,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=139"
+  },
+  {
+    "name": "台88線 8K+269 東向 大寮交流道到大發交流道",
+    "district": "台88線",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4184,
+    "lat": 22.5876,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=144"
+  },
+  {
+    "name": "國道一號 373K+650 南向 漁港路交流道到高雄端",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3223,
+    "lat": 22.5834,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=108"
+  },
+  {
+    "name": "國道一號 373K+652 北向 高雄端到漁港路交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3223,
+    "lat": 22.5835,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=44"
+  },
+  {
+    "name": "國道一號 374K+180 北向 高雄端到漁港路交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3229,
+    "lat": 22.5805,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=65"
+  },
+  {
+    "name": "國道一號新生高架道路 1K+410 西向 高雄端到第二貨櫃中心交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3126,
+    "lat": 22.58,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=125"
+  },
+  {
+    "name": "國道一號新生高架道路 3K+411 西向 三、五管制站到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3252,
+    "lat": 22.5657,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=410"
+  },
+  {
+    "name": "國道一號新生高架道路 2K+204 東向 高雄端到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3178,
+    "lat": 22.5741,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=419"
+  },
+  {
+    "name": "國道一號新生高架道路 3K+397 西向 三、五管制站到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3251,
+    "lat": 22.5658,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=423"
+  },
+  {
+    "name": "國道一號新生高架道路 0K+920 東向 58管制站到第二貨櫃中心交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3099,
+    "lat": 22.5831,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=122"
+  },
+  {
+    "name": "國道一號新生高架道路 2K+100 西向 過港隧道交流道到高雄端",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3171,
+    "lat": 22.5749,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=416"
+  },
+  {
+    "name": "國道一號新生高架道路 2K+930 東向 過港隧道交流道到三、五管制站",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3222,
+    "lat": 22.569,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=421"
+  },
+  {
+    "name": "國道一號新生高架道路 3K+410 西向 三、五管制站到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3252,
+    "lat": 22.5657,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=409"
+  },
+  {
+    "name": "國道一號新生高架道路 2K+205 東向 高雄端到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3178,
+    "lat": 22.5741,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=420"
+  },
+  {
+    "name": "國道一號新生高架道路 0K+450 西向 第二貨櫃中心交流道到58管制站",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3073,
+    "lat": 22.5863,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=121"
+  },
+  {
+    "name": "國道一號新生高架道路 1K+841 東向 高雄端到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.315,
+    "lat": 22.5772,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=418"
+  },
+  {
+    "name": "國道一號新生高架道路 1K+840 東向 高雄端到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.315,
+    "lat": 22.5772,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=417"
+  },
+  {
+    "name": "國道一號新生高架道路 3K+111 西向 三、五管制站到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3233,
+    "lat": 22.5677,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=426"
+  },
+  {
+    "name": "國道一號新生高架道路 2K+931 東向 過港隧道交流道到三、五管制站",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3222,
+    "lat": 22.569,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=422"
+  },
+  {
+    "name": "國道一號新生高架道路 2K+010 東向 高雄端到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3166,
+    "lat": 22.5754,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=415"
+  },
+  {
+    "name": "國道一號新生高架道路 1K+000 東向 高雄端到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3124,
+    "lat": 22.5802,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=123"
+  },
+  {
+    "name": "國道一號新生高架道路 3K+398 西向 三、五管制站到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3251,
+    "lat": 22.5658,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=424"
+  },
+  {
+    "name": "國道一號新生高架道路 3K+110 西向 三、五管制站到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3233,
+    "lat": 22.5677,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=425"
+  },
+  {
+    "name": "國道一號新生高架道路 0K+000 東向 58管制站到第二貨櫃中心交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3003,
+    "lat": 22.5855,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=212"
+  },
+  {
+    "name": "國道一號 324K+431 北向 仁德交流道到大灣交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2485,
+    "lat": 22.9992,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=155"
+  },
+  {
+    "name": "國道十號 10K+670 東向 仁武交流道到燕巢交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3618,
+    "lat": 22.7385,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=457"
+  },
+  {
+    "name": "國道十號 22K+180 東向 嶺口交流道到里港交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4451,
+    "lat": 22.7967,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3084"
+  },
+  {
+    "name": "國道十號 25K+022 西向 旗山端到里港交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4904,
+    "lat": 22.8002,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3031"
+  },
+  {
+    "name": "國道十號 20K+952 西向 嶺口交流道到燕巢系統交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.434,
+    "lat": 22.794,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1010"
+  },
+  {
+    "name": "國道十號 12K+013 東向 仁武交流道到燕巢交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3646,
+    "lat": 22.7502,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=304"
+  },
+  {
+    "name": "國道十號 1K+790 東向 仁武交流道到燕巢交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.328,
+    "lat": 22.6752,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=323"
+  },
+  {
+    "name": "國道十號 13K+900 西向 燕巢系統交流道到燕巢交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4286,
+    "lat": 22.7888,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3082"
+  },
+  {
+    "name": "國道十號 11K+670 西向 燕巢交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3628,
+    "lat": 22.7472,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=318"
+  },
+  {
+    "name": "國道十號 23K+983 東向 嶺口交流道到里港交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4626,
+    "lat": 22.7971,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1003"
+  },
+  {
+    "name": "國道三號 316K+800 北向 東山服務區到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3272,
+    "lat": 22.6758,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=221"
+  },
+  {
+    "name": "國道十號 14K+500 東向 燕巢交流道到燕巢系統交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.385,
+    "lat": 22.7599,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=325"
+  },
+  {
+    "name": "國道十號 20K+330 西向 嶺口交流道到燕巢系統交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4291,
+    "lat": 22.7896,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3083"
+  },
+  {
+    "name": "國道十號 25K+650 東向 嶺口交流道到里港交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4777,
+    "lat": 22.802,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3085"
+  },
+  {
+    "name": "國道十號 9K+645 西向 燕巢交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3605,
+    "lat": 22.7294,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=303"
+  },
+  {
+    "name": "國道十號 18K+300 西向 燕巢系統交流道到燕巢交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4181,
+    "lat": 22.7756,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=321"
+  },
+  {
+    "name": "國道十號 1K+252 東向 仁武交流道到燕巢交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3233,
+    "lat": 22.6765,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=111"
+  },
+  {
+    "name": "國道十號 33K+590 西向 旗山端到里港交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4939,
+    "lat": 22.8677,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=328"
+  },
+  {
+    "name": "國道十號 0K+030 東向 左營端到鼎金系統交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3121,
+    "lat": 22.6802,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3080"
+  },
+  {
+    "name": "國道十號 3K+190 東向 鼎金系統交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3405,
+    "lat": 22.68,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=324"
+  },
+  {
+    "name": "國道十號 8K+765 西向 燕巢交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3596,
+    "lat": 22.7214,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=456"
+  },
+  {
+    "name": "國道十號 0K+700 西向 鼎金系統交流道到左營端",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3189,
+    "lat": 22.6791,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=408"
+  },
+  {
+    "name": "國道十號 2K+125 西向 仁武交流道到鼎金系統交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3338,
+    "lat": 22.6768,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=117"
+  },
+  {
+    "name": "國道十號 4K+644 東向 鼎金系統交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3532,
+    "lat": 22.6857,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=455"
+  },
+  {
+    "name": "國道十號 7K+650 西向 燕巢交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3601,
+    "lat": 22.7118,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3081"
+  },
+  {
+    "name": "國道十號 6K+128 東向 鼎金系統交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3589,
+    "lat": 22.6976,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1007"
+  },
+  {
+    "name": "國道十號 4K+457 東向 鼎金系統交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3517,
+    "lat": 22.685,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1006"
+  },
+  {
+    "name": "國道十號 16K+300 西向 燕巢系統交流道到燕巢交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4006,
+    "lat": 22.7681,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=320"
+  },
+  {
+    "name": "國道十號 25K+000 東向 嶺口交流道到里港交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4855,
+    "lat": 22.8001,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1001"
+  },
+  {
+    "name": "國道十號 22K+902 西向 里港交流道到嶺口交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4546,
+    "lat": 22.7974,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=314"
+  },
+  {
+    "name": "國道十號 26K+371 東向 里港交流道到旗山端",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4825,
+    "lat": 22.8067,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1004"
+  },
+  {
+    "name": "國道十號 6K+992 東向 仁武交流道到燕巢交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3602,
+    "lat": 22.7052,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=120"
+  },
+  {
+    "name": "國道十號 29K+895 東向 里港交流道到旗山端",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4945,
+    "lat": 22.8361,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1005"
+  },
+  {
+    "name": "國道十號 5K+264 東向 鼎金系統交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3571,
+    "lat": 22.69,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=119"
+  },
+  {
+    "name": "國道十號 21K+440 西向 嶺口交流道到燕巢系統交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4381,
+    "lat": 22.7961,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=322"
+  },
+  {
+    "name": "國道十號 12K+900 西向 燕巢交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3679,
+    "lat": 22.7606,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=319"
+  },
+  {
+    "name": "國道十號 13K+012 西向 燕巢系統交流道到燕巢交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3735,
+    "lat": 22.7574,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=312"
+  },
+  {
+    "name": "國道十號 25K+300 西向 旗山端到里港交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4762,
+    "lat": 22.8002,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3086"
+  },
+  {
+    "name": "國道十號 8K+015 西向 燕巢交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3598,
+    "lat": 22.7145,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1012"
+  },
+  {
+    "name": "國道十號 9K+190 西向 燕巢交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3599,
+    "lat": 22.7251,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=317"
+  },
+  {
+    "name": "國道十號 29K+200 西向 旗山端到里港交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4908,
+    "lat": 22.831,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1011"
+  },
+  {
+    "name": "國道十號 32K+589 西向 旗山端到里港交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4912,
+    "lat": 22.8615,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=389"
+  },
+  {
+    "name": "國道十號 31K+020 西向 旗山端到里港交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4956,
+    "lat": 22.8459,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=327"
+  },
+  {
+    "name": "國道十號 15K+395 東向 燕巢交流道到燕巢系統交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3932,
+    "lat": 22.7631,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1002"
+  },
+  {
+    "name": "國道十號 3K+616 東向 鼎金系統交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3444,
+    "lat": 22.6815,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=118"
+  },
+  {
+    "name": "國道十號 10K+440 西向 燕巢交流道到仁武交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3613,
+    "lat": 22.7363,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1008"
+  },
+  {
+    "name": "國道十號 0K+490 東向 左營端到鼎金系統交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3164,
+    "lat": 22.6792,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=116"
+  },
+  {
+    "name": "國道十號 25K+065 西向 旗山端到里港交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.475,
+    "lat": 22.8004,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=326"
+  },
+  {
+    "name": "國道十號 2K+581 西向 仁武交流道到鼎金系統交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3352,
+    "lat": 22.6773,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3030"
+  },
+  {
+    "name": "國道十號 0K+746 西向 鼎金系統交流道到左營端",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3214,
+    "lat": 22.6778,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=110"
+  },
+  {
+    "name": "國道十號 19K+542 西向 燕巢系統交流道到燕巢交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4268,
+    "lat": 22.7859,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=313"
+  },
+  {
+    "name": "國道十號 11K+708 東向 仁武交流道到燕巢交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3633,
+    "lat": 22.7475,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=458"
+  },
+  {
+    "name": "國道十號 17K+244 西向 燕巢系統交流道到燕巢交流道",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4085,
+    "lat": 22.7716,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1009"
+  },
+  {
+    "name": "國道十號 27K+702 東向 里港交流道到旗山端",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4868,
+    "lat": 22.8176,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=315"
+  },
+  {
+    "name": "國道一號 347K+210 北向 岡山交流道到高科交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3156,
+    "lat": 22.8073,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=452"
+  },
+  {
+    "name": "國道一號 280K+006 北向 新營服務區到嘉義系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3438,
+    "lat": 23.3631,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=463"
+  },
+  {
+    "name": "國道一號 345K+000 北向 岡山交流道到高科交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3089,
+    "lat": 22.8263,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=477"
+  },
+  {
+    "name": "國道一號 342K+435 南向 高科交流道到岡山交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.2951,
+    "lat": 22.8456,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=406"
+  },
+  {
+    "name": "國道一號 275K+553 南向 嘉義系統交流道到新營服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.355,
+    "lat": 23.4008,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=460"
+  },
+  {
+    "name": "國道一號 336K+510 南向 仁德服務區到路竹交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2711,
+    "lat": 22.8939,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=70"
+  },
+  {
+    "name": "國道一號 328K+780 北向 仁德系統交流道到台南交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2497,
+    "lat": 22.9597,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=72"
+  },
+  {
+    "name": "國道一號 316K+175 北向 永康交流道到台南系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2526,
+    "lat": 23.0765,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=384"
+  },
+  {
+    "name": "國道一號 356K+000 南向 楠梓交流道到鼎金系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3342,
+    "lat": 22.7309,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=478"
+  },
+  {
+    "name": "國道一號 318K+015 南向 台南系統交流道到永康交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2531,
+    "lat": 23.0563,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=440"
+  },
+  {
+    "name": "國道一號 359K+986 南向 楠梓交流道到鼎金系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3274,
+    "lat": 22.6954,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=479"
+  },
+  {
+    "name": "國道一號 320K+842 南向 永康交流道到大灣交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.25,
+    "lat": 23.035,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=386"
+  },
+  {
+    "name": "國道三號 307K+610 南向 水上系統交流道到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2305,
+    "lat": 23.1564,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=222"
+  },
+  {
+    "name": "國道一號 353K+830 北向 楠梓交流道到岡山交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3344,
+    "lat": 22.7503,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=102"
+  },
+  {
+    "name": "國道一號 314K+200 南向 安定交流道到台南系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2505,
+    "lat": 23.0906,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=439"
+  },
+  {
+    "name": "國道一號 342K+410 北向 岡山交流道到高科交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.2956,
+    "lat": 22.8458,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=98"
+  },
+  {
+    "name": "國道一號 278K+100 北向 新營服務區到嘉義系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3531,
+    "lat": 23.378,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=38"
+  },
+  {
+    "name": "國道一號 278K+988 南向 嘉義系統交流道到新營服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3508,
+    "lat": 23.3734,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=378"
+  },
+  {
+    "name": "國道一號 309K+050 南向 麻豆交流道到安定交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2341,
+    "lat": 23.1382,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=64"
+  },
+  {
+    "name": "國道一號 347K+410 北向 岡山交流道到高科交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3272,
+    "lat": 22.7708,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=387"
+  },
+  {
+    "name": "國道一號 367K+500 南向 高雄交流道到瑞隆路交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.336,
+    "lat": 22.6287,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=480"
+  },
+  {
+    "name": "國道一號 285K+000 南向 新營服務區到新營交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3068,
+    "lat": 23.3342,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=29"
+  },
+  {
+    "name": "國道一號 287K+007 北向 新營交流道到新營服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2974,
+    "lat": 23.3181,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=467"
+  },
+  {
+    "name": "國道一號 368K+511 南向 高雄交流道到瑞隆路交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3365,
+    "lat": 22.6198,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=451"
+  },
+  {
+    "name": "國道一號 295K+195 北向 下營系統交流道到新營交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.257,
+    "lat": 23.2549,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=379"
+  },
+  {
+    "name": "國道一號 372K+615 北向 漁港路交流道到中山四路交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3309,
+    "lat": 22.5873,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=175"
+  },
+  {
+    "name": "國道一號 329K+985 南向 仁德交流道到仁德系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2491,
+    "lat": 22.9531,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=66"
+  },
+  {
+    "name": "國道一號 371K+330 南向 五甲系統交流道到五甲交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3392,
+    "lat": 22.596,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=481"
+  },
+  {
+    "name": "國道一號 276K+450 北向 新營服務區到嘉義系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3556,
+    "lat": 23.3922,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=228"
+  },
+  {
+    "name": "國道一號 366K+100 南向 鼎金系統交流道到高雄交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3368,
+    "lat": 22.6413,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=173"
+  },
+  {
+    "name": "國道一號 349K+020 北向 楠梓交流道到岡山交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3197,
+    "lat": 22.7914,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=106"
+  },
+  {
+    "name": "國道一號 302K+744 南向 下營系統交流道到麻豆交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2362,
+    "lat": 23.1912,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=437"
+  },
+  {
+    "name": "國道三號 319K+840 南向 東山服務區到柳營交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2512,
+    "lat": 23.0405,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=223"
+  },
+  {
+    "name": "國道一號 332K+000 南向 仁德系統交流道到仁德服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2539,
+    "lat": 22.9317,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=441"
+  },
+  {
+    "name": "國道一號 346K+020 北向 岡山交流道到高科交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.313,
+    "lat": 22.8178,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3060"
+  },
+  {
+    "name": "國道一號 292K+010 北向 下營系統交流道到新營交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2747,
+    "lat": 23.2818,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=37"
+  },
+  {
+    "name": "國道一號 277K+300 南向 嘉義系統交流道到新營服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3547,
+    "lat": 23.385,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=462"
+  },
+  {
+    "name": "國道一號 288K+680 北向 下營系統交流道到新營交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2895,
+    "lat": 23.305,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=32"
+  },
+  {
+    "name": "國道一號 347K+687 南向 高科交流道到岡山交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3154,
+    "lat": 22.8076,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=114"
+  },
+  {
+    "name": "國道一號 295K+998 南向 新營交流道到下營系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2532,
+    "lat": 23.2486,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=434"
+  },
+  {
+    "name": "國道一號 290K+390 北向 下營系統交流道到新營交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2811,
+    "lat": 23.2917,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=43"
+  },
+  {
+    "name": "國道一號 299K+220 南向 下營系統交流道到麻豆交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2439,
+    "lat": 23.2311,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=34"
+  },
+  {
+    "name": "國道一號 317K+200 北向 永康交流道到台南系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2532,
+    "lat": 23.0673,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=45"
+  },
+  {
+    "name": "國道一號 374K+200 南向 漁港路交流道到高雄端",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3183,
+    "lat": 22.5786,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=94"
+  },
+  {
+    "name": "國道一號 301K+900 南向 下營系統交流道到麻豆交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2363,
+    "lat": 23.1985,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=381"
+  },
+  {
+    "name": "國道一號 309K+881 南向 麻豆交流道到安定交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2389,
+    "lat": 23.1279,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=470"
+  },
+  {
+    "name": "國道一號 303K+620 北向 麻豆交流道到下營系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2362,
+    "lat": 23.1829,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=365"
+  },
+  {
+    "name": "國道一號 315K+700 北向 永康交流道到台南系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2519,
+    "lat": 23.0771,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3055"
+  },
+  {
+    "name": "國道一號 310K+700 北向 麻豆交流道到下營系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2422,
+    "lat": 23.1211,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=48"
+  },
+  {
+    "name": "國道一號 303K+500 北向 麻豆交流道到下營系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2358,
+    "lat": 23.1836,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=46"
+  },
+  {
+    "name": "國道一號 367K+955 北向 瑞隆路交流道到高雄交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3364,
+    "lat": 22.6296,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=134"
+  },
+  {
+    "name": "國道一號 298K+379 南向 新營交流道到下營系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2445,
+    "lat": 23.2322,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=380"
+  },
+  {
+    "name": "國道一號 330K+850 南向 仁德系統交流道到仁德服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2497,
+    "lat": 22.9412,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3059"
+  },
+  {
+    "name": "國道一號 315K+800 南向 台南系統交流道到永康交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2512,
+    "lat": 23.0766,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3056"
+  },
+  {
+    "name": "國道一號 362K+585 北向 高雄交流道到鼎金系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3293,
+    "lat": 22.6721,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=90"
+  },
+  {
+    "name": "國道一號 322K+190 北向 大灣交流道到永康交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.25,
+    "lat": 23.0227,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=338"
+  },
+  {
+    "name": "國道一號 372K+050 北向 中山四路交流道到五甲交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3323,
+    "lat": 22.5883,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=136"
+  },
+  {
+    "name": "國道一號 342K+415 北向 岡山交流道到高科交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.2957,
+    "lat": 22.846,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=405"
+  },
+  {
+    "name": "國道一號 362K+500 南向 鼎金系統交流道到高雄交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3276,
+    "lat": 22.676,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=334"
+  },
+  {
+    "name": "國道一號 342K+440 南向 高科交流道到岡山交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.2951,
+    "lat": 22.8455,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=99"
+  },
+  {
+    "name": "國道一號 343K+441 北向 岡山交流道到高科交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3007,
+    "lat": 22.8382,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=336"
+  },
+  {
+    "name": "國道一號 313K+600 南向 安定交流道到台南系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2489,
+    "lat": 23.0997,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=49"
+  },
+  {
+    "name": "國道一號 325K+411 南向 大灣交流道到仁德交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2481,
+    "lat": 22.9943,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=92"
+  },
+  {
+    "name": "國道一號 324K+505 南向 大灣交流道到仁德交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2481,
+    "lat": 23.0024,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=213"
+  },
+  {
+    "name": "國道一號 369K+763 北向 五甲系統交流道到瑞隆路交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3381,
+    "lat": 22.6135,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=131"
+  },
+  {
+    "name": "國道一號 289K+559 南向 新營交流道到下營系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2841,
+    "lat": 23.2982,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=432"
+  },
+  {
+    "name": "國道一號 353K+155 北向 楠梓交流道到岡山交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3332,
+    "lat": 22.7564,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=109"
+  },
+  {
+    "name": "國道一號 358K+273 南向 楠梓交流道到鼎金系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3297,
+    "lat": 22.7104,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3061"
+  },
+  {
+    "name": "國道一號 328K+150 北向 仁德系統交流道到台南交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2503,
+    "lat": 22.9656,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=448"
+  },
+  {
+    "name": "國道一號 296K+998 南向 新營交流道到下營系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2488,
+    "lat": 23.2405,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=435"
+  },
+  {
+    "name": "國道一號 306K+987 南向 麻豆交流道到安定交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2305,
+    "lat": 23.1564,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=63"
+  },
+  {
+    "name": "國道一號 273K+756 北向 新營服務區到嘉義系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3555,
+    "lat": 23.4196,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=9"
+  },
+  {
+    "name": "國道一號 341K+528 南向 路竹交流道到高科交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.2908,
+    "lat": 22.8528,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=443"
+  },
+  {
+    "name": "國道一號 365K+710 南向 鼎金系統交流道到高雄交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3364,
+    "lat": 22.6447,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=129"
+  },
+  {
+    "name": "國道一號 335K+910 南向 仁德服務區到路竹交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.269,
+    "lat": 22.8987,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=474"
+  },
+  {
+    "name": "國道一號 284K+155 南向 新營服務區到新營交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3121,
+    "lat": 23.34,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=40"
+  },
+  {
+    "name": "國道一號 363K+180 北向 高雄交流道到鼎金系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3298,
+    "lat": 22.6669,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=137"
+  },
+  {
+    "name": "國道一號 338K+250 南向 仁德服務區到路竹交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2786,
+    "lat": 22.88,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=97"
+  },
+  {
+    "name": "國道一號 315K+015 北向 永康交流道到台南系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2517,
+    "lat": 23.0833,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=50"
+  },
+  {
+    "name": "國道一號 362K+990 南向 鼎金系統交流道到高雄交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3294,
+    "lat": 22.6685,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=127"
+  },
+  {
+    "name": "國道一號 311K+000 北向 安定交流道到麻豆交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2432,
+    "lat": 23.1187,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=259"
+  },
+  {
+    "name": "國道一號 327K+130 北向 仁德系統交流道到仁德交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2492,
+    "lat": 22.9747,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=71"
+  },
+  {
+    "name": "國道一號 306K+035 南向 麻豆交流道到安定交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2317,
+    "lat": 23.1651,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=382"
+  },
+  {
+    "name": "國道一號 301K+004 南向 下營系統交流道到麻豆交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2366,
+    "lat": 23.2063,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=436"
+  },
+  {
+    "name": "國道一號 307K+950 南向 麻豆交流道到安定交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.232,
+    "lat": 23.1442,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=438"
+  },
+  {
+    "name": "國道一號 346K+790 南向 高科交流道到岡山交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3142,
+    "lat": 22.8122,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=100"
+  },
+  {
+    "name": "國道一號 364K+500 北向 高雄交流道到鼎金系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3317,
+    "lat": 22.6598,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=128"
+  },
+  {
+    "name": "國道一號 290K+990 北向 下營系統交流道到新營交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2784,
+    "lat": 23.2866,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=433"
+  },
+  {
+    "name": "國道一號 373K+610 南向 漁港路交流道到高雄端",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.324,
+    "lat": 22.5827,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=93"
+  },
+  {
+    "name": "國道一號 368K+790 北向 瑞隆路交流道到高雄交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3372,
+    "lat": 22.6172,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=130"
+  },
+  {
+    "name": "國道一號 345K+510 北向 岡山交流道到高科交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.309,
+    "lat": 22.8258,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=113"
+  },
+  {
+    "name": "國道一號 360K+695 南向 楠梓交流道到鼎金系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3275,
+    "lat": 22.6939,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=126"
+  },
+  {
+    "name": "國道一號 351K+400 北向 楠梓交流道到岡山交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3272,
+    "lat": 22.7708,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=388"
+  },
+  {
+    "name": "國道一號 335K+200 北向 路竹交流道到仁德服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2699,
+    "lat": 22.8976,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=69"
+  },
+  {
+    "name": "國道一號 367K+520 南向 高雄交流道到瑞隆路交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.336,
+    "lat": 22.629,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=445"
+  },
+  {
+    "name": "國道一號 351K+990 北向 楠梓交流道到岡山交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3289,
+    "lat": 22.7658,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=101"
+  },
+  {
+    "name": "國道一號 334K+500 北向 仁德服務區到仁德系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2628,
+    "lat": 22.9119,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=68"
+  },
+  {
+    "name": "國道一號 348K+090 北向 岡山交流道到高科交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3176,
+    "lat": 22.7997,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=293"
+  },
+  {
+    "name": "國道一號 283K+754 北向 新營服務區到嘉義系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3151,
+    "lat": 23.3423,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=465"
+  },
+  {
+    "name": "國道一號 355K+010 北向 楠梓交流道到岡山交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3344,
+    "lat": 22.7397,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=107"
+  },
+  {
+    "name": "國道一號 340K+850 南向 仁德服務區到路竹交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.2885,
+    "lat": 22.8587,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=36"
+  },
+  {
+    "name": "國道一號 275K+146 南向 嘉義系統交流道到新營服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3548,
+    "lat": 23.4044,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=337"
+  },
+  {
+    "name": "國道一號 362K+175 南向 楠梓交流道到鼎金系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3286,
+    "lat": 22.6759,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=73"
+  },
+  {
+    "name": "國道一號 323K+009 北向 大灣交流道到永康交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2505,
+    "lat": 23.0154,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=91"
+  },
+  {
+    "name": "國道一號 274K+784 南向 嘉義系統交流道到新營服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3546,
+    "lat": 23.4106,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=377"
+  },
+  {
+    "name": "國道一號 340K+286 北向 高科交流道到路竹交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.2851,
+    "lat": 22.8672,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=112"
+  },
+  {
+    "name": "國道一號 357K+890 北向 鼎金系統交流道到楠梓交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3308,
+    "lat": 22.7139,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=104"
+  },
+  {
+    "name": "國道一號 300K+350 北向 麻豆交流道到下營系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2375,
+    "lat": 23.2119,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=35"
+  },
+  {
+    "name": "國道一號 356K+870 北向 鼎金系統交流道到楠梓交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3331,
+    "lat": 22.7231,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=103"
+  },
+  {
+    "name": "國道一號 370K+615 南向 五甲系統交流道到五甲交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3409,
+    "lat": 22.6066,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=132"
+  },
+  {
+    "name": "國道一號 349K+998 南向 岡山交流道到楠梓交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3207,
+    "lat": 22.7874,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=115"
+  },
+  {
+    "name": "國道一號 293K+490 南向 新營交流道到下營系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2633,
+    "lat": 23.2689,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=33"
+  },
+  {
+    "name": "國道一號 372K+930 北向 漁港路交流道到中山四路交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3285,
+    "lat": 22.5855,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=482"
+  },
+  {
+    "name": "國道一號 317K+980 北向 永康交流道到台南系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2534,
+    "lat": 23.0568,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3037"
+  },
+  {
+    "name": "國道一號 337K+600 北向 路竹交流道到仁德服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2762,
+    "lat": 22.8856,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=96"
+  },
+  {
+    "name": "國道一號 343K+998 北向 岡山交流道到高科交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3037,
+    "lat": 22.8339,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=444"
+  },
+  {
+    "name": "國道一號 294K+115 南向 新營交流道到下營系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.261,
+    "lat": 23.2639,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=468"
+  },
+  {
+    "name": "國道一號 312K+008 北向 台南系統交流道到安定交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2452,
+    "lat": 23.1133,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=383"
+  },
+  {
+    "name": "國道一號 331K+210 北向 仁德服務區到仁德系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2511,
+    "lat": 22.9378,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=67"
+  },
+  {
+    "name": "國道一號 280K+700 南向 嘉義系統交流道到新營服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3383,
+    "lat": 23.3583,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=31"
+  },
+  {
+    "name": "國道一號 323K+590 南向 永康交流道到大灣交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2481,
+    "lat": 23.0068,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=450"
+  },
+  {
+    "name": "國道一號 288K+045 南向 新營交流道到下營系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2926,
+    "lat": 23.3101,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=42"
+  },
+  {
+    "name": "國道一號 339K+293 北向 高科交流道到路竹交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2834,
+    "lat": 22.8718,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=475"
+  },
+  {
+    "name": "國道一號 318K+906 北向 永康交流道到台南系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2532,
+    "lat": 23.052,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=385"
+  },
+  {
+    "name": "國道一號 286K+500 南向 新營服務區到新營交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3099,
+    "lat": 23.3377,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=41"
+  },
+  {
+    "name": "國道一號 303K+950 南向 麻豆交流道到安定交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2328,
+    "lat": 23.1809,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=366"
+  },
+  {
+    "name": "國道一號 371K+000 北向 五甲交流道到五甲系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3411,
+    "lat": 22.5988,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=174"
+  },
+  {
+    "name": "國道一號 319K+580 北向 大灣交流道到永康交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2517,
+    "lat": 23.0423,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=51"
+  },
+  {
+    "name": "國道一號 327K+690 北向 仁德系統交流道到台南交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.25,
+    "lat": 22.9698,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3058"
+  },
+  {
+    "name": "國道一號 334K+110 南向 仁德系統交流道到仁德服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2619,
+    "lat": 22.9142,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=473"
+  },
+  {
+    "name": "國道一號 281K+400 北向 新營服務區到嘉義系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3337,
+    "lat": 23.3547,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=464"
+  },
+  {
+    "name": "國道一號 361K+650 北向 鼎金系統交流道到楠梓交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3286,
+    "lat": 22.6806,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=133"
+  },
+  {
+    "name": "國道一號 326K+250 北向 仁德交流道到大灣交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2486,
+    "lat": 22.984,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=215"
+  },
+  {
+    "name": "國道一號 324K+000 南向 永康交流道到大灣交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2479,
+    "lat": 23.0028,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3033"
+  },
+  {
+    "name": "國道一號 363K+600 南向 鼎金系統交流道到高雄交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3302,
+    "lat": 22.6628,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=172"
+  },
+  {
+    "name": "國道一號 362K+176 南向 楠梓交流道到鼎金系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3285,
+    "lat": 22.6806,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=335"
+  },
+  {
+    "name": "國道一號 304K+710 南向 麻豆交流道到安定交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2336,
+    "lat": 23.1728,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=47"
+  },
+  {
+    "name": "國道一號 367K+005 北向 瑞隆路交流道到高雄交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3367,
+    "lat": 22.6333,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=135"
+  },
+  {
+    "name": "國道一號 332K+990 南向 仁德系統交流道到仁德服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2577,
+    "lat": 22.9234,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=442"
+  },
+  {
+    "name": "國道一號 282K+686 南向 嘉義系統交流道到新營服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3229,
+    "lat": 23.3482,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=39"
+  },
+  {
+    "name": "國道三號 385K+803 南向 燕巢系統交流道到九如交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4397,
+    "lat": 22.7698,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=305"
+  },
+  {
+    "name": "國道三號 383K+450 南向 燕巢系統交流道到九如交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4273,
+    "lat": 22.7807,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=329"
+  },
+  {
+    "name": "國道三號 373K+315 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3803,
+    "lat": 22.853,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1040"
+  },
+  {
+    "name": "國道三號 336K+355 北向 善化交流道到官田系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3476,
+    "lat": 23.158,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=233"
+  },
+  {
+    "name": "國道三號 357K+896 南向 關廟交流道到關廟服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3318,
+    "lat": 22.9723,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1080"
+  },
+  {
+    "name": "國道三號 348K+515 北向 新化休息站到新化系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3216,
+    "lat": 23.0502,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1036"
+  },
+  {
+    "name": "國道三號 379K+205 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4215,
+    "lat": 22.818,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=265"
+  },
+  {
+    "name": "國道三號 372K+415 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3702,
+    "lat": 22.8617,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=262"
+  },
+  {
+    "name": "國道三號 353K+774 南向 新化休息站到關廟交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3199,
+    "lat": 23.0051,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=487"
+  },
+  {
+    "name": "國道三號 349K+531 北向 新化休息站到新化系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3248,
+    "lat": 23.0414,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1037"
+  },
+  {
+    "name": "國道三號 323K+395 南向 柳營交流道到烏山頭交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3771,
+    "lat": 23.2681,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=224"
+  },
+  {
+    "name": "國道三號 347K+065 南向 善化交流道到新化系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.325,
+    "lat": 23.0667,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=250"
+  },
+  {
+    "name": "國道三號 378K+750 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4193,
+    "lat": 22.8214,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=394"
+  },
+  {
+    "name": "國道三號 367K+365 南向 關廟服務區到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3539,
+    "lat": 22.903,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=260"
+  },
+  {
+    "name": "國道三號 298K+595 北向 水上系統交流道到中埔交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.481,
+    "lat": 23.4417,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1024"
+  },
+  {
+    "name": "國道三號 379K+005 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4206,
+    "lat": 22.8195,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=264"
+  },
+  {
+    "name": "國道三號 335K+004 南向 官田系統交流道到善化交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3528,
+    "lat": 23.1687,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=232"
+  },
+  {
+    "name": "國道三號 366K+230 南向 關廟服務區到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3511,
+    "lat": 22.9081,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1082"
+  },
+  {
+    "name": "國道三號 350K+350 北向 關廟交流道到新化休息站",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3273,
+    "lat": 23.0345,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3070"
+  },
+  {
+    "name": "國道三號 390K+963 北向 九如交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4874,
+    "lat": 22.7553,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=306"
+  },
+  {
+    "name": "國道三號 341K+005 南向 善化交流道到新化系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3284,
+    "lat": 23.1167,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1077"
+  },
+  {
+    "name": "國道三號 378K+135 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4155,
+    "lat": 22.826,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=492"
+  },
+  {
+    "name": "國道三號 382K+012 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4259,
+    "lat": 22.7935,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=330"
+  },
+  {
+    "name": "國道三號 395K+000 南向 九如交流道到屏東交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.5152,
+    "lat": 22.7307,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=332"
+  },
+  {
+    "name": "國道三號 311K+744 南向 白河交流道到東山服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4393,
+    "lat": 23.3498,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=216"
+  },
+  {
+    "name": "國道三號 379K+433 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.423,
+    "lat": 22.8164,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=275"
+  },
+  {
+    "name": "國道三號 379K+035 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4208,
+    "lat": 22.8192,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=493"
+  },
+  {
+    "name": "國道三號 379K+605 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.423,
+    "lat": 22.8145,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=267"
+  },
+  {
+    "name": "國道三號 391K+400 北向 屏東交流道到九如交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.5063,
+    "lat": 22.7378,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3076"
+  },
+  {
+    "name": "國道三號 384K+628 北向 九如交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4347,
+    "lat": 22.7725,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1042"
+  },
+  {
+    "name": "國道三號 364K+980 南向 關廟服務區到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3493,
+    "lat": 22.919,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=258"
+  },
+  {
+    "name": "國道三號 324K+680 北向 烏山頭交流道到柳營交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3752,
+    "lat": 23.2533,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1032"
+  },
+  {
+    "name": "國道三號 357K+025 南向 關廟交流道到關廟服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.322,
+    "lat": 22.9803,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=256"
+  },
+  {
+    "name": "國道三號 379K+405 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4223,
+    "lat": 22.8163,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=266"
+  },
+  {
+    "name": "國道三號 355K+926 南向 新化休息站到關廟交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3202,
+    "lat": 22.9856,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=488"
+  },
+  {
+    "name": "國道三號 389K+819 北向 九如交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4818,
+    "lat": 22.7569,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1043"
+  },
+  {
+    "name": "國道三號 310K+310 北向 白河交流道到水上系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4372,
+    "lat": 23.3596,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1026"
+  },
+  {
+    "name": "國道三號 379K+243 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4214,
+    "lat": 22.8181,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=274"
+  },
+  {
+    "name": "國道三號 390K+900 北向 九如交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.492,
+    "lat": 22.755,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=369"
+  },
+  {
+    "name": "國道三號 351K+020 北向 關廟交流道到新化休息站",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3276,
+    "lat": 23.0286,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=486"
+  },
+  {
+    "name": "國道三號 380K+233 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4256,
+    "lat": 22.8094,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=279"
+  },
+  {
+    "name": "國道三號 322K+360 北向 柳營交流道到東山服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.381,
+    "lat": 23.2725,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1031"
+  },
+  {
+    "name": "國道三號 306K+668 南向 水上系統交流道到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4298,
+    "lat": 23.3915,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1066"
+  },
+  {
+    "name": "國道三號 380K+005 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4244,
+    "lat": 22.8112,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=269"
+  },
+  {
+    "name": "國道三號 304K+412 南向 水上系統交流道到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4398,
+    "lat": 23.4088,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1065"
+  },
+  {
+    "name": "國道三號 315K+354 北向 東山服務區到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4285,
+    "lat": 23.316,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1029"
+  },
+  {
+    "name": "國道三號 379K+043 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4206,
+    "lat": 22.82,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=273"
+  },
+  {
+    "name": "國道三號 327K+212 南向 柳營交流道到烏山頭交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3623,
+    "lat": 23.2343,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1072"
+  },
+  {
+    "name": "國道三號 383K+070 南向 燕巢系統交流道到九如交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4261,
+    "lat": 22.7839,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3073"
+  },
+  {
+    "name": "國道三號 385K+410 南向 燕巢系統交流道到九如交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4412,
+    "lat": 22.7692,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3074"
+  },
+  {
+    "name": "國道三號 328K+040 北向 烏山頭交流道到柳營交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3615,
+    "lat": 23.227,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3068"
+  },
+  {
+    "name": "國道三號 332K+074 北向 官田系統交流道到烏山頭交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3553,
+    "lat": 23.1949,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=231"
+  },
+  {
+    "name": "國道三號 338K+274 北向 善化交流道到官田系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3364,
+    "lat": 23.1438,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=234"
+  },
+  {
+    "name": "國道三號 300K+605 北向 白河交流道到水上系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4701,
+    "lat": 23.4304,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=192"
+  },
+  {
+    "name": "國道三號 314K+472 南向 白河交流道到東山服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4301,
+    "lat": 23.3239,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=485"
+  },
+  {
+    "name": "國道三號 380K+405 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4254,
+    "lat": 22.8078,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=271"
+  },
+  {
+    "name": "國道三號 301K+715 北向 白河交流道到水上系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4626,
+    "lat": 23.4196,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1025"
+  },
+  {
+    "name": "國道三號 355K+000 南向 新化休息站到關廟交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3198,
+    "lat": 22.9941,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1079"
+  },
+  {
+    "name": "國道三號 380K+433 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4259,
+    "lat": 22.8077,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=280"
+  },
+  {
+    "name": "國道三號 377K+105 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4081,
+    "lat": 22.8322,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1041"
+  },
+  {
+    "name": "國道三號 381K+505 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4264,
+    "lat": 22.798,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3072"
+  },
+  {
+    "name": "國道三號 303K+070 北向 白河交流道到水上系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4555,
+    "lat": 23.4133,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=219"
+  },
+  {
+    "name": "國道三號 357K+000 南向 關廟交流道到關廟服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3233,
+    "lat": 22.977,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3071"
+  },
+  {
+    "name": "國道三號 328K+600 南向 柳營交流道到烏山頭交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3594,
+    "lat": 23.2223,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1073"
+  },
+  {
+    "name": "國道三號 312K+732 北向 東山服務區到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4366,
+    "lat": 23.3382,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1028"
+  },
+  {
+    "name": "國道三號 292K+335 北向 中埔交流道到竹崎交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4645,
+    "lat": 23.4234,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3064"
+  },
+  {
+    "name": "國道三號 376K+230 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4006,
+    "lat": 22.8358,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=491"
+  },
+  {
+    "name": "國道三號 380K+033 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4251,
+    "lat": 22.8113,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=278"
+  },
+  {
+    "name": "國道三號 340K+089 南向 官田系統交流道到善化交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3328,
+    "lat": 23.1279,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=235"
+  },
+  {
+    "name": "國道三號 380K+825 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4254,
+    "lat": 22.8088,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=282"
+  },
+  {
+    "name": "國道三號 380K+205 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.425,
+    "lat": 22.8095,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=270"
+  },
+  {
+    "name": "國道三號 335K+200 北向 善化交流道到官田系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3509,
+    "lat": 23.1632,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3069"
+  },
+  {
+    "name": "國道三號 364K+032 北向 田寮交流道到關廟服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3515,
+    "lat": 22.9275,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1039"
+  },
+  {
+    "name": "國道三號 393K+660 南向 九如交流道到屏東交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.5092,
+    "lat": 22.7351,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1086"
+  },
+  {
+    "name": "國道三號 388K+706 南向 燕巢系統交流道到九如交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4273,
+    "lat": 22.7807,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=331"
+  },
+  {
+    "name": "國道三號 380K+633 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4262,
+    "lat": 22.8061,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=281"
+  },
+  {
+    "name": "國道三號 368K+695 南向 關廟服務區到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3606,
+    "lat": 22.8891,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1083"
+  },
+  {
+    "name": "國道三號 330K+764 北向 官田系統交流道到烏山頭交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3556,
+    "lat": 23.2032,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1033"
+  },
+  {
+    "name": "國道三號 318K+849 南向 白河交流道到東山服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4033,
+    "lat": 23.2962,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1070"
+  },
+  {
+    "name": "國道三號 321K+105 北向 柳營交流道到東山服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3906,
+    "lat": 23.2795,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1030"
+  },
+  {
+    "name": "國道三號 329K+752 南向 烏山頭交流道到官田系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3567,
+    "lat": 23.2157,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=230"
+  },
+  {
+    "name": "國道三號 350K+765 北向 關廟交流道到新化休息站",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.327,
+    "lat": 23.0349,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=251"
+  },
+  {
+    "name": "國道三號 360K+170 南向 關廟交流道到關廟服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3476,
+    "lat": 22.9598,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1081"
+  },
+  {
+    "name": "國道三號 333K+424 南向 烏山頭交流道到官田系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3548,
+    "lat": 23.1793,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1074"
+  },
+  {
+    "name": "國道三號 351K+719 北向 關廟交流道到新化休息站",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3261,
+    "lat": 23.0223,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1038"
+  },
+  {
+    "name": "國道三號 299K+654 北向 水上系統交流道到中埔交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4769,
+    "lat": 23.4363,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=196"
+  },
+  {
+    "name": "國道三號 346K+190 南向 善化交流道到新化系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3234,
+    "lat": 23.0638,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=248"
+  },
+  {
+    "name": "國道三號 313K+744 北向 東山服務區到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4338,
+    "lat": 23.3329,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=217"
+  },
+  {
+    "name": "國道三號 374K+260 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3849,
+    "lat": 22.8457,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=490"
+  },
+  {
+    "name": "國道三號 378K+780 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4198,
+    "lat": 22.8214,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=272"
+  },
+  {
+    "name": "國道三號 370K+258 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3605,
+    "lat": 22.8784,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=284"
+  },
+  {
+    "name": "國道三號 342K+140 南向 善化交流道到新化系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3275,
+    "lat": 23.1067,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=236"
+  },
+  {
+    "name": "國道三號 361K+700 北向 關廟服務區到關廟交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3548,
+    "lat": 22.9497,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=255"
+  },
+  {
+    "name": "國道三號 352K+922 南向 新化休息站到關廟交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3207,
+    "lat": 23.0127,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1078"
+  },
+  {
+    "name": "國道三號 369K+400 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3607,
+    "lat": 22.886,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=261"
+  },
+  {
+    "name": "國道三號 380K+726 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4263,
+    "lat": 22.8057,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=397"
+  },
+  {
+    "name": "國道三號 309K+029 南向 水上系統交流道到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4335,
+    "lat": 23.3705,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1067"
+  },
+  {
+    "name": "國道三號 326K+710 南向 柳營交流道到烏山頭交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3632,
+    "lat": 23.2389,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3067"
+  },
+  {
+    "name": "國道三號 343K+360 北向 新化系統交流道到善化交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3286,
+    "lat": 23.0954,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1034"
+  },
+  {
+    "name": "國道三號 305K+736 北向 白河交流道到水上系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4333,
+    "lat": 23.4023,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=220"
+  },
+  {
+    "name": "國道三號 334K+214 南向 烏山頭交流道到官田系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3537,
+    "lat": 23.1721,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=253"
+  },
+  {
+    "name": "國道三號 386K+040 北向 九如交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.447,
+    "lat": 22.7672,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3075"
+  },
+  {
+    "name": "國道三號 380K+725 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4251,
+    "lat": 22.8097,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=396"
+  },
+  {
+    "name": "國道三號 358K+800 北向 關廟服務區到關廟交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3401,
+    "lat": 22.97,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=254"
+  },
+  {
+    "name": "國道三號 379K+833 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.424,
+    "lat": 22.8129,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=277"
+  },
+  {
+    "name": "國道三號 378K+751 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4193,
+    "lat": 22.8214,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=395"
+  },
+  {
+    "name": "國道三號 297K+750 北向 水上系統交流道到中埔交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4846,
+    "lat": 23.449,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3066"
+  },
+  {
+    "name": "國道三號 337K+239 南向 官田系統交流道到善化交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3395,
+    "lat": 23.1487,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1075"
+  },
+  {
+    "name": "國道三號 379K+633 北向 燕巢系統交流道到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4234,
+    "lat": 22.8146,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=276"
+  },
+  {
+    "name": "國道三號 363K+186 南向 關廟交流道到關廟服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3527,
+    "lat": 22.9394,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=257"
+  },
+  {
+    "name": "國道三號 318K+069 南向 白河交流道到東山服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.4096,
+    "lat": 23.3002,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1069"
+  },
+  {
+    "name": "國道三號 356K+915 北向 關廟交流道到新化休息站",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3219,
+    "lat": 22.9812,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=252"
+  },
+  {
+    "name": "國道三號 379K+805 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4237,
+    "lat": 22.813,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=268"
+  },
+  {
+    "name": "國道三號 371K+475 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3671,
+    "lat": 22.8643,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1084"
+  },
+  {
+    "name": "國道三號 326K+010 南向 柳營交流道到烏山頭交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3667,
+    "lat": 23.2443,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=225"
+  },
+  {
+    "name": "國道三號 339K+124 南向 官田系統交流道到善化交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3337,
+    "lat": 23.1329,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1076"
+  },
+  {
+    "name": "國道三號 360K+950 北向 關廟服務區到關廟交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3527,
+    "lat": 22.9546,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=489"
+  },
+  {
+    "name": "國道三號 387K+260 南向 燕巢系統交流道到九如交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4576,
+    "lat": 22.7623,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1085"
+  },
+  {
+    "name": "國道三號 375K+150 南向 田寮交流道到燕巢系統交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3859,
+    "lat": 22.8439,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=285"
+  },
+  {
+    "name": "國道三號 344K+796 北向 新化系統交流道到善化交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3294,
+    "lat": 23.0825,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1035"
+  },
+  {
+    "name": "國道三號 392K+310 北向 屏東交流道到九如交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.5012,
+    "lat": 22.7447,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1044"
+  },
+  {
+    "name": "國道三號 323K+050 南向 柳營交流道到烏山頭交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3767,
+    "lat": 23.2679,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1071"
+  },
+  {
+    "name": "國道八號 0K+800 西向 新吉交流道到台南端",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2003,
+    "lat": 23.0858,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=56"
+  },
+  {
+    "name": "國道八號 9K+700 西向 新化系統交流道到新市交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2792,
+    "lat": 23.0639,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=402"
+  },
+  {
+    "name": "國道八號 3K+500 西向 台南系統交流道到新吉交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2251,
+    "lat": 23.0862,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1098"
+  },
+  {
+    "name": "國道八號 15K+302 西向 新化端到新化系統交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3303,
+    "lat": 23.0625,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=57"
+  },
+  {
+    "name": "國道八號 4K+300 西向 台南系統交流道到新吉交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2317,
+    "lat": 23.0824,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=400"
+  },
+  {
+    "name": "國道八號 9K+700 東向 台南系統交流道到新市交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2785,
+    "lat": 23.0638,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=401"
+  },
+  {
+    "name": "國道八號 8K+570 東向 台南系統交流道到新市交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2704,
+    "lat": 23.0706,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=62"
+  },
+  {
+    "name": "國道八號 11K+650 東向 新市交流道到新化系統交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2967,
+    "lat": 23.0581,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=61"
+  },
+  {
+    "name": "國道八號 6K+592 東向 台南系統交流道到新市交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2535,
+    "lat": 23.0789,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=53"
+  },
+  {
+    "name": "國道八號 4K+700 東向 新吉交流道到台南系統交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2353,
+    "lat": 23.0808,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=59"
+  },
+  {
+    "name": "國道八號 12K+900 東向 新市交流道到新化系統交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3081,
+    "lat": 23.0606,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1093"
+  },
+  {
+    "name": "國道八號 7K+500 西向 新市交流道到台南系統交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2624,
+    "lat": 23.0765,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3079"
+  },
+  {
+    "name": "國道八號 9K+768 東向 新市交流道到新化系統交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.279,
+    "lat": 23.0636,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=54"
+  },
+  {
+    "name": "國道八號 10K+700 西向 新化系統交流道到新市交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2872,
+    "lat": 23.0597,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1096"
+  },
+  {
+    "name": "國道八號 1K+760 西向 新吉交流道到台南端",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2092,
+    "lat": 23.0897,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1095"
+  },
+  {
+    "name": "國道八號 5K+192 東向 新吉交流道到台南系統交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.24,
+    "lat": 23.0799,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1094"
+  },
+  {
+    "name": "國道八號 4K+140 東向 新吉交流道到台南系統交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.23,
+    "lat": 23.0829,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=398"
+  },
+  {
+    "name": "國道八號 14K+030 西向 新化系統交流道到新市交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3183,
+    "lat": 23.0646,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=1097"
+  },
+  {
+    "name": "國道八號 2K+722 西向 台南系統交流道到新吉交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2183,
+    "lat": 23.0893,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=52"
+  },
+  {
+    "name": "國道八號 4K+278 東向 新吉交流道到台南系統交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2104,
+    "lat": 23.0895,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=58"
+  },
+  {
+    "name": "國道八號 7K+870 東向 台南系統交流道到新市交流道",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2645,
+    "lat": 23.0751,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=60"
+  },
+  {
+    "name": "國道一號新生高架道路 1K+150 西向 高雄端到第二貨櫃中心交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3114,
+    "lat": 22.5816,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=124"
+  },
+  {
+    "name": "國道一號新生高架道路 2K+920 西向 三、五管制站到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3224,
+    "lat": 22.5691,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=411"
+  },
+  {
+    "name": "國道一號新生高架道路 2K+911 西向 三、五管制站到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3226,
+    "lat": 22.5689,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=414"
+  },
+  {
+    "name": "國道一號新生高架道路 2K+910 西向 三、五管制站到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3226,
+    "lat": 22.5689,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=413"
+  },
+  {
+    "name": "國道一號新生高架道路 2K+921 西向 三、五管制站到過港隧道交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3224,
+    "lat": 22.5691,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=412"
+  },
+  {
+    "name": "國道一號 356K+870 南向 楠梓交流道到鼎金系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3321,
+    "lat": 22.7228,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=229"
+  },
+  {
+    "name": "國道一號新生高架道路 0K+000 東向 58管制站到第二貨櫃中心交流道",
+    "district": "國道一號新生高架道路",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.2957,
+    "lat": 22.5887,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=95"
+  },
+  {
+    "name": "國道三號 319K+664 北向 東山服務區到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3991,
+    "lat": 23.2863,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=205"
+  },
+  {
+    "name": "國道一號 284K+155 北向 新營服務區到嘉義系統交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3126,
+    "lat": 23.3398,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=211"
+  },
+  {
+    "name": "國道一號 335K+050 北向 路竹交流道到仁德服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.266,
+    "lat": 22.9065,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=494"
+  },
+  {
+    "name": "國道一號 335K+200 南向 仁德服務區到路竹交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2651,
+    "lat": 22.9057,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=226"
+  },
+  {
+    "name": "國道三號 319K+260 北向 東山服務區到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3972,
+    "lat": 23.2854,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=204"
+  },
+  {
+    "name": "國道三號 363K+800 南向 關廟交流道到關廟服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3503,
+    "lat": 22.93,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=206"
+  },
+  {
+    "name": "國道一號 284K+150 南向 嘉義系統交流道到新營服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3116,
+    "lat": 23.3409,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3008"
+  },
+  {
+    "name": "國道三號 363K+810 北向 田寮交流道到關廟服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3519,
+    "lat": 22.9291,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=209"
+  },
+  {
+    "name": "國道一號 284K+250 北向 新營交流道到新營服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3127,
+    "lat": 23.339,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=3032"
+  },
+  {
+    "name": "國道一號 284K+155 南向 新營服務區到新營交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3119,
+    "lat": 23.34,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=210"
+  },
+  {
+    "name": "國道一號 335K+050 南向 仁德服務區到路竹交流道",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2652,
+    "lat": 22.9061,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=495"
+  },
+  {
+    "name": "國道三號 319K+990 北向 東山服務區到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3982,
+    "lat": 23.287,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=497"
+  },
+  {
+    "name": "國道三號 363K+860 南向 關廟服務區到田寮交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3508,
+    "lat": 22.9295,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=207"
+  },
+  {
+    "name": "國道三號 363K+860 北向 田寮交流道到關廟服務區",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3527,
+    "lat": 22.9296,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=208"
+  },
+  {
+    "name": "國道一號 335K+201 北向 路竹交流道到仁德服務區",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2661,
+    "lat": 22.9057,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=227"
+  },
+  {
+    "name": "國道三號 319K+880 北向 東山服務區到白河交流道",
+    "district": "國道三號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.3987,
+    "lat": 23.2871,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=496"
+  },
+  {
+    "name": "國道一號 359K+170 南向 楠梓路段",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3278,
+    "lat": 22.7028,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=105"
+  },
+  {
+    "name": "國道十號 32K+260 東向 旗山路段",
+    "district": "國道十號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.4943,
+    "lat": 22.857,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=311"
+  },
+  {
+    "name": "國道八號 4K+301 西向 南133路口(公警)",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.2317,
+    "lat": 23.0824,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=333"
+  },
+  {
+    "name": "國道八號 4K+141 東向 南133路口(公警)",
+    "district": "國道八號",
+    "source": "freeway",
+    "area": "臺南",
+    "lon": 120.23,
+    "lat": 23.0829,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=399"
+  },
+  {
+    "name": "國道一號 362K+990 南向 鼎金系統交流道(公警1)",
+    "district": "國道一號",
+    "source": "freeway",
+    "area": "高雄",
+    "lon": 120.3294,
+    "lat": 22.6685,
+    "url": "https://cctvs.freeway.gov.tw/live-view/mjpg/video.cgi?camera=166"
+  }
+]
